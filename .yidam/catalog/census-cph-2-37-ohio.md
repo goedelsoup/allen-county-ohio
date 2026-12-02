@@ -14,18 +14,6 @@ location:
     description: >-
       3.5 MB PDF, 12,700 lines when extracted with `pdftotext -layout`. Table 3 is the county
       series; the Geographic Change Notes are in the front matter under "User Note 1".
-used-by:
-  - ../corpus/jurisdiction/city-of-lima.yml
-  - ../corpus/measure/allen-county-annexed-area-1960-1970.yml
-  - ../corpus/measure/allen-county-outside-lima-1890-2020.yml
-  - ../corpus/measure/allen-county-population-1940-1990.yml
-  - ../corpus/measure/lima-population-1850-1960.yml
-  - ../corpus/measure/lima-population-1970-1990.yml
-  - ../corpus/period/depopulation.yml
-  - ../corpus/place/allen-county.yml
-  - ../corpus/place/lima.yml
-  - ../corpus/question/pre-1970-population-series.yml
-  - ../corpus/question/what-became-of-german-and-ottawa-townships.yml
 ---
 
 **What it settles.** [`pre-1970-population-series`](../corpus/question/pre-1970-population-series.yml)

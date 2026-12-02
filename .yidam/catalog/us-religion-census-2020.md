@@ -22,8 +22,6 @@ location:
       The totals sheet, one row per county, with population, congregations, adherents, congregations
       per 100,000 and adherents as a share of population, each with its national rank among 3,146
       counties.
-used-by:
-  - ../corpus/measure/allen-county-congregations-2020.yml
 ---
 
 **Its "adherents" are what religious bodies report, and the bodies do not all count the same

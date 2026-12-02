@@ -30,11 +30,6 @@ location:
       The directory listing: fifty-three files, fifty-two subject tables and the dictionary.
       Sibling directories `excel/`, `moe/` and `img/` hold the same data unzipped, the American
       Community Survey margins, and the maps.
-used-by:
-  - ../corpus/measure/allen-county-presidential-vote-1980-1996.yml
-  - ../corpus/measure/allen-county-against-ohio-1980-2008.yml
-  - ../corpus/measure/allen-county-presidential-vote-2000-2016.yml
-  - ../corpus/measure/allen-county-households-1970-2023.yml
 ---
 
 **Eighty-four items of six thousand six hundred and fifty-nine carry a copyright notice, and they

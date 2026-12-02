@@ -32,9 +32,6 @@ location:
       the only one of the three that separates Social Security from Medicare from Medicaid from
       food assistance. It is an older vintage than the other two and its totals differ from theirs;
       see below.
-used-by:
-  - ../corpus/measure/allen-county-personal-income-1969-2024.yml
-  - ../corpus/measure/allen-county-transfer-receipts-1969-2024.yml
 ---
 
 **Two vintages of one series disagree, and the disagreement is 3.6 per cent.** The detail table puts

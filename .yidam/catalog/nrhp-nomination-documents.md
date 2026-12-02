@@ -24,10 +24,6 @@ location:
       map service. Not the route used here — the archives' current API wants a key — but it is what
       the spatial dataset points at, and it is how a reader checks that the NPS asset and the
       archived file are the same document.
-used-by:
-  - ../corpus/measure/miami-and-erie-canal-deep-cut-2026.yml
-  - ../corpus/measure/allen-county-national-register.yml
-  - ../corpus/site/miami-and-erie-canal.yml
 ---
 
 **A record that has not been scanned answers 200.** Every reference number returns a PDF. Where the

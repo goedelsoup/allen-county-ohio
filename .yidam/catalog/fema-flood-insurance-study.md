@@ -30,15 +30,6 @@ location:
       studies this one absorbed, from Fort Shawnee in 1984 to Bluffton in 1995. The FEMA Map Service
       Center serves it under a path keyed to the state and study number; it is not a stable citation
       across map revisions, and the effective date in the document is what dates it.
-used-by:
-  - ../corpus/measure/the-flood-studys-flood-history.yml
-  - ../corpus/event/the-flood-of-21-april-1964.yml
-  - ../corpus/event/the-flood-of-29-june-1957.yml
-  - ../corpus/event/the-flood-of-14-march-1978.yml
-  - ../corpus/question/the-wettest-days-with-no-event.yml
-  - ../corpus/event/the-ottawa-river-flood-of-1959.yml
-  - ../corpus/event/the-flood-of-22-august-2007.yml
-  - ../corpus/measure/allen-county-flood-map-currency-2026.yml
 ---
 
 **What it is for and what it is therefore careless about.** The study exists to set base flood

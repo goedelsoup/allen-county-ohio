@@ -31,9 +31,6 @@ location:
       The same volume's General Explanations, 12 pages, no text layer. Sections 12 and 13, on book
       page 3, are what make the series above readable: they state which classes of establishment
       were dropped after 1899 and what the minimum size was at each census.
-used-by:
-  - ../corpus/measure/lima-manufactures-1914-1929.yml
-  - ../corpus/measure/allen-county-manufactures-1929.yml
 ---
 
 **Neither volume has a text layer and every figure here was read off a page image at 300 dpi.**

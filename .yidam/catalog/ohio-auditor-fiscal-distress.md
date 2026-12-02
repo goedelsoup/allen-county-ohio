@@ -32,8 +32,6 @@ location:
     description: >-
       The parent page, which links `fiscal/local.html`, `fiscal/schools.html` and
       `fiscal/receivership.html`. School districts are a separate statute and a separate list.
-used-by:
-  - ../corpus/event/fort-shawnee-declared-in-fiscal-emergency-2010.yml
 ---
 
 **This host answers 200 for a page that does not exist.** `ohioauditor.gov/there-is-no-such-page-here.html`

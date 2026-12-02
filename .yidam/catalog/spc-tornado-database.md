@@ -25,11 +25,6 @@ location:
     description: >-
       The field description, four pages, image-only. It is the document that defines the `ns`, `sn`
       and `sg` triple and the pre-1996 damage categories, and both are quoted below.
-used-by:
-  - ../corpus/event/the-tornado-of-11-april-1965.yml
-  - ../corpus/event/the-tornado-of-19-july-1950.yml
-  - ../corpus/measure/allen-county-tornadoes-1950-2026.yml
-  - ../corpus/measure/ohio-tornadoes-of-11-april-1965.yml
 ---
 
 **A row is a tornado, and three columns say which kind of row it is.** The description reads:

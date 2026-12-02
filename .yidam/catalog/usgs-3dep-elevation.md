@@ -22,8 +22,6 @@ location:
       The whole surface as a raster. A bounding box, a size and `format=tiff&pixelType=F32` return a
       GeoTIFF; 1,600 × 880 over this county is 6 MB and roughly 30 metres a pixel. Elevations come
       back in **metres** whatever the point service was asked for.
-used-by:
-  - ../corpus/measure/allen-county-elevation-2026.yml
 ---
 
 **It is a model of the current surface, and the current surface includes what has been dug.** The

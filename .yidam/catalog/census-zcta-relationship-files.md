@@ -21,8 +21,6 @@ location:
       ZCTA against census block, 1.0 GB, every tabulation block in the country. Blocks nest inside
       counties and carry a published population, so this file is what makes a population weight
       possible. Streamed and filtered to twenty ZCTAs rather than stored.
-used-by:
-  - ../corpus/measure/allen-county-zip-codes-2020.yml
 ---
 
 **It publishes land and not people.** Every relationship file carries `AREALAND_PART` — the area of

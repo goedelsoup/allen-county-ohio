@@ -39,11 +39,6 @@ location:
     description: >-
       The API for the same tables, which answers a keyless request with an HTTP 302 to a
       registration page. Not used; the bulk files need no key.
-used-by:
-  - ../corpus/measure/allen-county-vacancy-status-2010-2020.yml
-  - ../corpus/measure/allen-county-tenure-2010-2020.yml
-  - ../corpus/measure/allen-county-households-1970-2023.yml
-  - ../corpus/measure/allen-county-households-by-place-2020.yml
 ---
 
 **The Bureau says in writing which numbers in this file were counted and which were computed.**

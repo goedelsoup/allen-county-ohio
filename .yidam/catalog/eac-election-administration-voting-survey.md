@@ -30,10 +30,6 @@ location:
       What each variable name means. `F1a` is total ballots counted, `A1a` the roll, `A9e` removals
       for failure to respond to a confirmation notice, `D7a` poll workers, `E1d` provisional
       rejections. Nothing in the data files carries a label.
-used-by:
-  - ../corpus/measure/allen-county-turnout-2004-2024.yml
-  - ../corpus/measure/allen-county-voter-roll-removals-2006-2022.yml
-  - ../corpus/measure/allen-county-polling-places-2004-2024.yml
 ---
 
 **Negative numbers are not counts.** `-66` means the question was not asked that year, `-77` that

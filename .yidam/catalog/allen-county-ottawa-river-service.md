@@ -23,9 +23,6 @@ location:
     description: >-
       Layer 2, Aquatic Life Use Attainment — 41 segments, 244.84 miles, carrying `StreamNama`
       (the field is misspelled) and `AttainType` of Full, Partial or Non.
-used-by:
-  - ../corpus/measure/allen-county-dams-2026.yml
-  - ../corpus/natural-feature/little-ottawa-river.yml
 ---
 
 **It is not a register and it does not date itself.** Layer 0 is called *Points of Interest*, and

@@ -17,9 +17,6 @@ location:
       filter is `countycode`, which is the five-digit FIPS code and not the two-digit county code
       the field name suggests; there is no `cnty` column despite what the FRA's own documentation
       calls it.
-used-by:
-  - ../corpus/measure/allen-county-railroads-2026.yml
-  - ../corpus/measure/allen-county-rail-crossing-deaths-1980-2005.yml
 ---
 
 **Six railroads report open crossings in Allen County and two of them are Class I.** CSX and

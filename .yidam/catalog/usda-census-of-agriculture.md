@@ -30,14 +30,6 @@ location:
       every `(D)`, and Table C, which prints a standard error and an adjustment share for every
       county in the state. It is the only place the census says how much of a county figure is a
       returned form.
-used-by:
-  - ../corpus/measure/allen-county-crops-2022.yml
-  - ../corpus/measure/allen-county-farms-2002-2022.yml
-  - ../corpus/measure/allen-county-livestock-2002-2022.yml
-  - ../corpus/measure/allen-county-domestic-animals-1910.yml
-  - ../corpus/measure/allen-county-farms-1900-1910.yml
-  - ../corpus/place/allen-county.yml
-  - ../corpus/question/when-the-farmland-went.yml
 ---
 
 **It closes a gap the corpus had named twice.** Both

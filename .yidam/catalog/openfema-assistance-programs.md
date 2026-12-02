@@ -51,16 +51,6 @@ location:
       rental and other needs. A third spelling of the county — "Allen (County)". A companion
       `HousingAssistanceRenters` endpoint carries the same shape for renters, with damage bands in
       place of a dollar figure.
-used-by:
-  - ../corpus/event/allen-county-declared-for-covid-19-2020.yml
-  - ../corpus/event/the-winter-storms-of-2004-2005.yml
-  - ../corpus/jurisdiction/city-of-delphos.yml
-  - ../corpus/measure/allen-county-disaster-aid-applicants-2005-2025.yml
-  - ../corpus/measure/allen-county-disaster-assistance-2005-2025.yml
-  - ../corpus/measure/allen-county-hazard-mitigation-2003-2026.yml
-  - ../corpus/measure/allen-county-household-disaster-aid-2007-2020.yml
-  - ../corpus/organization/lima-memorial-health-system.yml
-  - ../corpus/question/what-happened-to-the-village-of-fort-shawnee.yml
 ---
 
 **What a row is, in each of them.** A *project worksheet* — one item of work an applicant asked to

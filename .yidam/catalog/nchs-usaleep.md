@@ -15,8 +15,6 @@ location:
       Ohio, 2,773 tracts, one row each: tract identifier, life expectancy at birth, its standard
       error, and an abridged-life-table flag. Allen County has 30 rows. The same file under
       `www.cdc.gov/nchs/data/nvss/usaleep/` returns 403; the FTP mirror serves it.
-used-by:
-  - ../corpus/measure/allen-county-life-expectancy-2010-2015.yml
 ---
 
 **Its geography is 2010 and the corpus's is 2020**, which is the first thing to know about it. Of

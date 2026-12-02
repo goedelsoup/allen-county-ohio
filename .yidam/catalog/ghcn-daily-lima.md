@@ -40,31 +40,6 @@ location:
       The station's own history — names, identifiers, relocations, observers, equipment and
       observation hour — which the `.dly` file does not carry. Its element records for this station
       begin in December 2022; everything earlier survives only as undated free-text remarks.
-used-by:
-  - ../corpus/event/the-flood-of-27-february-1997.yml
-  - ../corpus/event/the-flood-of-17-may-2019.yml
-  - ../corpus/event/the-flood-of-14-april-1979.yml
-  - ../corpus/measure/how-this-county-floods.yml
-  - ../corpus/measure/the-flood-studys-flood-history.yml
-  - ../corpus/event/the-flood-of-29-june-1957.yml
-  - ../corpus/event/the-flood-of-21-april-1964.yml
-  - ../corpus/event/the-flood-of-14-march-1978.yml
-  - ../corpus/question/the-wettest-days-with-no-event.yml
-  - ../corpus/event/the-flood-of-13-14-june-1981.yml
-  - ../corpus/event/the-flash-flood-at-cairo-28-may-2014.yml
-  - ../corpus/event/the-flood-at-bluffton-26-april-2019.yml
-  - ../corpus/event/the-flood-of-12-march-1939.yml
-  - ../corpus/event/the-flood-of-13-february-1950.yml
-  - ../corpus/event/the-flood-of-16-june-1946.yml
-  - ../corpus/event/the-flood-of-16-june-2015.yml
-  - ../corpus/event/the-flood-of-28-february-2011.yml
-  - ../corpus/event/the-flood-of-6-june-1947.yml
-  - ../corpus/event/the-flood-of-9-february-1959.yml
-  - ../corpus/event/the-ottawa-river-flood-of-1959.yml
-  - ../corpus/event/the-storm-of-16-18-may-1943.yml
-  - ../corpus/measure/allen-county-frost-free-season-1902-2025.yml
-  - ../corpus/measure/allen-county-temperature-extremes-1901-2026.yml
-  - ../corpus/measure/lima-snowfall-1901-2025.yml
 ---
 
 **Six hundred and seventy-two values were dropped before anything was computed, and the file said

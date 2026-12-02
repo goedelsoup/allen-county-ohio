@@ -20,8 +20,6 @@ location:
       Where the service URLs are published. The host is `geospatial.sec.usace.army.mil` and not
       `levees.sec.usace.army.mil`; the JSON API advertised at `/api/` answers `not found` to the
       paths a reader would guess.
-used-by:
-  - ../corpus/measure/allen-county-watershed-boundaries-2026.yml
 ---
 
 ## The query, and its control

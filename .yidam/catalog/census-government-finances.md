@@ -40,12 +40,6 @@ location:
       The classification manual the item codes come from. The technical documentation inside each
       year's zip carries a 209-line short-title list, which is enough to read a file and not enough
       to know what a code excludes.
-used-by:
-  - ../corpus/measure/allen-county-local-government-finance-2022.yml
-  - ../corpus/measure/allen-county-townships-2022.yml
-  - ../corpus/measure/allen-county-local-government-debt-2017-2022.yml
-  - ../corpus/measure/allen-county-in-the-federal-finance-file-2022.yml
-  - ../corpus/measure/allen-county-conduit-debt-2010-2023.yml
 ---
 
 **Thirty per cent of this county's cells are the Bureau's arithmetic and not the county's.** Of the

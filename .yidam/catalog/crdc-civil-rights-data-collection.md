@@ -60,12 +60,6 @@ location:
       The Office for Civil Rights' own site, which renders its data in JavaScript and serves a
       plain client an empty shell. Not a gate — nothing here is withheld — but nothing is reachable
       from it either, which is why the Urban Institute's mirror of the same files is the route.
-used-by:
-  - ../corpus/measure/allen-county-school-discipline-2011-2021.yml
-  - ../corpus/measure/allen-county-chronic-absenteeism-2013-2022.yml
-  - ../corpus/measure/allen-county-course-offerings-2013-2021.yml
-  - ../corpus/measure/allen-county-advanced-coursework-2021.yml
-  - ../corpus/measure/allen-county-dual-enrollment-2017-2021.yml
 ---
 
 **Its 2020 vintage publishes a blank district identifier on every row.** A query filtered on

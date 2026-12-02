@@ -40,23 +40,6 @@ location:
       The office's own explainer of how a property tax bill is computed here — mill, taxable value
       at 35 per cent of market value, the abstract of values, reduction factors, the ten per cent
       rollback of 1971 and the non-voted ten mills.
-used-by:
-  - ../corpus/measure/allen-county-conduit-debt-2010-2023.yml
-  - ../corpus/measure/allen-county-in-the-federal-finance-file-2022.yml
-  - ../corpus/measure/allen-county-funds-2025.yml
-  - ../corpus/measure/allen-county-general-fund-2025.yml
-  - ../corpus/measure/allen-county-assessed-valuation-2010-2023.yml
-  - ../corpus/measure/allen-county-net-position-2023.yml
-  - ../corpus/office/allen-county-auditor.yml
-  - ../corpus/office/allen-county-board-of-commissioners.yml
-  - ../corpus/office/allen-county-clerk-of-courts.yml
-  - ../corpus/office/allen-county-coroner.yml
-  - ../corpus/office/allen-county-engineer.yml
-  - ../corpus/office/allen-county-prosecuting-attorney.yml
-  - ../corpus/office/allen-county-recorder.yml
-  - ../corpus/office/allen-county-sheriff.yml
-  - ../corpus/office/allen-county-treasurer.yml
-  - ../corpus/office/judge-of-the-third-district-court-of-appeals.yml
 ---
 
 **Its grand total is not a budget and reading it as one overstates the county by a factor of nine.**

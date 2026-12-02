@@ -24,8 +24,6 @@ location:
       `indicator='Number of Drug Overdose Deaths'` it gives Ohio and the United States on the same
       basis as the county file, and runs three months further — to March 2026 against the county
       file's December 2025.
-used-by:
-  - ../corpus/measure/allen-county-drug-overdose-deaths-2020-2025.yml
 ---
 
 **Every figure is a twelve-month-ending total, not a month.** Consecutive rows overlap by eleven

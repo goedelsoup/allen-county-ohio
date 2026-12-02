@@ -28,9 +28,6 @@ location:
       The page images, `29-1480a` (cover) through the last county page. 1481 and 1482 are the
       foreword, 1483 the tabulation, 1484 the first county page. They are GIF scans of typescript at
       1320 by 1020, readable but not machine-searchable; nothing here has been OCR'd by the archive.
-used-by:
-  - ../corpus/measure/allen-county-world-war-ii-dead-1941-1946.yml
-  - ../corpus/period/the-second-world-war-in-allen-county.yml
 ---
 
 **Its county is the county of an address, and the foreword says so in five numbered rules.**

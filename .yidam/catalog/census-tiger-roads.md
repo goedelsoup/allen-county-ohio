@@ -37,18 +37,6 @@ location:
     description: >-
       The Ohio place file, taken for 2011 to 2014 to date one boundary change. Carries `LSAD`,
       `CLASSFP` and `MTFCC`, which is how a village is told from a census designated place.
-used-by:
-  - ../corpus/measure/allen-county-roads-2010-2024.yml
-  - ../corpus/measure/allen-county-watershed-boundaries-2026.yml
-  - ../corpus/question/what-happened-to-the-village-of-fort-shawnee.yml
-  - ../corpus/measure/allen-county-elevation-2026.yml
-  - ../corpus/measure/allen-county-original-vegetation.yml
-  - ../corpus/measure/allen-county-flood-hazard-2026.yml
-  - ../corpus/measure/allen-county-flood-map-currency-2026.yml
-  - ../corpus/measure/allen-county-buildings-2019.yml
-  - ../corpus/measure/allen-county-buildings-in-the-floodplain-2026.yml
-  - ../corpus/measure/miami-and-erie-canal-in-allen-county-2026.yml
-  - ../corpus/natural-feature/riley-creek.yml
 ---
 
 **What it draws, and how much of it.** Nine feature classes appear in Allen County's 2024 file. Six

@@ -19,12 +19,6 @@ location:
       runs from 37-27 (PDF 31) with Allen County first on that page; the geographic change notes
       are footnotes at the end of Table 10 on 37-43 (PDF 47), numbered by county in alphabetical
       order, so **Allen is footnote 2**.
-used-by:
-  - ../corpus/jurisdiction/village-of-fort-shawnee.yml
-  - ../corpus/measure/allen-county-annexed-area-1960-1970.yml
-  - ../corpus/measure/allen-county-subdivisions-1960-1970.yml
-  - ../corpus/measure/lima-population-1850-1960.yml
-  - ../corpus/measure/lima-population-1970-1990.yml
 ---
 
 **What it settles.** [`lima-population-1970-1990`](../corpus/measure/lima-population-1970-1990.yml)

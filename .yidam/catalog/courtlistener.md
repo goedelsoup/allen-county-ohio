@@ -24,9 +24,6 @@ location:
       [the Caselaw Access Project](caselaw-access-project.md) instead. The public web page for the
       same opinion answers HTTP 202 with an empty body to this client, which is a challenge and was
       also not worked around.
-used-by:
-  - ../corpus/measure/lima-state-hospital-in-the-reports-1920-2021.yml
-  - ../corpus/site/lima-state-hospital.yml
 ---
 
 **What the phrase search finds, by decade.** [verified] — the query above, counted here.

@@ -36,47 +36,6 @@ location:
     description: >-
       The file layout, which is the only place the `YEAR` codes are defined and the only place the
       2010s series says it was built without the 2020 census.
-used-by:
-  - ../corpus/jurisdiction/auglaize-township.yml
-  - ../corpus/jurisdiction/village-of-beaverdam.yml
-  - ../corpus/jurisdiction/village-of-bluffton.yml
-  - ../corpus/jurisdiction/village-of-cairo.yml
-  - ../corpus/jurisdiction/village-of-elida.yml
-  - ../corpus/jurisdiction/village-of-harrod.yml
-  - ../corpus/jurisdiction/village-of-spencerville.yml
-  - ../corpus/measure/allen-county-children-2010-2024.yml
-  - ../corpus/measure/allen-county-elected-seats-2026.yml
-  - ../corpus/measure/allen-county-natural-change-2021-2024.yml
-  - ../corpus/measure/allen-county-net-migration-2021-2024.yml
-  - ../corpus/measure/allen-county-population-2020.yml
-  - ../corpus/measure/allen-county-population-2024.yml
-  - ../corpus/measure/allen-county-townships-1930-1950.yml
-  - ../corpus/measure/lima-population-2020.yml
-  - ../corpus/measure/lima-population-2024.yml
-  - ../corpus/period/depopulation.yml
-  - ../corpus/place/allen-county.yml
-  - ../corpus/place/amanda-township.yml
-  - ../corpus/place/american-township.yml
-  - ../corpus/place/auglaize-township.yml
-  - ../corpus/place/bath-township.yml
-  - ../corpus/place/beaverdam.yml
-  - ../corpus/place/bluffton.yml
-  - ../corpus/place/cairo.yml
-  - ../corpus/place/delphos.yml
-  - ../corpus/place/elida.yml
-  - ../corpus/place/harrod.yml
-  - ../corpus/place/jackson-township.yml
-  - ../corpus/place/lafayette.yml
-  - ../corpus/place/marion-township.yml
-  - ../corpus/place/monroe-township.yml
-  - ../corpus/place/perry-township.yml
-  - ../corpus/place/richland-township.yml
-  - ../corpus/place/shawnee-township.yml
-  - ../corpus/place/spencer-township.yml
-  - ../corpus/place/spencerville.yml
-  - ../corpus/place/sugar-creek-township.yml
-  - ../corpus/question/pre-1970-population-series.yml
-  - ../corpus/question/why-allen-countys-villages-are-staffed-by-appointment.yml
 ---
 
 Comma-delimited files from the Census Bureau's Population Estimates Program. The county file

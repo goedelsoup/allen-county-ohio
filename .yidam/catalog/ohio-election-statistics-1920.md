@@ -27,8 +27,6 @@ location:
       column-major and the OCR emits the county names in one run and the figures in another, so a
       row cannot be reassembled from it. It is how the presidential table was located and not how
       it was read.
-used-by:
-  - ../corpus/measure/allen-county-presidential-vote-1920.yml
 ---
 
 **Why it matters here beyond its figures.** This corpus's only election source until now has been

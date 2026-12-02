@@ -14,11 +14,6 @@ location:
     description: >-
       533 KB PDF with a text layer. The preamble names the divisions; Rule 2.05 and Rule 2.07
       show the court sits in multiple judges with cases assigned among them.
-used-by:
-  - ../corpus/jurisdiction/allen-county-court-of-common-pleas.yml
-  - ../corpus/office/judge-of-the-common-pleas-domestic-relations-division.yml
-  - ../corpus/office/judge-of-the-common-pleas-general-division.yml
-  - ../corpus/office/judge-of-the-common-pleas-probate-division.yml
 ---
 
 **Its preamble names the court's divisions, and there are five of them:**

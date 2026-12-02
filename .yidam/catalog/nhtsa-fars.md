@@ -22,9 +22,6 @@ location:
       The first year. Its zip has the tables at the root as `ACCIDENT.CSV`; from about 2010 they sit
       under a `FARS<year>NationalCSV/` folder, and from about 2015 the names are lower case. A
       reader that matches the path rather than the basename finds nothing for half the run.
-used-by:
-  - ../corpus/measure/allen-county-road-deaths-1975-2024.yml
-  - ../corpus/measure/allen-county-rail-crossing-deaths-1980-2005.yml
 ---
 
 **Fifty archives were opened and none was downloaded whole.** The one table this corpus needs is

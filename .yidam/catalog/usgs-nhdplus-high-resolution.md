@@ -15,14 +15,6 @@ location:
       Thirteen layers. 3 `NetworkNHDFlowline` is the one that matters — 88 fields, the whole
       NHDPlus value-added attribute table exposed on a keyless service. 1 `NHDPlusSink`,
       2 `NHDPoint`, 8 `NHDArea`, 9 `NHDWaterbody`, 12 `WBDHU12`. `maxRecordCount` is 2,000.
-used-by:
-  - ../corpus/event/the-flood-of-16-july-1915.yml
-  - ../corpus/measure/allen-county-petitioned-ditches-2026.yml
-  - ../corpus/measure/allen-county-stream-network-2026.yml
-  - ../corpus/measure/allen-county-standing-water-2026.yml
-  - ../corpus/measure/allen-county-distance-to-the-sea-2026.yml
-  - ../corpus/natural-feature/blanchard-river.yml
-  - ../corpus/natural-feature/riley-creek.yml
 ---
 
 Queried exactly like [the Watershed Boundary Dataset](usgs-watershed-boundary.md) and

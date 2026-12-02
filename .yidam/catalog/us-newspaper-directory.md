@@ -24,14 +24,6 @@ location:
       One title's full record. `item.notes` carries the numbering, the party affiliation and the
       succession; `item.holding_data.data` is the list of reporting libraries and their runs, and it
       is an empty list — not a missing key — when no library reports a copy.
-used-by:
-  - ../corpus/measure/allen-county-newspapers-1843-2026.yml
-  - ../corpus/event/the-lima-news-strike-of-1957.yml
-  - ../corpus/organization/the-porcupine.yml
-  - ../corpus/organization/the-lima-news.yml
-  - ../corpus/organization/the-lima-citizen.yml
-  - ../corpus/organization/the-bluffton-news.yml
-  - ../corpus/organization/der-lima-courier.yml
 ---
 
 **The same host, the same split as Chronicling America.** The HTML collection pages return a

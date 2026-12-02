@@ -18,12 +18,6 @@ location:
       directory pages, which are set in small type in two columns — "Fort Wayne, Van Wert & Lima
       Traction Co." comes through as "Fori IToyiu, Van Wcri it Lima Tradion Co." — but the
       classification letters beside each name survive intact, and they are what the corpus takes.
-used-by:
-  - ../corpus/measure/allen-county-interurban-1901-1921.yml
-  - ../corpus/measure/lima-street-railway-1878-1921.yml
-  - ../corpus/organization/fort-wayne-van-wert-and-lima-traction-company.yml
-  - ../corpus/organization/ohio-electric-railway.yml
-  - ../corpus/organization/western-ohio-railway.yml
 ---
 
 **What it is.** A special report of the Bureau of the Census covering the electric railway industry

@@ -16,10 +16,6 @@ location:
       County files by year as zipped CSV — `<year>/cbp<yy>co.zip`. Allen County is fipstate 39,
       fipscty 003. **All thirty-eight years from 1986 to 2023 are now taken**, replacing the nine
       that were sampled from them.
-used-by:
-  - ../corpus/measure/allen-county-private-employers-1986-2023.yml
-  - ../corpus/measure/allen-county-manufacturing-employment-1986-2022.yml
-  - ../corpus/measure/allen-county-health-care-employment-2010-2022.yml
 ---
 
 **It measures what this corpus named a period after and could not see.**

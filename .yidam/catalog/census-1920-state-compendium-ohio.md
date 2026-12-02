@@ -25,9 +25,6 @@ location:
       The 1920 abstract's population chapter, 469 pages. Its Table 34 gives colour or race, nativity
       and parentage for cities of 25,000 to 100,000, which is where Lima is. The abstract has no
       county tables at all, which is why the compendium is the volume that matters here.
-used-by:
-  - ../corpus/measure/allen-county-population-by-race-1920.yml
-  - ../corpus/measure/allen-county-foreign-born-1920.yml
 ---
 
 **The text layer is good enough to find a page and not good enough to read one.** `pdftotext` finds

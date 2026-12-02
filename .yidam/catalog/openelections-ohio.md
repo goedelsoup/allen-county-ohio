@@ -54,20 +54,6 @@ location:
       state senate. 2002, 2008, 2014 and 2016 carry every office in one file; 2012 splits them the
       way 2000 does; 2020 has `20201103__oh__general__county.csv`. **2004 has no general-election
       file at any grain**, and 2006, 2010 and 2018 have only precinct files.
-used-by:
-  - ../corpus/measure/allen-county-in-congress-2000-2020.yml
-  - ../corpus/measure/allen-county-in-the-general-assembly-2000-2020.yml
-  - ../corpus/measure/allen-county-presidential-vote-2000-2016.yml
-  - ../corpus/division/voting-district-lima-1a-2020.yml
-  - ../corpus/measure/allen-county-elected-seats-2026.yml
-  - ../corpus/measure/allen-county-governor-vote-2018.yml
-  - ../corpus/measure/allen-county-presidential-vote-2016.yml
-  - ../corpus/measure/allen-county-presidential-vote-2020.yml
-  - ../corpus/measure/allen-county-turnout-2020.yml
-  - ../corpus/measure/allen-county-voting-districts-2020.yml
-  - ../corpus/place/lima.yml
-  - ../corpus/question/who-lives-in-the-county-without-housing.yml
-  - ../corpus/question/why-allen-countys-villages-are-staffed-by-appointment.yml
 ---
 
 **What it carries for this county.** 88 precincts, each with registered voters, ballots cast, and

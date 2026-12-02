@@ -24,8 +24,6 @@ location:
       required Guestbook response for guestbookID 458` — which is a form for a person to fill in,
       and the API request that skips it is not a way this corpus takes a source. So 2020 here comes
       from OpenElections and 2024 comes from nowhere.
-used-by:
-  - ../corpus/measure/allen-county-presidential-vote-2000-2016.yml
 ---
 
 **What it is, and what it is not.** The lab compiles the states' certified county canvasses into

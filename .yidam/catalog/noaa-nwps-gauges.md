@@ -31,11 +31,6 @@ location:
       Allen County and its margins, because the one gauge inside the county carries no thresholds
       and the query returns forecast points. An empty array here is a statement about thresholds,
       not about instruments.
-used-by:
-  - ../corpus/event/the-flood-of-22-august-2007.yml
-  - ../corpus/event/the-flood-of-28-february-2011.yml
-  - ../corpus/event/the-flood-of-16-june-2015.yml
-  - ../corpus/measure/ottawa-river-peak-flows-1924-2025.yml
 ---
 
 **What this source adds that USGS does not.** The USGS peak file says a river carried 5,700 cubic

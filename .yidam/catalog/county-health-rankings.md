@@ -38,9 +38,6 @@ location:
       The trends codebook. Defines `trendbreak` as the start of a new trend whose data "should not
       be used with prior years", and flags premature death at **2004–2006** and **2019–2021** for
       changes in how the population denominator was estimated.
-used-by:
-  - ../corpus/measure/allen-county-premature-death-1997-2022.yml
-  - ../corpus/measure/allen-county-early-deaths-by-cause-2020-2022.yml
 ---
 
 **It is a compilation, and this entry says what that costs and what it was worth.** Nothing here is

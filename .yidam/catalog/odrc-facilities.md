@@ -14,10 +14,6 @@ location:
     description: >-
       Returns 358 KB of HTML to a browser user-agent. The current institutions are rendered
       client-side and are not in it. The closed-facilities list is.
-used-by:
-  - ../corpus/site/allen-correctional-institution.yml
-  - ../corpus/question/who-lives-in-the-county-without-housing.yml
-  - ../corpus/measure/allen-county-shortage-designations-1985-2026.yml
 ---
 
 **What it gave, in one line.** The page carries a list headed "The following previously served as

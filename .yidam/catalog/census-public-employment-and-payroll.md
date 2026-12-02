@@ -23,8 +23,6 @@ location:
       The 2024 annual survey, same layout. Annual years are a sample: it reached two of Allen
       County's forty-five governments, the county at a selection probability of 0.9091 and the City
       of Lima at 1.0000. Files run back to 1992, in this layout from 2017 and in an older one before.
-used-by:
-  - ../corpus/measure/allen-county-governments-and-their-employees-2022.yml
 ---
 
 **A census year and a survey year are different objects and the directory does not say so.** 2022 is

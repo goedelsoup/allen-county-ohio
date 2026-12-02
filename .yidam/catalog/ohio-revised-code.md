@@ -100,29 +100,6 @@ location:
       successor is elected or appointed and qualified, unless otherwise provided in the constitution
       or laws of this state." One sentence, unamended since 1963, and the reason a seat nobody ran
       for does not simply stand empty.
-used-by:
-  - ../corpus/measure/who-won-and-who-sits.yml
-  - ../corpus/question/why-allen-countys-villages-are-staffed-by-appointment.yml
-  - ../corpus/measure/who-stood-for-the-village-seats-2023-2025.yml
-  - ../corpus/jurisdiction/allen-county-educational-service-center.yml
-  - ../corpus/measure/allen-county-dual-enrollment-2017-2021.yml
-  - ../corpus/jurisdiction/lima-city-school-district.yml
-  - ../corpus/jurisdiction/lima-municipal-court.yml
-  - ../corpus/measure/allen-county-bridges-2025.yml
-  - ../corpus/office/allen-county-auditor.yml
-  - ../corpus/office/allen-county-board-of-commissioners.yml
-  - ../corpus/office/allen-county-clerk-of-courts.yml
-  - ../corpus/office/allen-county-coroner.yml
-  - ../corpus/office/allen-county-engineer.yml
-  - ../corpus/office/allen-county-recorder.yml
-  - ../corpus/office/allen-county-treasurer.yml
-  - ../corpus/office/judge-of-the-lima-municipal-court.yml
-  - ../corpus/organization/allen-metropolitan-housing-authority.yml
-  - ../corpus/person/brion-e-rhodes.yml
-  - ../corpus/person/john-thomas-meyer.yml
-  - ../corpus/tenure/auditor-2023-rachael-s-gilroy.yml
-  - ../corpus/tenure/commissioner-2025-beth-a-seibert.yml
-  - ../corpus/tenure/commissioner-2025-cory-alan-noonan.yml
 ---
 
 **It is a source about the county that never mentions the county.** Everything it says here is true

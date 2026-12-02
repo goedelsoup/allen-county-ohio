@@ -22,9 +22,6 @@ location:
       1987 Census of Agriculture, Volume 1 Part 35 — Ohio. Table 5 (book p. 202, PDF p. 216) gives
       farms, land in farms and land use for 1987 and 1982. Allen is the second county column on the
       first page of each table, after the state and Adams.
-used-by:
-  - ../corpus/measure/allen-county-farms-1949-1987.yml
-  - ../corpus/question/when-the-farmland-went.yml
 ---
 
 **These two are no longer the whole shelf.** They were catalogued when the eleven other census

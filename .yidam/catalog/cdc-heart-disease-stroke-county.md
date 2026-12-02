@@ -32,8 +32,6 @@ location:
     description: >-
       *Stroke Mortality … 2022-2024*, the same design for the other cause; `kgsi-35re` is its
       2013–2015 predecessor.
-used-by:
-  - ../corpus/measure/allen-county-heart-disease-and-stroke-1999-2024.yml
 ---
 
 **It exists because the other door is shut.** CDC WONDER holds the death certificates and

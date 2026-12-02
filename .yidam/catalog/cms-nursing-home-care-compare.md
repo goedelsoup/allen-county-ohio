@@ -23,8 +23,6 @@ location:
       *Health Deficiencies* — one row per citation, with the survey date, the F-tag, the scope and
       severity letter, and whether it came from a standard survey or a complaint. 287 rows for
       Allen County across the twelve homes, 21 February 2019 to 20 May 2026.
-used-by:
-  - ../corpus/measure/allen-county-nursing-homes-2026.yml
 ---
 
 **The snapshot has a date and it is not the date of the thing.** `processing_date` on every row of

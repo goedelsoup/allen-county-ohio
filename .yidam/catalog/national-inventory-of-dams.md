@@ -17,8 +17,6 @@ location:
   - kind: url
     value: https://nid.sec.usace.army.mil/
     description: The public map and the field documentation.
-used-by:
-  - ../corpus/measure/allen-county-dams-2026.yml
 ---
 
 ## What the corpus takes from it

@@ -24,10 +24,6 @@ location:
       finished in the 1880s. Full text at historicalcollec01howe_1_djvu.txt (4.7 MB). It covers
       Adams through Licking; Allen County's entry is early in it. The formation sentences are
       rewritten and in several counties the attribution is longer than in 1847.
-used-by:
-  - ../corpus/measure/ohio-counties-of-1820-and-their-names.yml
-  - ../corpus/question/namesake-of-allen-county.yml
-  - ../corpus/person/john-allen.yml
 ---
 
 **The OCR of both scans separates words with two spaces and every search here was run against a

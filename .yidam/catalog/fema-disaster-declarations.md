@@ -17,15 +17,6 @@ location:
       OData; `fipsCountyCode` is the three-digit county code within `fipsStateCode` 39, and
       `designatedArea` reads "Allen (County)" on every row, which is the check that the filter did
       what was intended.
-used-by:
-  - ../corpus/event/allen-county-declared-for-covid-19-2020.yml
-  - ../corpus/event/allen-county-declared-for-hurricane-katrina-2005.yml
-  - ../corpus/event/the-tornado-of-11-april-1965.yml
-  - ../corpus/event/the-tornadoes-of-april-1965.yml
-  - ../corpus/event/the-winter-storms-of-2004-2005.yml
-  - ../corpus/measure/allen-county-disaster-declarations-1965-2020.yml
-  - ../corpus/measure/allen-county-household-disaster-aid-2007-2020.yml
-  - ../corpus/measure/ottawa-river-peak-flows-1924-2025.yml
 ---
 
 **What a row is.** Not a disaster — a **declaration**, which is a presidential act taken on a state

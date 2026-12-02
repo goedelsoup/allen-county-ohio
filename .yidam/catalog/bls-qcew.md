@@ -21,11 +21,6 @@ location:
       the county code gives Ohio and the nation, which is how the county's average weekly wage was
       put in proportion. Aggregation level 70 is the county total and 74 the county by NAICS sector,
       one row per sector per ownership code.
-used-by:
-  - ../corpus/measure/allen-county-manufacturing-employment-1986-2022.yml
-  - ../corpus/measure/allen-county-wages-2024.yml
-  - ../corpus/measure/allen-county-commuting-2022.yml
-  - ../corpus/measure/allen-county-government-employment-2014-2024.yml
 ---
 
 **It corroborates the recent figures and cannot reach the old ones.** Its annual county files are

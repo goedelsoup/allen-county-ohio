@@ -33,9 +33,6 @@ location:
       (1964), the full report that supersedes the circular. Its station tables give both 1959 peaks
       at each gauge, which the annual-peak service cannot show because the two fall in one water
       year.
-used-by:
-  - ../corpus/event/the-flood-of-22-august-2007.yml
-  - ../corpus/event/the-ottawa-river-flood-of-1959.yml
 ---
 
 **What an indirect measurement is, and why it is not a gauge reading.** Where no gauge stood, USGS

@@ -22,9 +22,6 @@ location:
     description: >-
       The bulk download, one file per state. It answered every request with an HTTP 500 and was not
       used; the feature service carries the same data and pages reliably.
-used-by:
-  - ../corpus/measure/allen-county-buildings-2019.yml
-  - ../corpus/measure/allen-county-buildings-in-the-floodplain-2026.yml
 ---
 
 **Every row in this county was produced on three days at the end of 2019 from photographs taken on

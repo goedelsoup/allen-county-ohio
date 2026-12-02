@@ -27,8 +27,6 @@ location:
       The oldest volume, fifteen pages, tax years 1936 to 1950. It is a scan with no text layer, as
       are the other four historical volumes and the 2011 file. Seventy-five years of this county's
       tax rates are located, named and unread.
-used-by:
-  - ../corpus/measure/allen-county-property-tax-rates-2012-2025.yml
 ---
 
 **Fourteen of the twenty files carry text and six do not.** Tax years 2012 through 2025 extract

@@ -22,14 +22,6 @@ location:
       Layer 1, polygons — the other 3. A property is in one layer or the other and never both, so
       a county's list is the union and a query against the points alone silently loses the
       historic district.
-used-by:
-  - ../corpus/measure/allen-county-national-register.yml
-  - ../corpus/site/allen-county-courthouse.yml
-  - ../corpus/site/lima-memorial-hall.yml
-  - ../corpus/site/lima-pennsylvania-railroad-depot.yml
-  - ../corpus/site/miami-and-erie-canal.yml
-  - ../corpus/place/delphos.yml
-  - ../corpus/place/spencerville.yml
 ---
 
 **What a row is.** `NRIS_Refnum` is the reference number a property carries for life; `CertDate`

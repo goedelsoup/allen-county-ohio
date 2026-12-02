@@ -23,8 +23,6 @@ location:
       The Map Service Center, which is where the download is found by hand and where the Flood
       Insurance Study report that documents it is served; see
       [the study](fema-flood-insurance-study.md).
-used-by:
-  - ../corpus/measure/allen-county-flood-map-currency-2026.yml
 ---
 
 **The thirteen tables are the point, and twelve of them are only here.** The map service exposes

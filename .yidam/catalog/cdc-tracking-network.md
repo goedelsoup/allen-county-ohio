@@ -28,8 +28,6 @@ location:
       The catalogue: content area to indicator to measure. `indicators/8` is Reproductive & Birth
       Outcomes and `measures/{indicator}` lists what can be asked. Adding `/json` to any of these
       paths, which several published examples do, returns HTTP 400.
-used-by:
-  - ../corpus/measure/allen-county-birth-outcomes-2000-2021.yml
 ---
 
 **It rate-limits anonymous callers and says so in the body.** A burst of requests returns HTTP 429

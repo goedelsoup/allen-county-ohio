@@ -26,13 +26,6 @@ location:
     description: >-
       Layer 1, Watersheds — 175 polygons carrying only `LAYER`, of the form `#1321-Lidarws`.
       These are the assessed areas, and they are nested; see below.
-used-by:
-  - ../corpus/measure/allen-county-petitioned-ditches-2026.yml
-  - ../corpus/measure/allen-county-watershed-boundaries-2026.yml
-  - ../corpus/measure/allen-county-stream-network-2026.yml
-  - ../corpus/natural-feature/hog-creek.yml
-  - ../corpus/natural-feature/little-ottawa-river.yml
-  - ../corpus/natural-feature/ottawa-river.yml
 ---
 
 **This is a different service from [the county's main GIS](allen-county-gis-rest.md).** That one

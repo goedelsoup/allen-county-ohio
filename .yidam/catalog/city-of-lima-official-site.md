@@ -35,16 +35,6 @@ location:
       serving her second term, and calls her the first woman and first African American elected to
       lead the city. It names no predecessor, and the site's sitemap carries no list of former
       mayors; the only "History" page on it is the fire department's.
-used-by:
-  - ../corpus/jurisdiction/city-of-lima.yml
-  - ../corpus/office/mayor-of-lima.yml
-  - ../corpus/person/derry-l-glenn.yml
-  - ../corpus/person/jamie-lamar-dixon-jr.yml
-  - ../corpus/person/jesse-james-lowe-ii.yml
-  - ../corpus/person/jonathan-m-neeper.yml
-  - ../corpus/person/thomas-michael-wa-jones.yml
-  - ../corpus/tenure/lima-council-5th-ward-2026-thomas-michael-wa-jones.yml
-  - ../corpus/tenure/mayor-2025-sharetta-t-smith.yml
 ---
 
 **And Municode is not the way round it, though it looks like one.** `library.municode.com/oh/lima`

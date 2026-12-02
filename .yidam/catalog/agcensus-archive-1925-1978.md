@@ -56,9 +56,6 @@ location:
     description: >-
       1982, Table 1. Prints 1982 beside 1978, and both agree to the acre with figures already read
       from two other books — so it is corroboration rather than a new year.
-used-by:
-  - ../corpus/measure/allen-county-farmland-1910-2022.yml
-  - ../corpus/question/when-the-farmland-went.yml
 ---
 
 **The shelf this corpus said did not exist.** [The farmland question](../corpus/question/when-the-farmland-went.yml)
