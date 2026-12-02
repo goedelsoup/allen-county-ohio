@@ -1,8 +1,8 @@
 # skills
 
-Domain-specific skills available to agents in this repository. Generic skills inherited
-from yidam live in [`.yidam/.vendor/prelude/skills/`](../.vendor/prelude/skills/); skills that require
-knowledge of this domain's corpus or toolkit live here.
+Domain-specific skills available to agents in this repository: the ones that require
+knowledge of this domain's corpus or toolkit. Nothing is inherited from yidam any longer —
+see [the end of this file](#inherited-from-prelude).
 
 Four are expected in this domain. Each reads corpus nodes and answers a question the graph
 gate cannot — a well-formed node and a resolving edge say nothing about whether a
@@ -54,11 +54,11 @@ Fields per skill: filename, name, description, agents that invoke it.
 
 ## Inherited from prelude
 
-| Skill | Purpose |
-|---|---|
-| [`bootstrap`](../.vendor/prelude/skills/bootstrap.md) | Repository initialization |
+None. `bootstrap` was the last one listed here. It made this repository and never runs in it
+again, and upstream stopped vendoring it at cli/v0.23.1 (goedelsoup/yidam#1435) — the re-vendor
+to template v0.17.0 removed `.yidam/.vendor/prelude/skills/` with it.
 
-`judge` used to be listed here. It scores runs of yidam's own bootstrap test harness, which
+`judge` used to be listed here too. It scores runs of yidam's own bootstrap test harness, which
 a derived repository has no copy of and cannot run — and listing it as inherited was the
 visible end of a real problem: it lived in `prelude/skills/`, so it was vendored, and the
 bootstrap skill read it before starting work. It now lives with the harness that invokes it.

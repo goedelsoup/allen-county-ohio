@@ -4,13 +4,18 @@
 # repository. Updated by `mise run yidam-vendor-update`.
 #
 # `commit` is the resolvable pin: it is what the re-vendor procedure and CI
-# check out. `template` is the release tag at that commit, or "untagged".
-# `committed` is that commit's date — how old the vendored prelude is.
+# check out. `template` is the nearest template tag at or before it, `+n` when
+# n commits past, or "untagged". `committed` is that commit's date.
+# `release` is the cli/v* release the pin installs, `+n` when past it.
+# `cli` is the binary that wrote this file, not the one the pin installs:
+# version (build commit).
 #
 # See .yidam/.vendor/prelude/guidelines/directories.md for the re-vendor procedure.
 
 [yidam]
 origin    = "git@github.com:goedelsoup/yidam.git"
-commit    = "29962860d7b093105813599f58f39d587cc4bb7f"
-template  = "v0.5.0"
-committed = "2026-09-07"
+commit    = "d36075cd8e1ca782c828210673f5c5dc0644795e"
+template  = "v0.17.0"
+committed = "2026-11-26"
+release   = "cli/v0.27.0"
+cli       = "0.27.0 (d36075c)"

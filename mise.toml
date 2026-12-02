@@ -33,7 +33,7 @@ _.path = [".yidam/bin"]
 
 [tools]
 # <!-- YIDAM:TOOLS --> written by yidam-vendor-update from .yidam.toml — do not edit
-"github:goedelsoup/yidam" = { version = "0.11.0", version_prefix = "cli/v" }
+"github:goedelsoup/yidam" = { version = "0.27.0", version_prefix = "cli/v" }
 # <!-- /YIDAM:TOOLS -->
 # Rust — the domain computer in crates/.
 #
@@ -96,7 +96,7 @@ cargo clippy --workspace --all-targets --manifest-path crates/Cargo.toml -- -D w
 # `--all`, and the flag reaches further than this workspace. Cargo's own help is
 # "Format all packages, **and also their local path-based dependencies**" — and
 # crates/proximity has one: the vendored geodesics crate at
-# .yidam/.vendor/prelude/domains/geodesics/rust, which it depends on by path because
+# .yidam/.vendor/domains/geodesics/rust, which it depends on by path because
 # that is where the prelude puts it. That directory is read-only, and `cargo fmt` on
 # it is an edit under .vendor/, discarded at the next re-vendor.
 #
@@ -111,7 +111,7 @@ cargo clippy --workspace --all-targets --manifest-path crates/Cargo.toml -- -D w
 # was silently never formatted — a worse failure than the one it avoided.
 #
 # The reintroduction path is real and worth naming: if a future re-vendor ever lands
-# an unclean crate under prelude/domains/, this gate fails again with no legal repair
+# an unclean crate under .vendor/domains/, this gate fails again with no legal repair
 # from here. The response is an upstream report, not a second narrowing — and
 # `both_gates_format_check_the_whole_workspace` in crates/publish/tests/gate.rs will
 # fail if somebody reaches for `-p` instead.
@@ -131,10 +131,12 @@ cargo fmt --manifest-path crates/Cargo.toml --all
 # derivation is the gate, which is what the directory conventions ask of
 # anything outside the corpus that derives from it.
 #
-# These are named `publish`/`site` rather than `web-*`: mise.yidam.toml already
-# defines `web-install`, `web-dev` and `web-build` for yidam's own corpus-search
-# shell under packages/web/, and shadowing an inherited task is a collision that
-# comes back at the next `yidam-vendor-update`.
+# These are named `publish`/`site` rather than `web-*`: mise.yidam.toml defined
+# `web-install`, `web-dev` and `web-build` for yidam's own corpus-search shell
+# under packages/web/ when they were named, and shadowing an inherited task is a
+# collision that comes back at the next `yidam-vendor-update`. Upstream dropped
+# those three at cli/v0.15.0; the names stay, because the reasoning does — the
+# inherited layer is replaced whole at every re-vendor and may claim a name again.
 
 [tasks.publish]
 description = "Rewrite the public feeds in web/src/feeds/ from the corpus."
