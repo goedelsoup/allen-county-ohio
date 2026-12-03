@@ -1,6 +1,7 @@
 ---
 name: edge-audit
 description: Check that every edge in the corpus says what kind of claim it is
+status: built
 ---
 
 # edge-audit

@@ -1,6 +1,7 @@
 ---
 name: jurisdiction-at
 description: Return every jurisdiction and division covering a place on a given date
+status: built
 ---
 
 # jurisdiction-at

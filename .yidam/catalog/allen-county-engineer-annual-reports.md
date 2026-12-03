@@ -4,7 +4,7 @@ description: >-
   The county engineer's annual public report, numbered by issue and reaching Issue 27 in April
   2025. Its Drainage Engineering Department page is the only place the county states in prose how
   much drainage it maintains, under what statute, and since when.
-type: publication
+type: report
 obtained: true
 retrieved: 2026-09-07
 ttl_days: 365

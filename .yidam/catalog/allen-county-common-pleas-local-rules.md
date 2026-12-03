@@ -4,7 +4,7 @@ description: >-
   The court's own local rules, adopted under Article IV, Section V(B) of the Ohio Constitution and
   effective 1 February 2023. It is the first primary source in this corpus written by a court about
   itself, and the only one that states how the county's trial court is divided.
-type: reference
+type: document
 obtained: true
 retrieved: 2026-08-30
 ttl_days: 365

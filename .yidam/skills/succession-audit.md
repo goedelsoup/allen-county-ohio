@@ -1,6 +1,7 @@
 ---
 name: succession-audit
 description: Report gaps and overlaps in an office's line of holders, from its tenure nodes
+status: built
 ---
 
 # succession-audit

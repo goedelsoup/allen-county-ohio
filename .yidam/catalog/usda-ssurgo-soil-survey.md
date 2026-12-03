@@ -17,7 +17,7 @@ location:
       The county's composition is one join — `legend` to `mapunit` to `component` on
       `areasymbol = 'OH003'` — and returns 436 component rows in 79 KB.
   - kind: url
-    value: https://sdmdataaccess.sc.egov.usda.gov/Tabular/post.rest#spatial
+    value: https://sdmdataaccess.sc.egov.usda.gov/Tabular/post.rest
     description: >-
       The same endpoint answers spatial queries against `mupolygon`. Clipping map-unit polygons to a
       township boundary — `mupolygongeo.STIntersection(geometry::STGeomFromText(<wkt>,4326)).STArea()`

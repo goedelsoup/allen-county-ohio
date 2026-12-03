@@ -6,7 +6,7 @@ description: >-
   prints the census before it as well as its own, so five volumes give six censuses. They are the
   answer to a negative finding this corpus recorded a phase earlier: the Census Bureau's own host
   holds no manufactures volume between 1929 and 1963, and archive.org holds all five.
-type: publication
+type: document
 obtained: true
 retrieved: 2026-09-02
 ttl_days: 3650

@@ -4,7 +4,7 @@ description: >-
   Loyola Law School's redistricting reference, which dates the maps in force in each state. The
   corpus uses it for one thing the elections roster cannot supply: which map a given officeholder
   was elected under, and whether it is still the map in force.
-type: reference
+type: other
 obtained: true
 retrieved: 2026-08-30
 ttl_days: 180

@@ -1,6 +1,7 @@
 ---
 name: design-pull
 description: Refresh the design system mirror, rewrite the pin, and report what has drifted
+status: built
 ---
 
 # design-pull

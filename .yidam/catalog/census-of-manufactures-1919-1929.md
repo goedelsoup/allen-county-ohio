@@ -4,7 +4,7 @@ description: >-
   The two state volumes that carry Lima and Allen County between the 1910 supplement this corpus
   already reads and the federal employment series that begins in 1969. The 1919 volume prints 1914
   beside 1919 for every Ohio city; the 1929 volume is the first that reports Allen County at all.
-type: publication
+type: document
 obtained: true
 retrieved: 2026-09-01
 ttl_days: 3650

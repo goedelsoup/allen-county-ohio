@@ -5,7 +5,7 @@ description: >-
   county race and nativity tables that the "Number of Inhabitants" volumes this corpus already
   holds do not, and together they fill the forty years between the 1920 compendium and the
   county's modern counts.
-type: publication
+type: document
 obtained: true
 retrieved: 2026-09-01
 ttl_days: 3650
