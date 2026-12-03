@@ -114,6 +114,9 @@ Untagged inference is the problem the tags exist to prevent.
 
 ## The gate
 
+Before committing, run `mise run regen` to refresh the REGEN blocks and commit the result as a
+`regen:` commit; then run `mise run ci`.
+
 `mise run ci` is what CI runs: `graph-check`, `graph-lint`, and `regen --check`. A commit
 that breaks an edge, orphans a node, or leaves a REGEN block stale fails there. Run it
 before committing rather than after.
@@ -125,9 +128,10 @@ upstream, so it stays right when a gate is added.
 
 That test holds the *list*. It cannot see the compiler underneath it, and for a while the two
 gates ran clippy ten releases apart — the local one passing work CI rejected.
-`crates/publish/tests/gate.rs` holds that half: the Rust version is pinned in
-`crates/rust-toolchain.toml` (what CI and a bare clone read) and in `mise.toml` (what wins
-locally), and the build fails when the two stop agreeing. Bump them together.
+`crates/publish/tests/gate.rs` holds that half: it checks the compiler, the format check and the
+cargo flags. The Rust version is pinned in `crates/rust-toolchain.toml` (what CI and a bare
+clone read) and in `mise.toml` (what wins locally), and the build fails when the two stop
+agreeing. Bump them together.
 
 `yidam lint` gates against `.yidam/lint-baseline.yml`, not against zero. It asks whether
 *this change* made the corpus less clean, because a gate that fails on inherited debt gets
@@ -163,8 +167,11 @@ inside it rather than beside it, so there is one command to remember and one pla
 drift from CI.
 
 **The edge-provenance check.** `crates/provenance`, run as `edge-audit`. Every edge that asserts
-something about the world must carry a `claim_tag`; `instance-of`, `concerns` and `subject-of`
-are structural and must not. It is a `cargo test` in that crate, so `mise run ci` runs it.
+something about the world must carry a `claim_tag` — plus `source:` when `verified` — on the link
+itself; `instance-of`, `concerns` and `subject-of` are structural and must not. `verified` means a
+catalog source supports *that relationship*, not that the node cites something. Run `edge-audit` to
+see the graph's provenance by class. It is a `cargo test` in that crate, so `mise run ci` runs it
+and fails on an untagged edge.
 
 **The publication gate.** `crates/publish`, run as `publish-feeds`. This repository publishes —
 [`web/`](web/) is a public site — so the rules in
