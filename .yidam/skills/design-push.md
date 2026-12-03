@@ -1,6 +1,7 @@
 ---
 name: design-push
 description: Carry a finding back to the design system, halting at the plan boundary for the elector
+status: built
 ---
 
 # design-push

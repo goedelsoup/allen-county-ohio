@@ -1,6 +1,7 @@
 ---
 name: proximity
 description: Return corpus nodes within a radius of a point, ordered by distance
+status: built
 ---
 
 # proximity

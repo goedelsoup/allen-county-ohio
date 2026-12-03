@@ -1,6 +1,7 @@
 ---
 name: ground-at
 description: The survey section a point stands on, and the Recorder volume that abstracts it
+status: built
 ---
 
 # ground-at

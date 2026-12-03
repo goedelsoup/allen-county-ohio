@@ -1,6 +1,7 @@
 ---
 name: boundary-comparability
 description: Decide whether two measures describe the same ground, given the annexations between them
+status: built
 ---
 
 # boundary-comparability

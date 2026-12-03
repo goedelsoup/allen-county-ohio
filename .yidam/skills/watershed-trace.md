@@ -1,6 +1,7 @@
 ---
 name: watershed-trace
 description: Follow flows-into from a natural feature to its outlet, listing the places traversed
+status: stub
 ---
 
 # watershed-trace (stub)
