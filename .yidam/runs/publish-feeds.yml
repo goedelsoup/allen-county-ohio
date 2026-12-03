@@ -1,0 +1,1580 @@
+format_version: 2
+step: publish-feeds
+kind: calculator
+verb: compute
+run:
+- sh
+- .yidam/capabilities/publish-feeds.sh
+input_state: ae8c4556f378b9591dd9f1674b411cdc40f43a363a478e3f6f60c937b291d2dd
+input:
+  commit: cfc7724f7febdf1ee342b38fe730dbdbc84d977d
+  manifest_sha256: c5ebb85f49a0aa7823cf0e0701e49eaa216c46d3fcc91a8dd0472780947fb914
+  config_sha256: debf46c660821b165801b2ff8f6d88c36487e7c41ec701fb74f195e1d39a2265
+  reads:
+  - .yidam/corpus/**/*.yml
+  - .yidam/capabilities/**
+  - crates/*/Cargo.toml
+  - crates/Cargo.toml
+  - crates/Cargo.lock
+  - crates/rust-toolchain.toml
+  - crates/publish/**
+  - crates/chronology/**
+  - crates/placement/**
+  - .yidam/.vendor/domains/geodesics/rust/**
+  files:
+  - path: .yidam/.vendor/domains/geodesics/rust/Cargo.lock
+    sha256: fc72e931e288b520d0b441e665e3188f7510fa68ed5ec4d9f3bfb31c4216c65e
+  - path: .yidam/.vendor/domains/geodesics/rust/Cargo.toml
+    sha256: ccf0fc718cdd1fbeccaa3584ed0e8a8eab58a59958b1af346df5ec40987babfe
+  - path: .yidam/.vendor/domains/geodesics/rust/src/lib.rs
+    sha256: 608b3b6706bd1f923509b6656ceb8480978fa2e1f61fae2c8edf7a16ab7c8bb9
+  - path: .yidam/.vendor/domains/geodesics/rust/tests/parity.rs
+    sha256: 1b8be5de42ec5b74156f47f70ec35e95c1701f37857fe9cf4bae9487d4d27f5b
+  - path: .yidam/capabilities/publish-feeds.sh
+    sha256: 94a6d9050845f30dd43930b3f3c2ebf747cc5ed3568bb21c264af886b541752e
+  - path: .yidam/corpus/division.ont.yml
+    sha256: 6f433becdaedb8434a69874f7561b00d20d5fd64788c24c121a44a03afe2889f
+  - path: .yidam/corpus/division/census-tract-39003010300.yml
+    sha256: 5c14decec4eb8b8d5013b182742e14b1fbd9747bc16b721f2ecc62c3f9303b21
+  - path: .yidam/corpus/division/ohio-congressional-district-4-2020.yml
+    sha256: aefe42b04c4b5a24d2f3c4770a1abcbbf80601c9e9427d63cd5efd7099277d83
+  - path: .yidam/corpus/division/ohio-congressional-district-4-2025.yml
+    sha256: f40853aa4cecce767e71adef0853aef5cc7b99700a247842f0250a53af4c7aed
+  - path: .yidam/corpus/division/ohio-house-district-4-2020.yml
+    sha256: cb39edbc82fd1aadcb14650830aac250f8cef2c98e08d0e8b21690dc855b0f79
+  - path: .yidam/corpus/division/ohio-house-district-78-2023.yml
+    sha256: 9e19fd7ee31a03f974d846f6c5e6720cccf49d73a0c782dce6b973184c91b6f2
+  - path: .yidam/corpus/division/ohio-senate-district-12-2020.yml
+    sha256: f50fd614c7d793f3c166180b6171557dc1b6e0e4b7491ce5859270ad79822ab3
+  - path: .yidam/corpus/division/ohio-senate-district-12-2023.yml
+    sha256: 21f59f7011d90a3331d8c9975526520765eaeb064d27fd0924fffb96a37cb762
+  - path: .yidam/corpus/division/voting-district-lima-1a-2020.yml
+    sha256: 40737258d3ce67db905fce828e97e443d9de8b2aed97f1d9ef881e0e474cf129
+  - path: .yidam/corpus/division/voting-district-sugar-creek-2020.yml
+    sha256: 2928b14f13e181858a22eb09c680c4a0c5ee8af58e9064e6a8cefb28c4f9fc2d
+  - path: .yidam/corpus/event.ont.yml
+    sha256: 5af8c44c5829c46979e4a0efa310bec369263531295571836a59aa536797a149
+  - path: .yidam/corpus/event/allen-county-declared-for-covid-19-2020.yml
+    sha256: 0d9a40bc5544e9c4395eeea8668a6967454922d9d02e14fe5c32791b4d3fd92d
+  - path: .yidam/corpus/event/allen-county-declared-for-hurricane-katrina-2005.yml
+    sha256: a240d2843d213436a32f6c55e56406e78fd86ce95728541d1bb7e1a3657e0c46
+  - path: .yidam/corpus/event/allen-county-jail-raid-1933.yml
+    sha256: 17593a012644ee76f0a13b73d0abd6dc945b8bba48ba1ca7e524d9e529bb84c3
+  - path: .yidam/corpus/event/davis-v-watkins.yml
+    sha256: c69cd1877dbebfe8fce54aa82c778dcb78080b42c4c16f19519652cbbaf5f692
+  - path: .yidam/corpus/event/erection-of-allen-county.yml
+    sha256: da94b400f0d169bbf0e53ae4a4a0ff36924fc61dc2666fc624937f97981f053f
+  - path: .yidam/corpus/event/ford-assembles-the-lima-plant-ground-1955.yml
+    sha256: 23835e601e4addea8cde4634ba5a7aea946e48d60e640655ff3ebec0cf1d0acb
+  - path: .yidam/corpus/event/fort-shawnee-declared-in-fiscal-emergency-2010.yml
+    sha256: 4eab74a31c6abf816b73fee0b1e45c015bb75311f9ac78158bf71a9f203fb76f
+  - path: .yidam/corpus/event/lima-adopts-commission-government-1922.yml
+    sha256: e7f8278a849b7a4ff5b67378ccfdaf46f282418a67f4c8de1fe9f4e45641c543
+  - path: .yidam/corpus/event/lima-oil-strike.yml
+    sha256: 2886bfb37084ee2d4782ae4689f5bf31e569c0edc7dbaed5127adb530d331ed8
+  - path: .yidam/corpus/event/lima-returns-to-mayor-and-council-1933.yml
+    sha256: 61e8f57ba37681d5895b4b4425838e6b4cc6e0cd08f59d2c0ca56aa1fdd30a2c
+  - path: .yidam/corpus/event/organization-of-the-town-of-lima-1842.yml
+    sha256: 601b63a6aa06741e2324990b90edb2f264de100d725758c99bd79652f94f6a70
+  - path: .yidam/corpus/event/ottawa-removal.yml
+    sha256: 473f408c9806702fd6735908c428f7c5e905d8d28c2f86ec9b3e6b04f18634a1
+  - path: .yidam/corpus/event/renaming-of-german-township-1918.yml
+    sha256: 5b9526f6a5296e46bb36d13e5929c9f17355c71c822d62efcb9b4b6fbfb45fa1
+  - path: .yidam/corpus/event/reorganization-of-1848.yml
+    sha256: dbc7fd3b3af83bf1bc79f8c506671b0e1be2e720561fb8b6f156602d90f2df63
+  - path: .yidam/corpus/event/settlers-occupy-fort-amanda-1817.yml
+    sha256: f98ac7d6f0236a218d28802e83a8d803826b7d2bc2cba2a4ee3d7fc84f518bd1
+  - path: .yidam/corpus/event/the-army-builds-at-lima-1942.yml
+    sha256: 553a3630cfcedd65431447685a99a2f97f502b7e8feb08d027d220fcb2de8829
+  - path: .yidam/corpus/event/the-building-of-fort-amanda-1812.yml
+    sha256: 09c01b98103253c8656f343c9f2c7c66472fa1aca21d470fa37a404f2241f15e
+  - path: .yidam/corpus/event/the-buses-replace-the-streetcars-1938.yml
+    sha256: 2f9e1cd99995fa66cdc1fab999f75b0228e5102c14a76889fc4d062d2ca4bd2d
+  - path: .yidam/corpus/event/the-cloudburst-of-1-september-1959.yml
+    sha256: e8aa88475ac1de51e2932caa741c89f3ab56ce779b7fb4a94e354aa4f7c716fb
+  - path: .yidam/corpus/event/the-contested-commissioner-election-of-1920.yml
+    sha256: d4dd38b97c92c8a02f42db5332cb2da3c8f8298491836a3067602caff9af8b5a
+  - path: .yidam/corpus/event/the-execution-of-andrew-brentlinger-1872.yml
+    sha256: 9c169e38c5d4fdf0ca85d3a9569e30d2d9c7210022b0daf140768f68929e45ab
+  - path: .yidam/corpus/event/the-first-electric-car-in-lima-1886.yml
+    sha256: dbc42b7d4edc1fbe1a793783934bd5ee84477838565747819e072e4f677d6048
+  - path: .yidam/corpus/event/the-first-lima-company-1861.yml
+    sha256: f37c36c5d43de7308a8dd1c9d6f38d5f3c9f2596c076ede844a232e4c97d0d62
+  - path: .yidam/corpus/event/the-first-railroad-reaches-allen-county.yml
+    sha256: 01a6edcc2e7bc64d17d3488b165986737647639bc1808c21985cad62afd00f45
+  - path: .yidam/corpus/event/the-flash-flood-at-bluffton-1959.yml
+    sha256: 708038c5af17c1d45bee842010d537a1f2b88fd619bb36ee3190ce6cd43e5ee9
+  - path: .yidam/corpus/event/the-flash-flood-at-cairo-28-may-2014.yml
+    sha256: f38c44aac1e76913c146f7e14439487588156a6ee5fcc2a32e865b7a37da8420
+  - path: .yidam/corpus/event/the-flood-at-bluffton-26-april-2019.yml
+    sha256: 86ca952bb76fe776b93b6e7ef6c8b865d1c024788f08f3c437e7a21b8527e7e2
+  - path: .yidam/corpus/event/the-flood-of-12-march-1939.yml
+    sha256: 0a2588b8a9622b334e5cf7c63c16214c9824020fa2ab5bb771c367353741a141
+  - path: .yidam/corpus/event/the-flood-of-13-14-june-1981.yml
+    sha256: a6bfd342c53fd5831b9d1884529b55ea5f34c44f4dc82b4da689bf2cf5426f47
+  - path: .yidam/corpus/event/the-flood-of-13-15-july-1992.yml
+    sha256: ad232967c4a8a4b2e7756237405f8770c83f52bf775b761c97cbd8ab2d42788e
+  - path: .yidam/corpus/event/the-flood-of-13-february-1950.yml
+    sha256: a4f1c06653b7ecbb1632d2794a0a6f882294b1101b0690f43b31eaf77124a56d
+  - path: .yidam/corpus/event/the-flood-of-14-april-1979.yml
+    sha256: 36f2e6af5dee237aa54f35c03c0780bec521963f5c289bd82b0e016fc8296b9f
+  - path: .yidam/corpus/event/the-flood-of-14-march-1978.yml
+    sha256: 1127ecd5e28e6619af68b9a011eea188dce227c2b41d3921f8ec90814675d939
+  - path: .yidam/corpus/event/the-flood-of-16-july-1915.yml
+    sha256: 5e8ea54301906abf2ebf7c1db266b9aa4093774980616dab1f09008554c1bd16
+  - path: .yidam/corpus/event/the-flood-of-16-june-1946.yml
+    sha256: d22fb03604c04d845b75bbc876f5666e2f98268c906387d06fa01799067b525b
+  - path: .yidam/corpus/event/the-flood-of-16-june-2015.yml
+    sha256: 40baa68a1b3c2e0c86f1bc448c573636bc37d0f795b5ab930047d2f578871679
+  - path: .yidam/corpus/event/the-flood-of-17-may-2019.yml
+    sha256: 1710192ba20490b2c94fc0bec026a47476c07a7d3deb7eca3c7dea2669895894
+  - path: .yidam/corpus/event/the-flood-of-21-april-1964.yml
+    sha256: 8de51aaac9bd8f73c8fdbcc5924911b8a448affa1939ac82c5d605c3022adf96
+  - path: .yidam/corpus/event/the-flood-of-22-august-2007.yml
+    sha256: f000709835121b810fa80600359bf866c38197b7a9d7054a414c05727528bd25
+  - path: .yidam/corpus/event/the-flood-of-27-february-1997.yml
+    sha256: 0444f720156e8ba15ebd0580638edc920fe67de92a8f012ea98576320dde9d9a
+  - path: .yidam/corpus/event/the-flood-of-28-february-2011.yml
+    sha256: 090cf5176428c8954c5f7deb820e38d9a36123af4f1f7bca8d9369f4bfada0dd
+  - path: .yidam/corpus/event/the-flood-of-29-june-1957.yml
+    sha256: 07ebf12496e3754dbfd97edde74b41a5e8502704946dd0c116409d964743670f
+  - path: .yidam/corpus/event/the-flood-of-5-7-february-2008.yml
+    sha256: f34fea1c7a0ff0857e8d3a725fe384d39ac6873c272cefb6982c44b74fc4d473
+  - path: .yidam/corpus/event/the-flood-of-6-june-1947.yml
+    sha256: 9ea2682fa84d045e0688d054f58fb68236220c30378cc544ecb8042db3458e59
+  - path: .yidam/corpus/event/the-flood-of-8-11-march-2009.yml
+    sha256: 3a9924d3e9aeb160e76804c2cc309d217dac5995168b2bc319aba8f888152d87
+  - path: .yidam/corpus/event/the-flood-of-9-february-1959.yml
+    sha256: e1b562d3c86d41f24bf2c9c0e0d964f19902beaa22b1736afc6014dbee6478b3
+  - path: .yidam/corpus/event/the-incorporation-of-delphos-1851.yml
+    sha256: c6ecb6a4d67d9b1093c868c469600d4550bca3d579ad1387c83e3104d7da3442
+  - path: .yidam/corpus/event/the-lima-news-strike-of-1957.yml
+    sha256: ec37b9508f3c3e28923c4c657939a7d5e3db22fbd88ffd227aa202544b854be1
+  - path: .yidam/corpus/event/the-mob-at-the-allen-county-jail-1916.yml
+    sha256: 24851623f044067c38e1e12bae46ba0627dff1684dde6736e7e6be1c034a7c10
+  - path: .yidam/corpus/event/the-naming-and-incorporation-of-bluffton-1861.yml
+    sha256: 38a3f188292e864743e5a70d56e3aaaf83ea83761f0c8b6d38bcd486ac140961
+  - path: .yidam/corpus/event/the-organization-of-cairo-1875.yml
+    sha256: d38970fa3d7c01baaab8997a97335b1bb573087cd991ac781ae5b45503a1cf5e
+  - path: .yidam/corpus/event/the-ottawa-river-flood-of-1959.yml
+    sha256: c4db8e57ec401b92e813241a2cf61e9343b716730eff0780e888626befad7cfb
+  - path: .yidam/corpus/event/the-storm-at-beaverdam-1950.yml
+    sha256: 5e7c34c54b7a8e6bf5f40582a5c239976009e6377e104f047b54548b4d18a326
+  - path: .yidam/corpus/event/the-storm-of-16-18-may-1943.yml
+    sha256: 1bf1a469b840d3d8f9a5dae9d3cfae8311d79b2dec55d906801adcce80ad3d6f
+  - path: .yidam/corpus/event/the-tornado-of-11-april-1965.yml
+    sha256: 7a904a025850713a56d9a1a21381dcb5d006c6eda742cb4cca3dc0fc502ca55d
+  - path: .yidam/corpus/event/the-tornado-of-19-july-1950.yml
+    sha256: d4b213b4846612b7b21ac6364b0328e1718500ed365d8685547fa2d6ffcab11a
+  - path: .yidam/corpus/event/the-tornadoes-of-april-1965.yml
+    sha256: 5f3620580370a2146d39b0d3f084d61e0f3a14126f0f76517845d369e2e2e403
+  - path: .yidam/corpus/event/the-united-states-buys-the-tank-plant-ground-1951.yml
+    sha256: fa4a470bffa343756e4ef8edbc1c99f237cfabebadb987265779225b7193da11
+  - path: .yidam/corpus/event/the-windstorm-of-22-june-2006.yml
+    sha256: fae060683684798d28549bb9a3aefde0ead2ab9abf559721077a11f689c68fe9
+  - path: .yidam/corpus/event/the-winter-storms-of-2004-2005.yml
+    sha256: 605a4a2c586f84ebb95723c2f962d176f15560e62691a1a106fad55eda49c835
+  - path: .yidam/corpus/event/the-wood-party-reaches-sugar-creek-1824.yml
+    sha256: 7180df09523e18fd9aee4b6b0221705bc47333f8e8793777afc8cde0bc7e19b2
+  - path: .yidam/corpus/event/treaty-of-st-marys.yml
+    sha256: b5b7b4ca0a139b4adff8e4c0b78b23e7775dc70da9e49169a5e0916ffed43296
+  - path: .yidam/corpus/jurisdiction.ont.yml
+    sha256: 4e525975a1600d25de6733f96f65d2f261c14875a2042743224173302ba2a6fc
+  - path: .yidam/corpus/jurisdiction/allen-county-court-of-common-pleas.yml
+    sha256: a3b2fd757ac3485f026284e572e4ac9b9b90a9c471fb75ca59183de8d9dfbed8
+  - path: .yidam/corpus/jurisdiction/allen-county-educational-service-center.yml
+    sha256: 53c479cc99af30dea34676812bf315e518fb6ccec9d0ca2523dcab2135421f55
+  - path: .yidam/corpus/jurisdiction/allen-county-government.yml
+    sha256: 5979917d88b69e86383f3d37888f7bd04179960ce29af26b2c1d925b6a1272d8
+  - path: .yidam/corpus/jurisdiction/allen-east-local-school-district.yml
+    sha256: 1ae46bce530df342eb74094423af6ff4e2e7c8038320eb4bf0a6cef6a5a586bd
+  - path: .yidam/corpus/jurisdiction/amanda-township.yml
+    sha256: 6ced0e1bcd30d65edfdfeb852e994330b5a82fdbfe953e6187bf9a31eacfe703
+  - path: .yidam/corpus/jurisdiction/american-township.yml
+    sha256: e415db4929b3545259c369910bf4b36f22af81798ebbc904b152fed8a65a5430
+  - path: .yidam/corpus/jurisdiction/auglaize-township.yml
+    sha256: ce1a9deff7deb85ee9955cbc82818ea54fd6ec1a8ddc46c7d01239827e573fe3
+  - path: .yidam/corpus/jurisdiction/bath-local-school-district.yml
+    sha256: f28775982f54289361ef4a670804d94422f4c54da019332b9f8b0123e147c25a
+  - path: .yidam/corpus/jurisdiction/bath-township.yml
+    sha256: f4bfde6ce504b8e4d5a9779949d7c55432cd76e2281a4765b73eae4e0693d28f
+  - path: .yidam/corpus/jurisdiction/bluffton-exempted-village-school-district.yml
+    sha256: f24daa6976a3b51c30814ad4a70dbd9d56828cff32dfcd3274505f2f349fecea
+  - path: .yidam/corpus/jurisdiction/city-of-delphos.yml
+    sha256: 31678a61a7fb189e15348d7675e3d8bf485cff92cb2f0b000e55c5bd27fc79dd
+  - path: .yidam/corpus/jurisdiction/city-of-lima.yml
+    sha256: e774f3902f8b769faac6d310f926c62ad4d5f6df4b12c168d2414e3ab966e24b
+  - path: .yidam/corpus/jurisdiction/columbus-grove-local-school-district.yml
+    sha256: dad5b570ab68aad90a15c9c05eb7ed893842375d74b93e697affab6abba0d6d1
+  - path: .yidam/corpus/jurisdiction/delphos-city-school-district.yml
+    sha256: 4fccf5decdfa3df220cdbe53010dc59fb1107a131f94cc8156fcb293df259abf
+  - path: .yidam/corpus/jurisdiction/elida-local-school-district.yml
+    sha256: 87774f9fdc9a2b93bc046d591034332c53ea8b675f9b3ca34d0c613d9121e9cf
+  - path: .yidam/corpus/jurisdiction/jackson-township.yml
+    sha256: 59e35259e8ec8f23df90cf767e4a34d8035d8d3487cf2f191bec3f0d949b26cb
+  - path: .yidam/corpus/jurisdiction/lima-city-school-district.yml
+    sha256: 80e18f10942ea6b87cb0a920bdc2d55445e138c09dd71e9476853b54f806e40f
+  - path: .yidam/corpus/jurisdiction/lima-municipal-court.yml
+    sha256: 616d3cf9ded59a361cb679e1017237a71abf548d1f3282167132e51acf84bb34
+  - path: .yidam/corpus/jurisdiction/marion-township.yml
+    sha256: 08a2518b9ad9b54648440788993c81c483395c4c5e8164379eb54e2f231ee537
+  - path: .yidam/corpus/jurisdiction/monroe-township.yml
+    sha256: d826f09691abc0ea240069141ab480c6a6e9ece827d8b8e925fe73713d3bf82e
+  - path: .yidam/corpus/jurisdiction/pandora-gilboa-local-school-district.yml
+    sha256: 90d35ae3297a211c1a908bbf68561117c3aa9d2fe4cc16445f932b40d5cd5097
+  - path: .yidam/corpus/jurisdiction/perry-local-school-district.yml
+    sha256: 7ee91b0294fbb4456e301da7f9a346531309b487d6b48f1facc576bd6ffca1ab
+  - path: .yidam/corpus/jurisdiction/perry-township.yml
+    sha256: d1bcc6961cc0add234136af5e360e78d2ea690315d8368a8aceca373297ddb74
+  - path: .yidam/corpus/jurisdiction/richland-township.yml
+    sha256: 66c006e91142b30eec6705796e4348ff9a5c60ba1072b27066f1cae74835bc73
+  - path: .yidam/corpus/jurisdiction/shawnee-local-school-district.yml
+    sha256: 83a5a1686cbb8856b974cd57577dbb76f226ebcbd1befd9d55e14c00415b9199
+  - path: .yidam/corpus/jurisdiction/shawnee-township.yml
+    sha256: cf7a68b42072479eb8d1c8cc683fa4d975221452e0324a80fc396bcd784487e3
+  - path: .yidam/corpus/jurisdiction/spencer-township.yml
+    sha256: afdf8d7f34ec193acd2e0376e6990679ebf4aa8ac4f1a2d00a021ac3f4295149
+  - path: .yidam/corpus/jurisdiction/spencerville-local-school-district.yml
+    sha256: d40dfae429af276e0035144c12d73275c6ebfd34c5647e28338f0232557e24a6
+  - path: .yidam/corpus/jurisdiction/sugar-creek-township.yml
+    sha256: bb3441fa9c443736547fc6d82c18e7ce4a0d4a85ffc96c1d88d829c46a2da2ba
+  - path: .yidam/corpus/jurisdiction/third-district-court-of-appeals.yml
+    sha256: 4019d9f7acc701280464596d8bb50a51b53f8ca8fc01540b0ad8e44d88ca570a
+  - path: .yidam/corpus/jurisdiction/village-of-beaverdam.yml
+    sha256: 7c86e990c4be1e754ace1f78da0c836dd94643e43a255a01f39ce0e7dfd8dd51
+  - path: .yidam/corpus/jurisdiction/village-of-bluffton.yml
+    sha256: 78696fbb803370669b7df138257f4b851e163c4bc81e37e6ba10abc1b8151c19
+  - path: .yidam/corpus/jurisdiction/village-of-cairo.yml
+    sha256: aba6bf00f728559ebe7270c8484b59191c609ea95729500412f0a8908dfbc7b8
+  - path: .yidam/corpus/jurisdiction/village-of-elida.yml
+    sha256: b2e8eb6be14ac49433f49788b9e15d586745b7c8e8fc36b35b1f8facf3d1646f
+  - path: .yidam/corpus/jurisdiction/village-of-fort-shawnee.yml
+    sha256: c894ba648176a2723071acf22d25cf5d4279bcf70a97e3741f82032be8881980
+  - path: .yidam/corpus/jurisdiction/village-of-harrod.yml
+    sha256: 4e73cf3481f29d1f85ba1edca205c888e167d1b019a624877352d323b9ab0b60
+  - path: .yidam/corpus/jurisdiction/village-of-lafayette.yml
+    sha256: 2ffcba494fd57e11b353b04948fd0200b918c21983d3e110ad85f2bf2197bf0d
+  - path: .yidam/corpus/jurisdiction/village-of-spencerville.yml
+    sha256: 08ac23137030199e05b3c1bd93e2ba1902e2f95367a44243c64990e30d5827bb
+  - path: .yidam/corpus/jurisdiction/waynesfield-goshen-local-school-district.yml
+    sha256: 0acbf7746b44ff18986fe7ed1a457b5b59461e660847948a91ed6049a6766208
+  - path: .yidam/corpus/measure.ont.yml
+    sha256: d76f03a07fb0f080b5c6489b3a9a7ea3dfd40a334158c11b7c17d0cb0aecff93
+  - path: .yidam/corpus/measure/allen-county-advanced-coursework-2021.yml
+    sha256: 325fff4b250a1dd8adccabea2c83e5a8978eabcec7950b0cd234887dcd12807d
+  - path: .yidam/corpus/measure/allen-county-against-ohio-1980-2008.yml
+    sha256: 1cd4a829a2f4957c960250eb61a70f181168d72231ccc12b51171130622c203d
+  - path: .yidam/corpus/measure/allen-county-age-structure-2023.yml
+    sha256: f115e86f2c766b681d3237cd6a0e58f0c5702b5cdd4ee560a214e38f38ab6b06
+  - path: .yidam/corpus/measure/allen-county-air-quality-1980-2024.yml
+    sha256: 0c042e8e9097e88e3d5bf671a8f02ea5bb74ac9ce95a4a7a9070410ff771dd31
+  - path: .yidam/corpus/measure/allen-county-annexations-1990-2024.yml
+    sha256: b9b80b105f6326669b3722bf5318a443b1506db3ddd181b4c96358feca969416
+  - path: .yidam/corpus/measure/allen-county-annexed-area-1960-1970.yml
+    sha256: bcad57869481129ef95c8cb21101018d1e3255f1e20cc02ab3c1c3677c75a242
+  - path: .yidam/corpus/measure/allen-county-assessed-valuation-2010-2023.yml
+    sha256: 82f261e12c6e204af6c838703a6481b10fef80849f9c0bf6fc9c2733e66d2e1a
+  - path: .yidam/corpus/measure/allen-county-attorney-register-2026.yml
+    sha256: 57074646c095b31b438733d85e1b5b2d83ababe12b5644c711d230bec1ab2e2b
+  - path: .yidam/corpus/measure/allen-county-audits-1999-2026.yml
+    sha256: e86c66a583d6d7ca33288ebccf5cfd4d57d6a3f1bd801593f61a3e329271e583
+  - path: .yidam/corpus/measure/allen-county-ballot-1956.yml
+    sha256: 4618584ba640f57fa6c028e99896653f810a2b6410b441f6f11cbe9c8795866c
+  - path: .yidam/corpus/measure/allen-county-ballot-2006.yml
+    sha256: 1fb4db35ea417cdee405149941773c0bf4985c69b516301fe1b8c0d941bd03bb
+  - path: .yidam/corpus/measure/allen-county-ballot-questions-2003-2012.yml
+    sha256: 4e3bc612a491f6e6f24968b41510d97242ef6a1b354edee223252e1b354b3d52
+  - path: .yidam/corpus/measure/allen-county-birth-outcomes-2000-2021.yml
+    sha256: 83e20950720dded7b4960ac0a368307fea834ead506d263be38c4b7a51f9ecaf
+  - path: .yidam/corpus/measure/allen-county-black-community-1916-1921.yml
+    sha256: bd9e07845891f8c7327cc4d4946061805add5f5987ee02cff4b64b3fde5c960d
+  - path: .yidam/corpus/measure/allen-county-bridge-condition-1992-2025.yml
+    sha256: 676b6187432cd7dc7fd0b0a6e29b4d156d8208dabc6bfa52a41c1551cb489516
+  - path: .yidam/corpus/measure/allen-county-bridge-crossings-2025.yml
+    sha256: 62ab5b6c29f5ecece1141fb9ac64718e4692f6744b02f0b258f3a14a58e284ca
+  - path: .yidam/corpus/measure/allen-county-bridges-2025.yml
+    sha256: 38487a172395445dec30d479a085bc70c89df629a79ff9589c16d17c27f8dfdd
+  - path: .yidam/corpus/measure/allen-county-building-permits-1990-2025.yml
+    sha256: a979c76d5e0544ac7f8a4dab917a60c44ebb3ff1874c2ce91f5666ad667507a2
+  - path: .yidam/corpus/measure/allen-county-buildings-2019.yml
+    sha256: 46ecf5709e7bea1f124e1ac85507c5a01208fb33c11ff42a686ea5a11317ba74
+  - path: .yidam/corpus/measure/allen-county-buildings-in-the-floodplain-2026.yml
+    sha256: b9904972ff6264eeadc43018782fef792402b3eefc4619ed262b68b4454c5f57
+  - path: .yidam/corpus/measure/allen-county-cancer-2018-2023.yml
+    sha256: 38a6e31940d8c43d14b3864ad7891f307a222aae9d848fa7f04d6e1552519ccb
+  - path: .yidam/corpus/measure/allen-county-children-2010-2024.yml
+    sha256: 9da48cd5489a6132e73b153f82dea4145dea45d2e846a808a4328d15b4d89f43
+  - path: .yidam/corpus/measure/allen-county-chronic-absenteeism-2013-2022.yml
+    sha256: 91276642c24900a4e7182736fb221fb7a10fde2ad670a60446c00d27994ba32e
+  - path: .yidam/corpus/measure/allen-county-churches-1906-1921.yml
+    sha256: fbbdca999218e86fa32c96a255ce02c4b17424234a488bb928a4ae4d9a19cb47
+  - path: .yidam/corpus/measure/allen-county-civil-war-dead.yml
+    sha256: 6c666dedd53caa9e794817280a24515f70c1031cf2ff35fb48c9a504bdacb6f0
+  - path: .yidam/corpus/measure/allen-county-civil-war-service.yml
+    sha256: 46fdfd5bcde120d614ee300362d5281322cc3688cb4d2a048770eed6532aa2bb
+  - path: .yidam/corpus/measure/allen-county-college-enrollment-2010-2023.yml
+    sha256: 8e027d419160064691206a6f89b56eaa09d099b9856c5f9ae135976a55cd0b5d
+  - path: .yidam/corpus/measure/allen-county-commissioners-1831-1920.yml
+    sha256: 4d19d7b5cbbf639a1dbdd7f51881aeab5143297e20b7e946b9b3fbad2261c1ff
+  - path: .yidam/corpus/measure/allen-county-common-pleas-bench-1833-1920.yml
+    sha256: f701bbe6ce4ce6514450b361d41829faf28489015d99acc77b6f771658ca607d
+  - path: .yidam/corpus/measure/allen-county-commuting-2022.yml
+    sha256: a20f2507610e59ae0d9cb10d465c9013d384107713ab520eea47e6d4b039ad6b
+  - path: .yidam/corpus/measure/allen-county-conduit-debt-2010-2023.yml
+    sha256: d6be92857b4fbc0e27bea08e4a0f19ae2ad6a6cd4037f51ab404b9ac73552bcc
+  - path: .yidam/corpus/measure/allen-county-congregations-2020.yml
+    sha256: 65508c709cc8fce21bff07f96ebba8c3a59dbf99b329770048b3fdb82fa85840
+  - path: .yidam/corpus/measure/allen-county-course-offerings-2013-2021.yml
+    sha256: bad4d61edcced753dd22070b61ef7e3c6d99c1477329e83571a84d3891c52c9f
+  - path: .yidam/corpus/measure/allen-county-court-caseloads-2007-2017.yml
+    sha256: eee9651b4d85bc8e97abbdc1b5cf09a595d1c23c5da5ffa70b1f00a4986753d3
+  - path: .yidam/corpus/measure/allen-county-coverage-types-2023.yml
+    sha256: 40794b30f2c6697a41a9ae4228bf755bd64a451b62e472ce2d3b7fc22b8dd4b5
+  - path: .yidam/corpus/measure/allen-county-covid-by-zip-2020-2023.yml
+    sha256: 996c3464e629a7cbe126a151cd4559ab1034abebf5d88a40923c1e0a730795ef
+  - path: .yidam/corpus/measure/allen-county-covid-cases-2020-2023.yml
+    sha256: 01aa3451799e6528368808579abeb7d1ce38c185b6dca491ac3d5f23052648d7
+  - path: .yidam/corpus/measure/allen-county-covid-deaths-2020-2023.yml
+    sha256: 0e0bdd5149d4a9ebb3d730f66b91becda1133909dad3fc0fc053d07145516516
+  - path: .yidam/corpus/measure/allen-county-covid-place-of-death-2020-2023.yml
+    sha256: 8c63b9f7f670cab230bf73101c7b6ec094c841a07e7e64dede358aa49b990695
+  - path: .yidam/corpus/measure/allen-county-covid-vaccination-2020-2023.yml
+    sha256: 0173f43c4bdb2e7e71575e5c7abaea62731aeee153827602907a203d668d1a42
+  - path: .yidam/corpus/measure/allen-county-crops-2022.yml
+    sha256: eed035ccc365b67e0a116ca8a76b778196caab86b46967b3b6919ee03b60b865
+  - path: .yidam/corpus/measure/allen-county-dams-2026.yml
+    sha256: c04d2ddfc4e70c21bb2dc4786c6d79a91075254828793a7b9d9125adb6416550
+  - path: .yidam/corpus/measure/allen-county-developed-land-2001-2021.yml
+    sha256: b9ce2ec587bb415cf7d4eac93a5f9d6beaab8fca3836f626907dfbdfaa97e7a9
+  - path: .yidam/corpus/measure/allen-county-disaster-aid-applicants-2005-2025.yml
+    sha256: c1f1e2b156f5a4ce574fa67613e5b1b3c556128e0f672730e3ce5385a62fe273
+  - path: .yidam/corpus/measure/allen-county-disaster-assistance-2005-2025.yml
+    sha256: 81febeb4d99120ea49280d6bc78f9f0954f00ba5d1a560df9a1e8b8ddb991b11
+  - path: .yidam/corpus/measure/allen-county-disaster-declarations-1965-2020.yml
+    sha256: 14100c7bc8677d35a09dabe0d99ccaf8fd8751c3380131c478690d66ac23b313
+  - path: .yidam/corpus/measure/allen-county-distance-to-the-sea-2026.yml
+    sha256: 37b24c8b77f6ff35af823f1c031655bcb57187af8400517eb5055b1389bf5304
+  - path: .yidam/corpus/measure/allen-county-domestic-animals-1910.yml
+    sha256: 1cdb0b2ef81c14088e60af6b2d6ad6c3f3f0dc1500d02fd87f94ba8cc8c5dd76
+  - path: .yidam/corpus/measure/allen-county-drug-overdose-deaths-2020-2025.yml
+    sha256: f4a930023b3830b3a2a4ef5328c97df03b1e3be1c87fa5fb50da87f2cecd8bbc
+  - path: .yidam/corpus/measure/allen-county-dual-enrollment-2017-2021.yml
+    sha256: 2059473dfb9b38fc5757ecde95e2d401d014f47e8b477dff45ef9e747e35fd85
+  - path: .yidam/corpus/measure/allen-county-early-deaths-by-cause-2020-2022.yml
+    sha256: 10e801070c0f274d77ffc6deb646ee1990303cc905c31e7d20cc2f86c28196f6
+  - path: .yidam/corpus/measure/allen-county-educational-attainment-2009-2023.yml
+    sha256: 7ffa7f43bf0148dc77b43a4ce9474cb9771b4285a26b615256abc1963892211e
+  - path: .yidam/corpus/measure/allen-county-elected-seats-2026.yml
+    sha256: a9c279718cea0d5d41b462dacb0027103904d5cf935b6e10306f29ce2e892dac
+  - path: .yidam/corpus/measure/allen-county-elevation-2026.yml
+    sha256: 78551217c7b0bad0df7b0133b282bfc9da906571e135474e4393b2cdc0fe0b36
+  - path: .yidam/corpus/measure/allen-county-employment-by-sector-1986-2022.yml
+    sha256: 3d691bbb43458bb52d976932f0c84d5f69661f71bc9fffa35117245609da0dec
+  - path: .yidam/corpus/measure/allen-county-evictions-2001-2018.yml
+    sha256: 15000e699a9256980351c0dc31ab8200ea0e0e5eeb955c4cba11301899e833bc
+  - path: .yidam/corpus/measure/allen-county-farm-output-1909.yml
+    sha256: 5d05b5fe9434e76a556cfb319c13f4b6eef4e6ab8c513a1cfdba5758890f0807
+  - path: .yidam/corpus/measure/allen-county-farmland-1910-2022.yml
+    sha256: 53fa6e45de0f07c2b9f3fbe433e1ee3b8a6cc3cca260877e20a5432830e37ee2
+  - path: .yidam/corpus/measure/allen-county-farms-1900-1910.yml
+    sha256: 327a7e7bb86506373853f0610d2f476bd9248497d554e8e475df28a336778aed
+  - path: .yidam/corpus/measure/allen-county-farms-1949-1987.yml
+    sha256: 995a91835e294e19f47ff51b9de0f7742477ea401323d8611e5ff911749eaf39
+  - path: .yidam/corpus/measure/allen-county-farms-2002-2022.yml
+    sha256: b1e9261b1d879d1c69d235b762781732d92f9a6383c117d4ceac72d7e1504ce7
+  - path: .yidam/corpus/measure/allen-county-federal-aid-highways-2018.yml
+    sha256: c9c7755f422126b5116d6e88fbeac71620a0d496ac1b29ad1aa329b94d8deebb
+  - path: .yidam/corpus/measure/allen-county-federal-contributions-1980-2024.yml
+    sha256: 8525a14a68c499ee8414bff0f32c9c9019fd744f11dabf3482b1128ea20fd69b
+  - path: .yidam/corpus/measure/allen-county-findings-for-recovery-1999-2026.yml
+    sha256: a7500cd151508dddafa47cbd3375dbce6daddca624f75ce79b33e8cebb745356
+  - path: .yidam/corpus/measure/allen-county-flood-hazard-2026.yml
+    sha256: a05a88543435ae8693901e15c2954ab8123418584b3bb87beae3762003fbe927
+  - path: .yidam/corpus/measure/allen-county-flood-insurance-1978-2023.yml
+    sha256: 2fae24c0fcdb6df81662c679508a8eccce5369b9760a945e8d6a7dadf63461ee
+  - path: .yidam/corpus/measure/allen-county-flood-map-currency-2026.yml
+    sha256: 3f81f9fd81cf7808585e09ce0525e996af51003644fcfb126ceceb130101fff8
+  - path: .yidam/corpus/measure/allen-county-foreclosures-and-evictions-2007-2017.yml
+    sha256: bd399b48eea819f643ef8ac3b9a53352b3e3adf6089872bea475bcabe97d030c
+  - path: .yidam/corpus/measure/allen-county-foreign-born-1920.yml
+    sha256: cdb92acb401ec77088a85fa845baff13073a46b317c33f3a654037b656bb44df
+  - path: .yidam/corpus/measure/allen-county-foreign-born-1930-1950.yml
+    sha256: d9e0a39c8b033f54dcd531f0606c080e2ee38071699c3895cfa3defaaddbbe58
+  - path: .yidam/corpus/measure/allen-county-frost-free-season-1902-2025.yml
+    sha256: a309ccdd6470c42098f1051035703fead9b6ad69e5d14cc02bc966cbd9f728ab
+  - path: .yidam/corpus/measure/allen-county-funds-2025.yml
+    sha256: 8cce118ce443fda395f4f19c871cea2283e53e4d8024ccb863a11000f9511d4f
+  - path: .yidam/corpus/measure/allen-county-general-assembly-1833-1906.yml
+    sha256: 2d18302f389cc20cfcada1dbe5bc06c0f312bd2ff8dcebcceeff9a02437d1f75
+  - path: .yidam/corpus/measure/allen-county-general-fund-2025.yml
+    sha256: 506bc879f6fe10507b7dcdc5ec9b2f5fc7b26ab7565d3213be22805dad04b3a0
+  - path: .yidam/corpus/measure/allen-county-government-employment-2014-2024.yml
+    sha256: 530f46fb6ca172e1a978852e617d6d05b853742e45a95f66c71fccdadaa1886c
+  - path: .yidam/corpus/measure/allen-county-governments-and-their-employees-2022.yml
+    sha256: 638f520f560389779a0bbd740830c02ddecda2004d09c2a00532902d92bda9a6
+  - path: .yidam/corpus/measure/allen-county-governor-vote-2002-2018.yml
+    sha256: ad5a16ea4a2a032f093486b872b728cc49d95027e36bdb0c4049780e0b0c8aa3
+  - path: .yidam/corpus/measure/allen-county-governor-vote-2018.yml
+    sha256: 154e3688a338c0562ecfd7c9b197772caa72cce40a0ccb20cc1a643a340793c6
+  - path: .yidam/corpus/measure/allen-county-graduation-rates-2010-2019.yml
+    sha256: 8c91db490aea0064e3943b1b7524881a9db83f9ded6fa8760fcb82ca0c493ba6
+  - path: .yidam/corpus/measure/allen-county-groundwater-1962-2026.yml
+    sha256: 4ead63f57115964625e89a7f83d5e465cc1628b85670f3c9405e45862062f905
+  - path: .yidam/corpus/measure/allen-county-group-quarters-2020.yml
+    sha256: 876ff83ea96454a1d5f9c4a9e5cb67547bf8d56d82516b5ec8f852db93ddd57f
+  - path: .yidam/corpus/measure/allen-county-hazard-mitigation-2003-2026.yml
+    sha256: 1fad40463a365f2ed840bf0966168d88da1a3339b03df6166c67606358fec079
+  - path: .yidam/corpus/measure/allen-county-health-2023.yml
+    sha256: 3b8b154e5acf9f6fb685b29912b398c772a99f791a5bda9f7adbed67d19afaca
+  - path: .yidam/corpus/measure/allen-county-health-care-employment-2010-2022.yml
+    sha256: 8c10266042c68416b2763c07486215b55b3e060a20b0ce7e65b7455835a37e0d
+  - path: .yidam/corpus/measure/allen-county-health-insurance-2008-2024.yml
+    sha256: 8ed953a109a4ee8ba0cd0599984085ff8f5b9f2120cbdaeb898b24d80d398756
+  - path: .yidam/corpus/measure/allen-county-health-workforce-2023.yml
+    sha256: ed10bb4ca5ee1e524a33be81d8599bd487c1a92b1da5d6d9a685e6b93dc12a26
+  - path: .yidam/corpus/measure/allen-county-heart-disease-and-stroke-1999-2024.yml
+    sha256: b60741891e53390ddb127690950f321e9153e70f6ce98f312569fc405b4dc4c9
+  - path: .yidam/corpus/measure/allen-county-higher-education-2023.yml
+    sha256: 23e9b16d501d468371ec4cefd4d48f8d27caa27364fc9ee1f488b6dc4e09c63e
+  - path: .yidam/corpus/measure/allen-county-home-lending-2018-2024.yml
+    sha256: 2abcb431930da1a23a4045136fb086f2b1f8abd8846e2b7f98d68d575df14a80
+  - path: .yidam/corpus/measure/allen-county-home-lending-2023.yml
+    sha256: fff2f3e15e6a688eaf9ef81e61dacf384493df37097af336bd187ce7af347b19
+  - path: .yidam/corpus/measure/allen-county-hospital-activity-2011-2023.yml
+    sha256: 6c28eca6ba24fb2abb9199ba5da0352358d000354f7305bed93923f031350ca0
+  - path: .yidam/corpus/measure/allen-county-hospital-beds-2011-2023.yml
+    sha256: ef98fa9ab4fb358729147e86ee6da079c679d6878764e2ed77da0afaf23d3445
+  - path: .yidam/corpus/measure/allen-county-hospital-employment-2011-2023.yml
+    sha256: 757b332a0788b69c8ab3d265af05138fdbc4587383896781bf7767a8efdf4ef4
+  - path: .yidam/corpus/measure/allen-county-house-prices-1975-2025.yml
+    sha256: ec732947a55f0ec7c4b39798c2ae7916dafd33ca34f2c416cfa72c2e32687c33
+  - path: .yidam/corpus/measure/allen-county-house-prices-by-tract-1986-2025.yml
+    sha256: 8365b4c86f2f19d8068fd9da3307c53f6679ae9b89122034b35643e8834305f8
+  - path: .yidam/corpus/measure/allen-county-household-composition-2023.yml
+    sha256: bd92507338077084e05e19986b3e1698eec3df84435ba04633205671bd6b58d9
+  - path: .yidam/corpus/measure/allen-county-household-disaster-aid-2007-2020.yml
+    sha256: ce0c16e642451d65aec502dfc72004fb70bbd510091def0cb0f57c84b9fac81f
+  - path: .yidam/corpus/measure/allen-county-household-income-1989-2024.yml
+    sha256: 1bf17ea7e8bd01b891936674dfce3ce398dc1a86a23146520156b89df6a4a1a3
+  - path: .yidam/corpus/measure/allen-county-households-1970-2023.yml
+    sha256: e22cfdb8dc18a06fd44eac0a04b3da3387febf94be74918bb03febe5b0f2f1c0
+  - path: .yidam/corpus/measure/allen-county-households-by-place-2020.yml
+    sha256: 47fbadc79d18fc27475eaac9fd0b5aeec00f3736cbd164016a056e865b2b31ef
+  - path: .yidam/corpus/measure/allen-county-housing-1990.yml
+    sha256: 902a910313429dbb8527699e7a222b2fa3efc526100997e8939e853e90917399
+  - path: .yidam/corpus/measure/allen-county-housing-age-2023.yml
+    sha256: a2fd3975098b036ed0231213199afcb9e90bff554edbb101eef3470b16db7d1e
+  - path: .yidam/corpus/measure/allen-county-housing-cost-burden-2006-2022.yml
+    sha256: 0254880bee7c5ee23910609d8c5bf132bd63d1d81f3712e2d644fa7c6462bc2a
+  - path: .yidam/corpus/measure/allen-county-housing-facilities-2023.yml
+    sha256: ebaa7231813a4f6bb961412a2b0842ce818c2b3c928a37289ef2d3b63bc2a9d5
+  - path: .yidam/corpus/measure/allen-county-housing-stock-2023.yml
+    sha256: eaae9a81d4409bab9eb3eb1b8c9ecde13cf4c3bdbd744da6fbf4dcd0abee23e4
+  - path: .yidam/corpus/measure/allen-county-housing-structure-2023.yml
+    sha256: 94e57fe6be341e44af8b2fe62e079c8d6a5d211c8d34d2e3aef2fea7b57797fe
+  - path: .yidam/corpus/measure/allen-county-housing-units-2020.yml
+    sha256: 97b33006931f00576cffa24885a92d5097b953d92766b61c7928e3b7d2f198e2
+  - path: .yidam/corpus/measure/allen-county-in-congress-1831-1933.yml
+    sha256: 80602e09cd50dd82923ce29e3518e476cc7dc083e96bd8cd4f69bddf3a361ff9
+  - path: .yidam/corpus/measure/allen-county-in-congress-2000-2020.yml
+    sha256: fdaf41abe57035352253e74ba3721ba4816994d5ccaf75cbab7388b95ae60b1e
+  - path: .yidam/corpus/measure/allen-county-in-state-prison-1983-2019.yml
+    sha256: 8ec20cd3ede7ec82c3b1536c863aaef3338f1e4a048ba326522b5d091798e21e
+  - path: .yidam/corpus/measure/allen-county-in-the-federal-finance-file-2022.yml
+    sha256: 66b4aeb40b770a4eff102c2e3c1b83d9b8dbf7154f90d0edfeb7acfa5082a2f7
+  - path: .yidam/corpus/measure/allen-county-in-the-general-assembly-2000-2020.yml
+    sha256: 47975c5cb8aa9c31e6b6f3db00adff769d4985039a589170ff254c681b7dcf54
+  - path: .yidam/corpus/measure/allen-county-income-and-poverty-2023.yml
+    sha256: 955d4841860021e8e4213be64e64ef74a28bc6df52cff215a0174522d19fbada
+  - path: .yidam/corpus/measure/allen-county-institutional-population-2023.yml
+    sha256: 3ba5405462f6a5449710b1a075bda74fd216ede79ba623c25d11c0ae98e7b021
+  - path: .yidam/corpus/measure/allen-county-interurban-1901-1921.yml
+    sha256: 3d61fa6ab6174e26519f8f31de557734e734b62dec51ee8400fd5cd4d319a1a9
+  - path: .yidam/corpus/measure/allen-county-jail-1970-2023.yml
+    sha256: 32128cedde13f7e977ce6d9bbe2337c745f47f0bc87ac86b55ca9593c0d2d4e2
+  - path: .yidam/corpus/measure/allen-county-jewish-community-1850-1921.yml
+    sha256: 336d2bcd6405207040110057a097fdd07a94cb4e3f5108c574e468dbd5391640
+  - path: .yidam/corpus/measure/allen-county-land-area-2000-2024.yml
+    sha256: 03b24a7af8c4f783157bc8d33a3504692935515a299a72d8e7dc04555ddfa25a
+  - path: .yidam/corpus/measure/allen-county-land-area-2020.yml
+    sha256: 27472d4a27218e3ef72d3a83a3eb562bada4a5961128cc7e0694f7e2d6cac4f0
+  - path: .yidam/corpus/measure/allen-county-land-cover-2001-2021.yml
+    sha256: 28bff3e05cd0198f0e084db1bd1c9053e026711b009681e4643cbd8288789ed2
+  - path: .yidam/corpus/measure/allen-county-land-cover-2008-2024.yml
+    sha256: b7d8db714b89c0739a89ffcd4db9899743836404f1d0e1d072b2888dc93c00e1
+  - path: .yidam/corpus/measure/allen-county-land-cover-change-1985-2023.yml
+    sha256: 071d6e1bd3ac2384b7eabdbbac0580769eb619656ac32b52cec10bb031697430
+  - path: .yidam/corpus/measure/allen-county-land-cover-change-dates-2001-2021.yml
+    sha256: 52b28736394f09812a7eb79363a8052a39bcb7666bc0a298294ec355a9a4ed5c
+  - path: .yidam/corpus/measure/allen-county-law-enforcement-agencies-2026.yml
+    sha256: 8b2ab0169e8d7ecf9346bf810ecb155e1fa54d459151ad52ffac0fcf4e417954
+  - path: .yidam/corpus/measure/allen-county-layoff-notice-intervals-1996-2017.yml
+    sha256: b32cd0aa9eb5ad2bfd235c2a3ff8a7fae5b282361ddf2951b368f64dd33f0377
+  - path: .yidam/corpus/measure/allen-county-layoff-notices-1996-2017.yml
+    sha256: 6e23dd5d1905a1045509268a66ccdb6f5468cd6988a07f29dab95241597d97d9
+  - path: .yidam/corpus/measure/allen-county-lending-denial-gap-2018-2024.yml
+    sha256: f8f1b50be35ff511058a649651506fbd5126aecaa2442bb8267be350a053743e
+  - path: .yidam/corpus/measure/allen-county-libraries-2024.yml
+    sha256: 08a4025f2ba100ca72700bb5d66f4a989d326251f46ffbbc61f679b2e89f4566
+  - path: .yidam/corpus/measure/allen-county-life-expectancy-2010-2015.yml
+    sha256: 2090c735a2b5a5de764a8f20e4ebce2d155dc16d80018ccbcb8a956b6a5c0aac
+  - path: .yidam/corpus/measure/allen-county-lives-in-the-county-histories.yml
+    sha256: b34357b30ea7fc586448bef39b0cbaa0ce37404db2efff14a10556e56ded24e5
+  - path: .yidam/corpus/measure/allen-county-livestock-2002-2022.yml
+    sha256: 45e9073e79db0c9d88b881501e1566c31b9a2bc146e26fccfcb3e80a7eb0e7fb
+  - path: .yidam/corpus/measure/allen-county-local-government-debt-2017-2022.yml
+    sha256: eb84c7effb362a471f7901f58bffe978595675b8dfdff7e96cd64c01d18464c7
+  - path: .yidam/corpus/measure/allen-county-local-government-finance-2022.yml
+    sha256: df2cbeb49249d070bef19f3285d502ce30837febcb1987fc8ad4afae22125846
+  - path: .yidam/corpus/measure/allen-county-local-option-elections-2003-2012.yml
+    sha256: affd2055fbb2e776ad7a477603ca1977ae46fddded1f7749524b40b79e5be65a
+  - path: .yidam/corpus/measure/allen-county-manufactured-home-lending-2018-2024.yml
+    sha256: 7a2f92ab7de737d8b49e657991797aa3788476c75d77e9a2c8a921327cada2e7
+  - path: .yidam/corpus/measure/allen-county-manufactures-1929.yml
+    sha256: 754d97e537e6953eae8795c29953edab97b190f331c4f476d8f975df86b1c859
+  - path: .yidam/corpus/measure/allen-county-manufactures-1939-1967.yml
+    sha256: c5d35f4d1b006edd1789f9703baa6736eb8ad3d0a47bcc6330734dada07f129c
+  - path: .yidam/corpus/measure/allen-county-manufacturing-employment-1969-2022.yml
+    sha256: 9a3a4efb20f62f71f2b347a26a420d2cb2a0477b55f09e54fecbfda6947abfa6
+  - path: .yidam/corpus/measure/allen-county-manufacturing-employment-1986-2022.yml
+    sha256: c7ff7e0f13358ee011401e467102a643cbe375c21c4aa7226b08479a67c7ab13
+  - path: .yidam/corpus/measure/allen-county-manufacturing-outside-lima-1929-1967.yml
+    sha256: 31a0c57356aee4237e9756068d1234c710e690e6f7513b011398ecaab4af4bd6
+  - path: .yidam/corpus/measure/allen-county-marital-status-2023.yml
+    sha256: 3df82bb3f4c7ceb38c570a9f1fcd628c783e66221a339e46f40da4e9413fe977
+  - path: .yidam/corpus/measure/allen-county-migration-by-county-2004-2023.yml
+    sha256: 284a2e40b62594fc0ea659228000e1e45efb55d690ce4fe2527e85b2a565df1a
+  - path: .yidam/corpus/measure/allen-county-migration-flows-2004-2023.yml
+    sha256: 9cb2f108d2efd6d142cdd4a4b2fc9fa8be6e681697e4a23d2b015fe597c84f2e
+  - path: .yidam/corpus/measure/allen-county-mortgage-access-by-tract-2018-2024.yml
+    sha256: 844b35b7800036d0809546bca15e4f0fd26ff5cad8190f4f5a06453fedac333d
+  - path: .yidam/corpus/measure/allen-county-mortgage-prices-2018-2024.yml
+    sha256: 6fc7ebc39e344df67680201b3c6e2439399684262bb76c783520cfd5fedaac77
+  - path: .yidam/corpus/measure/allen-county-municipal-incorporations-1842-1904.yml
+    sha256: d2bed62e8754896dff47cc1ba0c3ce6fe1f8740d5eaf553fd0a9016ee1c3acb4
+  - path: .yidam/corpus/measure/allen-county-named-features-2026.yml
+    sha256: f1cc338e81006cfecbb025d346352c31076cdc4b07aa367da3db994f587fd8c6
+  - path: .yidam/corpus/measure/allen-county-national-register.yml
+    sha256: 466b33d6111e2ef699e2ef4a333245d262c66d6e572d1de3c8afccbd66a784ff
+  - path: .yidam/corpus/measure/allen-county-natural-change-2021-2024.yml
+    sha256: 1787081c2aedb5cf645c67c8a311910007afa6622c49ac2d8c6636c18c118101
+  - path: .yidam/corpus/measure/allen-county-net-migration-2021-2024.yml
+    sha256: a10ac997c7b7289139d471b1fa3836ea76c7a7638d07ddf78ae0d88f3c0acca1
+  - path: .yidam/corpus/measure/allen-county-net-position-2023.yml
+    sha256: 1edea2528d5229425dea0ebb0db72df817b7113e090e7bca72cbe6e74916e549
+  - path: .yidam/corpus/measure/allen-county-new-houses-by-place-1990-2025.yml
+    sha256: 1f6e4837330a2aaabfb9a448684016cd8f091bd080f25be9837024c3ee6e4e4d
+  - path: .yidam/corpus/measure/allen-county-newspapers-1843-2026.yml
+    sha256: d5cd669e67107a8d5cd889b0fc2a629347f4e3bcbda447972a711f36bd3e2795
+  - path: .yidam/corpus/measure/allen-county-nursing-home-days-2011-2023.yml
+    sha256: ba2165110fd1b2e031069f56569111a4750f005a3a6dbb4128423e9dfcf54526
+  - path: .yidam/corpus/measure/allen-county-nursing-homes-2026.yml
+    sha256: 6412cc5d1632dcb8f1429244de72e4e1730c25aa9b2a727513edaf3f5897e3f1
+  - path: .yidam/corpus/measure/allen-county-occupancy-2020.yml
+    sha256: f983c5e4b1a7b2ec3ec7845941bc54d646eb6d4d77ffe25317d8adbacb0bc9b6
+  - path: .yidam/corpus/measure/allen-county-occupations-2014-2024.yml
+    sha256: fa73c40577d954290beadd23bec6be7ec06d0c2806fda3e9c0f0f68c23f1eecd
+  - path: .yidam/corpus/measure/allen-county-officers-1831-1906.yml
+    sha256: 986f054cd61c465ec8e16ed2b88ff92aa74324d5ccc2c4b332e9fba1bcba836d
+  - path: .yidam/corpus/measure/allen-county-oil-and-gas-wells-2026.yml
+    sha256: 359fbfc363c420911921787754c9657326e24bb301f53003e1f79765122dffe0
+  - path: .yidam/corpus/measure/allen-county-original-vegetation.yml
+    sha256: 027c5592965bc7a71f801959f2054a89aa9f2a2b6e38d1d5f68fb696e69aba3a
+  - path: .yidam/corpus/measure/allen-county-outside-lima-1890-2020.yml
+    sha256: ec86c25d4e4584c476435a0789ed7b116d64d870014a858e08d10ca6b0fdcb66
+  - path: .yidam/corpus/measure/allen-county-personal-income-1969-2024.yml
+    sha256: 6408255437456230ef9100c367602dcc6c6c9009f4b5b1fc4cad49e07d26dd0b
+  - path: .yidam/corpus/measure/allen-county-petitioned-ditches-2026.yml
+    sha256: 3235b24e019cbb63b7866f05bd3cec949f4d6db76d7007a0b35967fea07caed2
+  - path: .yidam/corpus/measure/allen-county-polling-places-2004-2024.yml
+    sha256: 29e5d4aab6aaa349f8bda24552e4be184d8fc963da11e976020b1411c77b5682
+  - path: .yidam/corpus/measure/allen-county-population-1830-1900.yml
+    sha256: 7d50b609636bc9c2e3a5fed345e701adae0651796230782cc43fa3b35c99cea4
+  - path: .yidam/corpus/measure/allen-county-population-1940-1990.yml
+    sha256: 4b6b8f329fefa506da6ef54e8f0c2f2c54a384171dfcaae929d21abbb4bc153f
+  - path: .yidam/corpus/measure/allen-county-population-1970.yml
+    sha256: 2e2d12b9b8b72e6cab5a76877fdccb6bb2db725443fbcf5226f19450e367f4d6
+  - path: .yidam/corpus/measure/allen-county-population-2000.yml
+    sha256: 55a9aa4cb3164d9aab830a0ee16fc731a2445e5b3a1a2ea5b477203f4fffaeae
+  - path: .yidam/corpus/measure/allen-county-population-2010.yml
+    sha256: 0c6170bde076bf7b8b758e95965856160126a5fb68bc77c9264d7ecd2980c7cc
+  - path: .yidam/corpus/measure/allen-county-population-2020-census.yml
+    sha256: d8fd3e392dcf95de20269b4158f93ed4b788ebb43857d3c609c2fc9884e5acb2
+  - path: .yidam/corpus/measure/allen-county-population-2020.yml
+    sha256: 78984bcbf1f53002ae1bdba7f486c72cea264365529aa66815037a9e64a0587d
+  - path: .yidam/corpus/measure/allen-county-population-2024.yml
+    sha256: e50fe0413bda6964cf652b5462e938be89b86133593b814901bbe05605757e7d
+  - path: .yidam/corpus/measure/allen-county-population-by-race-1920.yml
+    sha256: fa9b2e1de3d7a85ad9c118193493f0b92e0b1ef5c8f0971ca0c947dae3dbda09
+  - path: .yidam/corpus/measure/allen-county-population-by-race-1930-1960.yml
+    sha256: 91ea816e9c310946f75761bd551ca2aa235d8b187d6dc5efda5648075f325a40
+  - path: .yidam/corpus/measure/allen-county-population-by-race-1970-2020.yml
+    sha256: a0ba1993c93ae2034c9efc37d66fae75e840c457aa62debaf02e907f5a476b84
+  - path: .yidam/corpus/measure/allen-county-poverty-1989-2024.yml
+    sha256: 8d0c1096d70da6b95a5d67edec16d28024ee0bcadcf853bbe005120a653527a7
+  - path: .yidam/corpus/measure/allen-county-precipitation-1895-2025.yml
+    sha256: 6279afe84e899da9c5d81c26802e27b568c75e75e8346ca2f1bd2be939f9aeaf
+  - path: .yidam/corpus/measure/allen-county-premature-death-1997-2022.yml
+    sha256: 7bbcc7b5590dc8ad07246df06b7acfb05fd71d6e80af275ced235b068387d466
+  - path: .yidam/corpus/measure/allen-county-presidential-vote-1856-1884.yml
+    sha256: bcff35b8a480671320be30938306b68996b7bcc6f6e3ae1112aab35650d49ba4
+  - path: .yidam/corpus/measure/allen-county-presidential-vote-1884-by-township.yml
+    sha256: edd7a9e5aac559b3880d8df503c07c5b2476ca5311dc5207b1cceec36cab9cd6
+  - path: .yidam/corpus/measure/allen-county-presidential-vote-1888-1908.yml
+    sha256: 1f057c487771b40385f585e3158dbc922a9a2131af228245f7a854b8d2378bd0
+  - path: .yidam/corpus/measure/allen-county-presidential-vote-1920.yml
+    sha256: 40bbe89e3940f1f564587d8199bd036cdd6a8b2a110c946bf4d8b41a9b662e16
+  - path: .yidam/corpus/measure/allen-county-presidential-vote-1944-1956.yml
+    sha256: 3a5e96e4ed760cdc4148f12cbfde751aa16a5f75eacd7da2efb23946c00b29ac
+  - path: .yidam/corpus/measure/allen-county-presidential-vote-1960-1964.yml
+    sha256: 71958d965871d67c8b87f20da94cb6ae1dc0a150835460a3fe3255558d188c7b
+  - path: .yidam/corpus/measure/allen-county-presidential-vote-1980-1996.yml
+    sha256: c5369cfcc6a484ae9be0d57cad30f3e5049b215081733440f5dbb4731d24f2bb
+  - path: .yidam/corpus/measure/allen-county-presidential-vote-2000-2016.yml
+    sha256: 8b80e40dff969d3a0875b3bd1e9453c20167787f19cc0a78f3c0b974b062ab5c
+  - path: .yidam/corpus/measure/allen-county-presidential-vote-2016.yml
+    sha256: aaabc3e9d827cd3500d6e96d585e28210b2c04c69efd7083e80ab4ac81ee60f4
+  - path: .yidam/corpus/measure/allen-county-presidential-vote-2020.yml
+    sha256: 617a3b086e1749f50cdda48bd2d2cc6b2f8a5610d4b2ddb44ec54f8d8d0e8190
+  - path: .yidam/corpus/measure/allen-county-private-employers-1986-2023.yml
+    sha256: 546f0add923242f78e1949ca83e008d498d0c416e5d14c706f6ee84fe2197c99
+  - path: .yidam/corpus/measure/allen-county-private-schools-2013-2021.yml
+    sha256: c42a4e48f1a3137f73989d721d9fdac3f6f81e03fbd4907d3013670be1f0f124
+  - path: .yidam/corpus/measure/allen-county-proficiency-by-school-2018-2020.yml
+    sha256: 348b28f704fe4f901e905c53917b804900a34e1bea3528b664b6206bf8e98be3
+  - path: .yidam/corpus/measure/allen-county-proficiency-by-subgroup-2013-2020.yml
+    sha256: 661c9a59f09b70e1d58f274d5258951f4b51894419aea4db869329cf3d181c19
+  - path: .yidam/corpus/measure/allen-county-property-tax-rates-2012-2025.yml
+    sha256: 55e2f665bdf314509b52d6d6b72548d0c98d282d1b8a96afc9c535e04dbcfadf
+  - path: .yidam/corpus/measure/allen-county-proprietors-1969-2022.yml
+    sha256: f48dc26eef3d891b9a2a8dce7131ca56b9fa7b77707e16d4468a0d171391d219
+  - path: .yidam/corpus/measure/allen-county-quarries-2000-2025.yml
+    sha256: caa99ecd7749a9d490209a13587015b3c65670770b4f6c4d6dfdd28d7a44b386
+  - path: .yidam/corpus/measure/allen-county-race-2023.yml
+    sha256: d407c6cc6d43c944e6d7225f93d8a0b76bb2956164b1bb1819e934f490321177
+  - path: .yidam/corpus/measure/allen-county-rail-crossing-deaths-1980-2005.yml
+    sha256: b37d13c336e96f51f4dc66e5d7a5b94d049768fa879fd701b673685e802fc994
+  - path: .yidam/corpus/measure/allen-county-railroads-1883-1921.yml
+    sha256: 62ea572be1c775741be1ff0029e5585be4c85d6aedec74597c869ef36dba4893
+  - path: .yidam/corpus/measure/allen-county-railroads-2026.yml
+    sha256: 4b7a71d04e8ad6b844511bb4e38bd8e949694d0fe14affe515c53303b0f85bc2
+  - path: .yidam/corpus/measure/allen-county-road-deaths-1975-2024.yml
+    sha256: 6669b6155f0c03417e0b65516b64ba94c97827702b25f1d1c749e6d282acb55f
+  - path: .yidam/corpus/measure/allen-county-roads-2010-2024.yml
+    sha256: 8cff9eb8c54710d3076854ff20953e5f5b9c005ebe1ffe619a5ec68a98929d00
+  - path: .yidam/corpus/measure/allen-county-school-boards-2026.yml
+    sha256: 88a5951e58d4e8c14b53e606800e6facc1e8be2bde7bad658a9caaf249a3a7cb
+  - path: .yidam/corpus/measure/allen-county-school-buildings-1986-2024.yml
+    sha256: 5524d81461da41351a60ecf23f246ea5dd19bcaf5cafe7107b8b526a3b7de729
+  - path: .yidam/corpus/measure/allen-county-school-discipline-2011-2021.yml
+    sha256: ca80887d86b478a45544a495263b5d05b4f92d55390f1aa3bc670b10bbb4084b
+  - path: .yidam/corpus/measure/allen-county-school-district-poverty-2023.yml
+    sha256: c81928f3e5d85b1620865b390a8fa4b1345d26ec44da6c253c83289031cc0631
+  - path: .yidam/corpus/measure/allen-county-school-enrolment-1988-2024.yml
+    sha256: 7fd189949cf3c37dbfe8c60753a63e3e5d2c1be055d12ee141c33eccbdf6ed7a
+  - path: .yidam/corpus/measure/allen-county-school-enrolment-2010-2023.yml
+    sha256: fd546ab269e75e6b64e915c77fc7c06c6f001e7eb01bbe15dfd28975f0660806
+  - path: .yidam/corpus/measure/allen-county-school-enrolment-by-race-1988-2024.yml
+    sha256: 1ada72361f5e6f0eedec57506adbbc843cb86e04c2040ec8ac64e7fa998d8460
+  - path: .yidam/corpus/measure/allen-county-school-finance-2023.yml
+    sha256: 5c7362517a2120ce8aac2cb50e1cdba1a24fd5f4284698c40d97458af4a4d7e9
+  - path: .yidam/corpus/measure/allen-county-school-staffing-1992-2024.yml
+    sha256: f82d9aae02c36669b3995f6b595556a422b56e9c6697b136fc91dd071de3f88e
+  - path: .yidam/corpus/measure/allen-county-sheriff-offenses-2015-2024.yml
+    sha256: f8cfff9368399e4b592c4afa2e91cc0ce0514f528dd6ae0cdcfc24b1b594ebdf
+  - path: .yidam/corpus/measure/allen-county-shortage-designations-1985-2026.yml
+    sha256: fbe12e695442c380857a6d95648fb90a170def8918fa3a81fb7688cfcb9c92a7
+  - path: .yidam/corpus/measure/allen-county-soils-2026.yml
+    sha256: 5f74b2a74c045ccde99e3140322e1774880715cb473412cdf114f4d10cfce68a
+  - path: .yidam/corpus/measure/allen-county-standing-water-2026.yml
+    sha256: 90bda3dbf9a5aa0a0c758e0304752259d60c8be20111eee47832d0c15312178c
+  - path: .yidam/corpus/measure/allen-county-storm-events-1950-2026.yml
+    sha256: d12fdbac75afcb0a970e3cddb27dc4dfe6190f60e48c6ff0bd6c150b95947bda
+  - path: .yidam/corpus/measure/allen-county-stream-network-2026.yml
+    sha256: 58fcfee238d513741e8d825f7713ade41eecb11fd73fc0162cbf9951ea681bac
+  - path: .yidam/corpus/measure/allen-county-subdivisions-1960-1970.yml
+    sha256: f2fd7adaded4744096df9bdfa8260e590810f053d731edc03aceef77fbe6bec2
+  - path: .yidam/corpus/measure/allen-county-subsidized-housing-2005-2025.yml
+    sha256: 0abb065e5deb5fa1987d3359a4f4b05e947bc7974748c467606cac69a104a3b0
+  - path: .yidam/corpus/measure/allen-county-survey-sections.yml
+    sha256: 157a761b7895631f23e6579af693b4984324542eb4cea28552e609355cfd3ed2
+  - path: .yidam/corpus/measure/allen-county-temperature-1895-2025.yml
+    sha256: c5e0f7f2b5c62f09d8180aadcc578f29a34c0c5f70b5c1571a51147c3e411da8
+  - path: .yidam/corpus/measure/allen-county-temperature-extremes-1901-2026.yml
+    sha256: ec8158725fa4ee3bbdbe8fb2f8a293164e6c6fe04697e06b8c323af9f757ad16
+  - path: .yidam/corpus/measure/allen-county-tenure-2010-2020.yml
+    sha256: d2f9d682594bbacc74e21b116c5d655aef6beb30112c2b648aa12b312330eff0
+  - path: .yidam/corpus/measure/allen-county-test-proficiency-2009-2020.yml
+    sha256: 92b76ace5ecefe30019b5e6625800ee64f7b3caf82725307d9058b0a826bb489
+  - path: .yidam/corpus/measure/allen-county-tornadoes-1950-2026.yml
+    sha256: 7306a858e3403b75649fe85ec7af913436dc6f2a53e05edfbca508d467ae6409
+  - path: .yidam/corpus/measure/allen-county-total-employment-1969-2022.yml
+    sha256: d55f5a901fd76dac37f5bccbcb07b22329a5c5f8e94af275d164c93018e11536
+  - path: .yidam/corpus/measure/allen-county-townships-1890-1910.yml
+    sha256: 73322b49da8cb8b4268402dbf39827cac11e965ec868f9697284a410d7e02790
+  - path: .yidam/corpus/measure/allen-county-townships-1930-1950.yml
+    sha256: 071b1d1e1415bb32e0ae829a52618e247aa297b032eeaa42a8d3fb0dacd18aff
+  - path: .yidam/corpus/measure/allen-county-townships-2022.yml
+    sha256: 7a46b9e4fc50ae6a7496a9fe4a28eb036bb099735bf81f0312b250009fc04fdd
+  - path: .yidam/corpus/measure/allen-county-toxic-releases-1987-2024.yml
+    sha256: aa5ae3ce14576886353da838f04c36665081a58652d7744eb775f69ca74255b8
+  - path: .yidam/corpus/measure/allen-county-transfer-receipts-1969-2024.yml
+    sha256: 5ead038e0ee0269f8d616940e29529a5ae2e3bfb9064e173a0bbc0329ed2c70f
+  - path: .yidam/corpus/measure/allen-county-tree-canopy-2011-2021.yml
+    sha256: 5fab04cd2dd7f2bdc19af9998cdafd2eacbec96022b0272067d7f1c654927d99
+  - path: .yidam/corpus/measure/allen-county-tri-reporters-1987-2024.yml
+    sha256: e7c721500b0a45df7e5250b70cf22338fa58ae13a73650cd93045756384c06ca
+  - path: .yidam/corpus/measure/allen-county-turnout-2004-2024.yml
+    sha256: 72a4dd7cc4ed454bd75b83efb3a4c9ddf581e4dd3ea5c7246619c026ca0e9110
+  - path: .yidam/corpus/measure/allen-county-turnout-2020.yml
+    sha256: 7b9c7a5e30e615717baddd6dd1d41816cdcb14d07b0b77eecf2ca8f49908807a
+  - path: .yidam/corpus/measure/allen-county-unemployment-1990-2026.yml
+    sha256: 99dc180591839df7e1f1d9a684aeec63d1c783fcd277eccab1284654bd39e5d8
+  - path: .yidam/corpus/measure/allen-county-unions-in-layoff-notices-1996-2017.yml
+    sha256: 49b174d71da88fbd63af095b624fe39cde62b58700526492e39a141f11554e58
+  - path: .yidam/corpus/measure/allen-county-vacancy-status-2010-2020.yml
+    sha256: 1059d74fa0bc6e88103cc6f8befbb34657b2d24396f2a15c9c20e065bb72f29c
+  - path: .yidam/corpus/measure/allen-county-vacancy-status-2023.yml
+    sha256: be378a1491c34607c5655fee499c59326fd64aae92b3961491d743f4add19d6a
+  - path: .yidam/corpus/measure/allen-county-voter-roll-removals-2006-2022.yml
+    sha256: ff191c9a57b8c790f7d9a9f0ea0556a866c46bfa4d3c3f7819fe8c9ca1cdc5b7
+  - path: .yidam/corpus/measure/allen-county-voting-districts-2020.yml
+    sha256: 6fb811fdac566b0f9dda34086dbab3dfa32b1b83e7f35e8723163d15985b4e40
+  - path: .yidam/corpus/measure/allen-county-wages-2024.yml
+    sha256: a7bac8471bf5d31d27068a85a9ad1efd537812ead104b86f41821a94f1dcb112
+  - path: .yidam/corpus/measure/allen-county-water-gauges-2026.yml
+    sha256: a4b279f7bfb236325cd09b2388165132854c3641be4d66c2661585b38e9358de
+  - path: .yidam/corpus/measure/allen-county-water-systems-2026.yml
+    sha256: f4608ad9691b7f740dab8b40e790667816edfce07f66a9c9d2efeae9b20ded2f
+  - path: .yidam/corpus/measure/allen-county-water-violations-1984-2026.yml
+    sha256: 24398a69ad5677c0dcdd7c57ee2e895fccc8ecb2cd64d475d3a8cbdb19b0e647
+  - path: .yidam/corpus/measure/allen-county-watershed-boundaries-2026.yml
+    sha256: cf78d110ad3a091cb6be59af09d02ea4ce0bc935a5d8449674de3c4ad7778826
+  - path: .yidam/corpus/measure/allen-county-wetlands-2026.yml
+    sha256: 571733c41810f7af8b8a35d6d27269a97a829d67a88796afe1065d412581b40d
+  - path: .yidam/corpus/measure/allen-county-workplace-injuries-2016-2024.yml
+    sha256: 126191c98caf398e2099c9bd665a23b9a5c7c6fbb6e2da1652e240d4d9e6337a
+  - path: .yidam/corpus/measure/allen-county-world-war-dead.yml
+    sha256: 162affa09d6533326d4e9deeb62b94d93b33682c8118bc2077c04b68c207d54c
+  - path: .yidam/corpus/measure/allen-county-world-war-ii-dead-1941-1946.yml
+    sha256: 640c9aaf18a4bc62c4d3efe0a96a97d05680e654f2fd5e9775be22a8e5b379d9
+  - path: .yidam/corpus/measure/allen-county-world-war-service.yml
+    sha256: ddfa9bcfb239aa09d12d52202bb8369a2200eca2033d6cf0860e87d14f32cb83
+  - path: .yidam/corpus/measure/allen-county-zip-codes-2020.yml
+    sha256: 3f0864e4156d6ee1c4803e6f4ad99bf056bdbfc99c1a3e126d5b17a18d7321ce
+  - path: .yidam/corpus/measure/bluffton-and-beaverdam-elections-1939-1959.yml
+    sha256: 1ba959ba399d73ce63f589ead2105542afa5fa893fe4e1f7bc6240741d003ea6
+  - path: .yidam/corpus/measure/bluffton-annexations-1994-2024.yml
+    sha256: 900058bcbe4e19ebc2b3a0a036fb637bc6b56cdefa32fd971c4bb551910e7777
+  - path: .yidam/corpus/measure/city-of-lima-debt-2022.yml
+    sha256: a4403d84cd5c6db7b34ea117278ab41ee76338bb469be599570fae8c25e6beed
+  - path: .yidam/corpus/measure/delphos-annexations-1990-2018.yml
+    sha256: 437809cce36b4ca8cac0f1360d78f4f19d694bfdc87d0fb6d70a3afdc98f2c1f
+  - path: .yidam/corpus/measure/elida-annexations-1990-2021.yml
+    sha256: 54e21326a4ee86fc530263e148a5b988a6d607acdb4f9689489f7e94af604b96
+  - path: .yidam/corpus/measure/federal-contracts-in-allen-county-2008-2025.yml
+    sha256: cd2c6f60c6782c813804c84b69606fd7a3548377bd50a88c0b70e8c09c2478be
+  - path: .yidam/corpus/measure/federal-money-in-allen-county-2008-2025.yml
+    sha256: 28f81f8236a58e04779cdf9a87570dc677d36e134011328c804180385d29adb5
+  - path: .yidam/corpus/measure/fort-amanda-graves-and-boats.yml
+    sha256: 717c40e153c56ef9626dea187c5eb644d1a006de70632ff7572f4a90fab6ff1d
+  - path: .yidam/corpus/measure/how-this-county-floods.yml
+    sha256: 2cc43ef34f1c6740f85c46d4ea627501a1ea186861cd903371e402a55751b7ec
+  - path: .yidam/corpus/measure/lima-annexations-1990-2017.yml
+    sha256: 3d59953110689d71fed99a859f61917c201193349a81b6824834244296e67855
+  - path: .yidam/corpus/measure/lima-city-government-2026.yml
+    sha256: e4326e2ba68b7739763a4c9d5eb9d9c1d9e4177aa81c535ada2badbaf2526907
+  - path: .yidam/corpus/measure/lima-crime-2015-2024.yml
+    sha256: 4957683caee3707a7f977b009262240cc1a01d23e02b13e66916965aa35fa5fe
+  - path: .yidam/corpus/measure/lima-land-area-2020.yml
+    sha256: fa79927bae3f5ea117bb0d0eb9cac1f339b262e87c4d7c9993d3ca3f072713b5
+  - path: .yidam/corpus/measure/lima-manufactures-1899-1909.yml
+    sha256: 42713cb2b748e853f9456ad65798ef1c185a71489dccd8acb71a30ab46900129
+  - path: .yidam/corpus/measure/lima-manufactures-1914-1929.yml
+    sha256: 705d43ddaef60a3e8e182920d4a3c5929830fbacdd5b238b612b6c13585da1e8
+  - path: .yidam/corpus/measure/lima-manufactures-1939-1967.yml
+    sha256: 86d372e6d2775187e91eb9c265b6a9fa1cdcf19e9a82545c1a5c059c3a37a8f7
+  - path: .yidam/corpus/measure/lima-mayors-1842-1886.yml
+    sha256: b3a892c1c20b83309530c2706c7f415e52c7d3ed44d405a20e7fbfaef85fff05
+  - path: .yidam/corpus/measure/lima-mayors-1886-1922.yml
+    sha256: 3aa6f4844a973175243f060f80f41808df003086016fd7aa079f47a5d75adabd
+  - path: .yidam/corpus/measure/lima-mayors-1939-1956.yml
+    sha256: e78e1b95f31bc28d33b29dc304e9c30b989c7cddfcb41b253a90a74f0b0e3753
+  - path: .yidam/corpus/measure/lima-population-1850-1960.yml
+    sha256: 24a47232e4218d38cd3d55ee48f98e0096a627dc0962468a76805297f2144a32
+  - path: .yidam/corpus/measure/lima-population-1880-1920.yml
+    sha256: 619efe8e9cde513157e48cc80cb9d6982edcf00665f460eac3e75e0ea37f5dbb
+  - path: .yidam/corpus/measure/lima-population-1970-1990.yml
+    sha256: a433f4e4eee30cadc49086cc9c65b89f196f235508e52ce060c264221282ca60
+  - path: .yidam/corpus/measure/lima-population-2000.yml
+    sha256: 409443d6c49dd55599bc6365e35cc2f49052db1aec827ca478bd3bd24a716cca
+  - path: .yidam/corpus/measure/lima-population-2010.yml
+    sha256: f22187870f3dead60f55fd0ee44e9dce4e9b7e5a53066b4a02bf306ba7e1e46b
+  - path: .yidam/corpus/measure/lima-population-2020-census.yml
+    sha256: b4782206c0c1435b37545ba3f588c51ecbaa590a702cf4593662b21d5fbe683a
+  - path: .yidam/corpus/measure/lima-population-2020.yml
+    sha256: 9c1a975f808b7b986b8dcba13a6fbac54a888a1efb46938015ae19f8367b0eb4
+  - path: .yidam/corpus/measure/lima-population-2024.yml
+    sha256: afe0a193122019ec3ee82de89c2193ea5ff6719fc51d58d65bca418e9d609fc2
+  - path: .yidam/corpus/measure/lima-railroad-traffic-1905.yml
+    sha256: 3de9ff99615a7f441e54813e1edeffa335826313dc7a30e29f7034203978cc0b
+  - path: .yidam/corpus/measure/lima-refinery-capacity-1994-2026.yml
+    sha256: a48bbff9b394be867e7b0ee05245da43574aea22ad8d16c9b375a7174c5baf5e
+  - path: .yidam/corpus/measure/lima-snowfall-1901-2025.yml
+    sha256: 57ea423238d998859a05909f2da3c9dd4cc7c2a916d126ca4f00fd227209a0c7
+  - path: .yidam/corpus/measure/lima-state-hospital-in-the-reports-1920-2021.yml
+    sha256: b5a2919d496203f70ef75f9102d5697aab6c65ba580e7d7d98d198b8e132e13e
+  - path: .yidam/corpus/measure/lima-street-railway-1878-1921.yml
+    sha256: 0b04af40b38ae4427dc72d9bce79fc03a54779510a114c1da1b29b411a6fab07
+  - path: .yidam/corpus/measure/miami-and-erie-canal-deep-cut-2026.yml
+    sha256: b6a0f9c7614db9a5cc267a1b115b0118bf2a7b67c6b7dd0df58811a714ebf812
+  - path: .yidam/corpus/measure/miami-and-erie-canal-in-allen-county-2026.yml
+    sha256: adda13808c1617af473372201309efd8c9a3cf3b9478d3ab814cb5e55e1fce19
+  - path: .yidam/corpus/measure/ohio-counties-of-1820-and-their-names.yml
+    sha256: baf06b041c629b0dc18a35144c99bc34e302d0e6ca39abc0cd9c83eecf6ed52f
+  - path: .yidam/corpus/measure/ohio-house-district-4-land-area-2020.yml
+    sha256: e102dd0d31a47057be0b74e7955c89442c2327122835797f8e03880ad114dbaf
+  - path: .yidam/corpus/measure/ohio-tornadoes-of-11-april-1965.yml
+    sha256: 58e223b6b2aa51933fca97cfb0f2124c2ef4718a44dc6c8461f88209cc32f519
+  - path: .yidam/corpus/measure/ottawa-river-peak-flows-1924-2025.yml
+    sha256: 75a13b0553a6224a022faec2d0a0fb2c28aa07ca77809d1cf4aa7abc277d6d58
+  - path: .yidam/corpus/measure/spencerville-annexations-1997-2023.yml
+    sha256: 59d48244c4dafc21c41472afa3a9ce507c28e446b3284ded267d6ca9d10ec6a3
+  - path: .yidam/corpus/measure/the-flood-studys-flood-history.yml
+    sha256: f716f9fffa5eb96520634428861f025173430012b6f41a146db0dadd6303dbc5
+  - path: .yidam/corpus/measure/the-four-files-that-can-see-a-flood.yml
+    sha256: 2c092ac6d34a1ff0987d4bc79803cace2a623471e0bf68094000de7a9427fb34
+  - path: .yidam/corpus/measure/the-gauges-that-drain-this-county.yml
+    sha256: 844b355e12fb2928f12c2b50479a6b60e678451202c8a807280db7648af0f003
+  - path: .yidam/corpus/measure/the-largest-river-days-in-a-hundred-years.yml
+    sha256: 6dd7ac039d815ef81af33d7ffc196792bd2f0867e79fa2ff3bf83b4c14a30ceb
+  - path: .yidam/corpus/measure/the-twenty-wettest-days-against-the-river.yml
+    sha256: 6d89d65ed5e33d0ff399b114729dcbd202b97f1ad07f8089fd8dab90739676b7
+  - path: .yidam/corpus/measure/who-stood-for-the-village-seats-2023-2025.yml
+    sha256: f7040926a69f28ffaa972198221826434feb3ed9b2d8a3237d2bd1c3293a81cc
+  - path: .yidam/corpus/measure/who-won-and-who-sits.yml
+    sha256: 78e1b0b7fb8be21ee097e639e899a971c760f3693c1e9ea6d1cb581486336ab3
+  - path: .yidam/corpus/natural-feature.ont.yml
+    sha256: 8b0d71c2ebd85ae764cee24726d40493953ba94575a3bb82afbce1099aa52f3a
+  - path: .yidam/corpus/natural-feature/auglaize-river.yml
+    sha256: f31f7a8043cbf44369e34a9a6170b15d5cab1ba77c12a009c9453c47125ce8ac
+  - path: .yidam/corpus/natural-feature/blanchard-river.yml
+    sha256: 99910a3cc06fdfbcfe92c6bb85b5e6167cb30f98476a7b55da893f8392abd7cb
+  - path: .yidam/corpus/natural-feature/great-black-swamp.yml
+    sha256: 2fc854b9b903c46990cc84af21081267a2668b40e5335305034084ed02b753f5
+  - path: .yidam/corpus/natural-feature/hog-creek.yml
+    sha256: fea59ad1d5e748546a839ac3c3f24b9c735d498ebc7498ee142709921ae6e1b5
+  - path: .yidam/corpus/natural-feature/little-hog-creek.yml
+    sha256: b03931690252c36aa42ec9a60195dc763928a97f6daea2e2d3e3ce9377ee7aa6
+  - path: .yidam/corpus/natural-feature/little-ottawa-river.yml
+    sha256: faf4665c190aa1cde099bae92e8fd8b57afc00aa7433f925be2255a5c34332f5
+  - path: .yidam/corpus/natural-feature/maumee-river-basin.yml
+    sha256: 857f541e621674b2f09da3ac69ac740a58a4a2d281e6668ab320941ca8093aba
+  - path: .yidam/corpus/natural-feature/maumee-river.yml
+    sha256: abffb03d8f3782a66854184f10f74d563918e5ddcd4a23785f81bd4828e932ad
+  - path: .yidam/corpus/natural-feature/ottawa-river.yml
+    sha256: 93449c98ab1c23ff6e5c2778a06f0b9576e19758bc98b5e742e49f8de751cc25
+  - path: .yidam/corpus/natural-feature/riley-creek.yml
+    sha256: 4fcf3625587e325d278237c2c77e67234d57623f33721156d019903898f8b18f
+  - path: .yidam/corpus/natural-feature/scioto-river-basin.yml
+    sha256: 8063dbda3f907ec790426628ac7ec502404b76d593263d54e94fc6ff1c7024e2
+  - path: .yidam/corpus/natural-feature/sugar-creek.yml
+    sha256: 57a97132df3fc66f375d692abdc8c9fa15b103f0844f8181a1fbb1289e353f35
+  - path: .yidam/corpus/office.ont.yml
+    sha256: 6d8cea413ef18af6ffa88f86ca51faef5af3ab00a8ce52e49bafc58d07bb3584
+  - path: .yidam/corpus/office/allen-county-auditor.yml
+    sha256: 66c2060478a88aa1a3eda77b0e11eed1f26a182396577a1e04cfe3776dd3e056
+  - path: .yidam/corpus/office/allen-county-board-of-commissioners.yml
+    sha256: 03e8a7dcc84f40e0fb92da9b68b3b393f67241846a72a166b35900bb3bfef60f
+  - path: .yidam/corpus/office/allen-county-clerk-of-courts.yml
+    sha256: d15e3dde3a21cf470be3e9709c2f028463ed79130df124181c6f3b100ac26f9b
+  - path: .yidam/corpus/office/allen-county-coroner.yml
+    sha256: 491a2bbe13282671b6b31781dfabfb17f164e31b9c4084eef73dbcd83b55a729
+  - path: .yidam/corpus/office/allen-county-engineer.yml
+    sha256: 04550fbefdac342f7a0178303d2daf6f6c7da3e55f41898373a6085a91a7ee3a
+  - path: .yidam/corpus/office/allen-county-prosecuting-attorney.yml
+    sha256: f3127d9c6a9ed881dce1d41c6ffab2db670756be2baf5bc40bdae1bfdeb8434c
+  - path: .yidam/corpus/office/allen-county-recorder.yml
+    sha256: 258ce4ffb90c8f8752add82b9e20298cdd7302611c706ec38ddb4deb2b13761c
+  - path: .yidam/corpus/office/allen-county-sheriff.yml
+    sha256: 37a2267fe306758fb142eb142f426dc364190456da432413a78bd936eb5bafaf
+  - path: .yidam/corpus/office/allen-county-treasurer.yml
+    sha256: 50ba77175298ec37a20cf5d3ed7c000e115ea7ee205b37a8445c85e6911adbb3
+  - path: .yidam/corpus/office/clerk-of-the-lima-municipal-court.yml
+    sha256: 63f3c7718a94689088d451dc95d3a318ab1af9c8681620e369ab2d63ffebdbfc
+  - path: .yidam/corpus/office/judge-of-the-common-pleas-domestic-relations-division.yml
+    sha256: 3b289b466f4e3423116a9a522c937a8779889c938e4d0c4e7cc63fb4a79eba3a
+  - path: .yidam/corpus/office/judge-of-the-common-pleas-general-division.yml
+    sha256: 893a94211fdbb7923d6db85c68c33d66ec1e8862c89700113f4031178ad87d5a
+  - path: .yidam/corpus/office/judge-of-the-common-pleas-probate-division.yml
+    sha256: a9ba173e097083be24a71754dd5e8afe2e1f05ddb5d88b1490492241ad5f236b
+  - path: .yidam/corpus/office/judge-of-the-lima-municipal-court.yml
+    sha256: 62b2c79e3c7a05149ce3ef2a384a8d65febbce0c0e7ddb4a1a94fd38b4f6a157
+  - path: .yidam/corpus/office/judge-of-the-third-district-court-of-appeals.yml
+    sha256: fcb45bf8a07ab888eabece82e3aef3f55afedf18507ccbfbd569deffbdfa0712
+  - path: .yidam/corpus/office/lima-city-auditor.yml
+    sha256: 01d6e44ab94b74abe0e4b8523fc9a4c7d43c59d28431a3ef87178f57e00bd474
+  - path: .yidam/corpus/office/lima-director-of-law.yml
+    sha256: 0ccde986600a6154628a0eb98465aa80a87cbef3f644434253819e934d119c9d
+  - path: .yidam/corpus/office/mayor-of-lima.yml
+    sha256: f099255b01093fe8a9405f63eb62fac9cb30c06d3b61e9e62d79152945c03ad6
+  - path: .yidam/corpus/office/member-of-lima-city-council.yml
+    sha256: c46e19b41252e63ff1ac7914cc8af594d7e14fcc3ef04cc7ef299cedd19b5398
+  - path: .yidam/corpus/office/member-of-the-ohio-house-for-district-78.yml
+    sha256: 839499cffc2a35063009811d871404692ce8aca1cd99fc7d600f4f9cfdff508c
+  - path: .yidam/corpus/office/member-of-the-ohio-senate-for-district-12.yml
+    sha256: 1f3bc796ee5adc536cd21c39d41f791c51feb78382a8476495f006e8e95fb27b
+  - path: .yidam/corpus/office/president-of-lima-city-council.yml
+    sha256: 1a535fc8559aeaf0b21f8a1a4f18b645818ddc17404540d4cf7f2abf1475c90a
+  - path: .yidam/corpus/office/representative-in-congress-for-ohios-4th-district.yml
+    sha256: 4b809d00e5d34e06c649ddafaa3ffaddce103760310ca8ace5792dd8dcde2f53
+  - path: .yidam/corpus/organization.ont.yml
+    sha256: a479cba9b1e7ec12fa80e3b77059ef7c5b3d8687937e49d4acce605850a1f41a
+  - path: .yidam/corpus/organization/allen-metropolitan-housing-authority.yml
+    sha256: cab8fc1e2cffebaf2b20efc23ac5cdd731d138b391de64fbf9cabfe20a77f86f
+  - path: .yidam/corpus/organization/apollo-career-center.yml
+    sha256: d17cf36f029527e9d7bf8777528a87013e6c4938a9c978c4006e7f1e75524fca
+  - path: .yidam/corpus/organization/bluffton-hospital.yml
+    sha256: 5eeb82910409931366a2ac2b512dc0619aa4ac4366f101636398aa5a61751050
+  - path: .yidam/corpus/organization/bluffton-public-library.yml
+    sha256: dd3abe28098a903d95faa679b5ab884b8921339528d5584047332db64f685cce
+  - path: .yidam/corpus/organization/bluffton-university.yml
+    sha256: 48e28c2d8d845338d2fc1e8eeb2058dbdc6d735ca2f5adf87fb605b5a0cb3838
+  - path: .yidam/corpus/organization/delphos-public-library.yml
+    sha256: 8699fbd31dd081967505ef76edc4f04ccc17de297c271127eea3d9c2c66b4d02
+  - path: .yidam/corpus/organization/der-lima-courier.yml
+    sha256: f48a39021c5c1d7eaa3e71e4a82a838a8fa737f6c7dc0afa8131e602a8e6ff01
+  - path: .yidam/corpus/organization/first-national-bank-of-lima.yml
+    sha256: 056d54f69f9b32de4d42c3fd43697ba9c425c8b2333ca78f74cb13077eff0b50
+  - path: .yidam/corpus/organization/ford-motor-company.yml
+    sha256: e352d7991ecdb48f515de70bdb7369662de9203656fbea10fc23f058138540e9
+  - path: .yidam/corpus/organization/fort-wayne-van-wert-and-lima-traction-company.yml
+    sha256: 72341362a7d9d838636bba0dd9f79910ebfbdc1c9fdcc9797dcf29f2c89f53ae
+  - path: .yidam/corpus/organization/gramm-bernstein-motor-truck-company.yml
+    sha256: 93e3a9f1d75004775e5ef3a9c0c83ebee60e3946fb66ca6dea0278e6c70a0f7d
+  - path: .yidam/corpus/organization/institute-for-orthopaedic-surgery.yml
+    sha256: 6d30f9e1f2ab95b0f5573e79a7d9f6171bdf30a84701b7a86667876d106f7889
+  - path: .yidam/corpus/organization/james-a-rhodes-state-college.yml
+    sha256: c4fe9052ff859c92cc6e4e8bd76b3da8d0bffc79a9dca5d7c5f9ce0009414242
+  - path: .yidam/corpus/organization/kindred-hospital-lima.yml
+    sha256: beb94b576e5289e90c243c5d2a92fa0b1e354a79d1c86eaa480ac5de2a1b36e1
+  - path: .yidam/corpus/organization/lima-locomotive-works.yml
+    sha256: d7df1854b9b71132369cece89d832dee28f0cf48f298f33b9ecc0de65e8364b8
+  - path: .yidam/corpus/organization/lima-memorial-health-system.yml
+    sha256: 73addf67f942f499c756c5e758df25d0a0f16a7095afb66fb699c37f527668ab
+  - path: .yidam/corpus/organization/lima-public-library.yml
+    sha256: e4f1beacb1c17084d358e8a37872b00211d3d6141bbb78f0582d0bad1a77d267
+  - path: .yidam/corpus/organization/lima-refining-company.yml
+    sha256: dc0a3e85515e3c32c4e51a8b8aac3522887c9a0d9580580fbbd30c11639a7c49
+  - path: .yidam/corpus/organization/market-street-presbyterian-church.yml
+    sha256: b71b4421334dec949d6deab82cf15226c911cb1f5149be25e7da691640b33e78
+  - path: .yidam/corpus/organization/mercy-health-st-ritas-medical-center.yml
+    sha256: 12144e4c3351af11a3a66bed0909e80218de3e8ed4f96cbaea416f2cbdcd72a6
+  - path: .yidam/corpus/organization/ohio-electric-railway.yml
+    sha256: 947261c906bc1bc04637aba7944400bab985b5cd5eb8e8eff8bb9d2eb9038cdd
+  - path: .yidam/corpus/organization/ohio-state-beauty-academy.yml
+    sha256: c43294158e27b443caa86fb8e99304a82763987f575ddcb4b1def2af023cf0ad
+  - path: .yidam/corpus/organization/ohio-state-university-at-lima.yml
+    sha256: 99ef29a2154d151023c921d56aa55b12a2b5e7a05f31802aadd086cd03469cf4
+  - path: .yidam/corpus/organization/solar-refining-company.yml
+    sha256: 2263862ac9aa7b54a1ca1b5143de5d2e24721242cdf78220ad93a50fceaf18e8
+  - path: .yidam/corpus/organization/standard-oil.yml
+    sha256: 1f4bc96d53d8259cdad74f3d195c5f5f66ba4aba23190dd98b6c07c019307689
+  - path: .yidam/corpus/organization/superior-credit-union.yml
+    sha256: f78ffa421edc03f1d2ef204f40d580c8a283cac8b369d33b87f16c4446f0d18c
+  - path: .yidam/corpus/organization/temple-beth-israel.yml
+    sha256: 36050b1e1e3f6c862df40a565de71ae768af0f547a705e2e91b28ec7f60e1600
+  - path: .yidam/corpus/organization/the-bluffton-news.yml
+    sha256: 2acb610aecf31092d036c3aadbf47b4f5fcf56a9ff4d37027b80173bbc3b54bb
+  - path: .yidam/corpus/organization/the-lima-argus.yml
+    sha256: cae984eed5dba64bebb53d9a689197c3f623d3d63cbf6ce03eea90f5a9387f72
+  - path: .yidam/corpus/organization/the-lima-citizen.yml
+    sha256: fc09cafd00d1b8cee6727a1d7c8989d581056dca5ce3d41269c1b72c0c63d6a6
+  - path: .yidam/corpus/organization/the-lima-news.yml
+    sha256: 72fc4d5c0e4aa345b553db69f02bbe36c3371707c15b6d50643963dd7847d2b5
+  - path: .yidam/corpus/organization/the-porcupine.yml
+    sha256: c5a9701af872262b5a5e5b9652aa18a537c40e2dec4f30e73806fec674614353
+  - path: .yidam/corpus/organization/trinity-methodist-episcopal-church.yml
+    sha256: 9c9c82447ddbd1703cf893771108528130869cc1b36c2a11284af43bcf9d26e3
+  - path: .yidam/corpus/organization/university-of-northwestern-ohio.yml
+    sha256: 71217edb908c1b6c4165826f6cd3ee8211f2b7d1d9ec30b310504d1f27ddde04
+  - path: .yidam/corpus/organization/western-ohio-railway.yml
+    sha256: a7cf158c6564cc055eed66d3c574db0efee2dc69aed234f3681261ec44793b89
+  - path: .yidam/corpus/period.ont.yml
+    sha256: 4bfeb9ecebada1ac81c314366dba4c79e35f5d8b15800d49a1ea35405c3059ad
+  - path: .yidam/corpus/period/canal-era.yml
+    sha256: fc36aff06ffb93786f4af977bc64b35849d4645837bb0d5b1005056917609d2d
+  - path: .yidam/corpus/period/deindustrialization.yml
+    sha256: 851e8846af8a2006d3831510bf2d797fbbeed4a5af81320271e61b17d937adc8
+  - path: .yidam/corpus/period/depopulation.yml
+    sha256: 4cb3d806ad769e821f1a6d85fb3856b52c3d3d74ea35d3357a75aacb47fc8d60
+  - path: .yidam/corpus/period/lima-oil-boom.yml
+    sha256: 564641ae2639737a72dee3d96cdd1eb43433e9c4789868de4907efb6226e70c8
+  - path: .yidam/corpus/period/the-civil-war-in-allen-county.yml
+    sha256: 5d813d6a9a0180008fd235b833b1dc2fe8a49b2e2f8a82af9b311de4425bd3ee
+  - path: .yidam/corpus/period/the-second-world-war-in-allen-county.yml
+    sha256: 4de510df621be6f5c4343d68d7d1f6ff56be94af4af2fd2769584596ba874e19
+  - path: .yidam/corpus/period/the-world-war-in-allen-county.yml
+    sha256: 34dfa75da6d27a4f003c9cfaf9f2176240db4837920b15557bb2d556887fc744
+  - path: .yidam/corpus/person.ont.yml
+    sha256: 3d6850e2827d9c19503033c04749f475db5042338c677f27cc08bd1031e11001
+  - path: .yidam/corpus/person/aaron-fisher.yml
+    sha256: 499317ac4ebd111846de876f550d33501b7dd4207932c0bf6ebf637e19cfda9c
+  - path: .yidam/corpus/person/alexander-beatty.yml
+    sha256: 8f566c57fe5aa9fd702934d49448a572590ebe73cce72723da006e82a2bd99ed
+  - path: .yidam/corpus/person/alexander-shenk.yml
+    sha256: 04ced74ababf4e3add896590803efeab572074305eaa6cabf62f5bef9ab621b0
+  - path: .yidam/corpus/person/allen-l-metheany.yml
+    sha256: ebecbdd49a939d189b3fe87891ab4098d55c09eb860e1db05f7ff3473e96660c
+  - path: .yidam/corpus/person/anthony-c-wilkerson.yml
+    sha256: 81cc4580509d24bd537807a90af255ebb54f609b0a34f2486aa14795505bf42d
+  - path: .yidam/corpus/person/anthony-layton-geiger.yml
+    sha256: 0809955c9d560e2278c44e498becf957d821c16d57492947db793cd30b5ea255
+  - path: .yidam/corpus/person/benjamin-f-welty.yml
+    sha256: 3b91dabf93b1922dca688b112583126b39ffdde3a1343a49681a6e6ade5d22fd
+  - path: .yidam/corpus/person/benjamin-faurot.yml
+    sha256: 10b35ad52b2badd4dd6eebf9564d156f76fd66dc96f8281a0da9caac2b9e3d30
+  - path: .yidam/corpus/person/benjamin-s-miller.yml
+    sha256: 2760a16a403bb6521909c29e490441ac630da111dc80611310d5c08db78e741c
+  - path: .yidam/corpus/person/beth-a-seibert.yml
+    sha256: 89b510c6d5a02c8e10827a76ac2fd8c16ab4e7fd71b452ed2d2fa1918ba16c71
+  - path: .yidam/corpus/person/brian-winegardner.yml
+    sha256: 4c99126612f09b0854095b4c253cd86cdb17c8301d741e26a6e066ab569b3809
+  - path: .yidam/corpus/person/brion-e-rhodes.yml
+    sha256: 521254b0966e111c9f45402231ed3b97f00417fc5db04f4c6def521acd39423b
+  - path: .yidam/corpus/person/calvin-s-brice.yml
+    sha256: a95c0824a2e372a22517f9bf0b91e8e4363b469a3bbaa747432bdd70d7163c0f
+  - path: .yidam/corpus/person/charles-h-williams.yml
+    sha256: 3ea480463a00e7618b2e52dc7db79f65648accf41c30ff8fbcecf9b2a745095c
+  - path: .yidam/corpus/person/charles-n-lamison.yml
+    sha256: dae9e3e6ca926975426d1b4639e9362665563f81051bcaf3f2f090c481f71be0
+  - path: .yidam/corpus/person/charles-w-baxter.yml
+    sha256: 28de30a5ac4635aa16d6726a62a55c829a25cb993be3fde88588cd28e8d81739
+  - path: .yidam/corpus/person/charles-w-harrod.yml
+    sha256: 5d33fd851ab3d91e532e9012cee68c3b250a64053109e821fab233de8a989051
+  - path: .yidam/corpus/person/christopher-wood.yml
+    sha256: a47207a00b240492a56062f044ad1471be6f8fd6280bf4aa1a5223afdfea4a0d
+  - path: .yidam/corpus/person/clay-t-cotterman.yml
+    sha256: e73cd18b14c32208653e8ceaa2fe5b83f4c3f165c4f59804f6d0e2c029abb03b
+  - path: .yidam/corpus/person/cory-alan-noonan.yml
+    sha256: f8169239025b3b4ad331abaaaa8e00628f357ec70110fc59d4b0b8c13481a0f2
+  - path: .yidam/corpus/person/daniel-w-beck.yml
+    sha256: 5407fd43b2efd2ca1e8610515ec8d29c76d88b6d7368006823355cd1845743d2
+  - path: .yidam/corpus/person/derry-l-glenn.yml
+    sha256: fa20030045dc7d8180e6a7a8dcedbb0d3ab98c42816a1d5c4190a96220daf6d0
+  - path: .yidam/corpus/person/destiny-rae-caldwell.yml
+    sha256: 3db936a5bb2a5a01fa8dc0001bc4b3976676ec21d56935f149355642182caead
+  - path: .yidam/corpus/person/donald-f-sarber.yml
+    sha256: f98ab2c5ab5b7887cb6d4d4e3d38bd3911a8cedf09db1defa5f2a6c3f4b9473c
+  - path: .yidam/corpus/person/dr-samuel-a-baxter.yml
+    sha256: d46fb215766f4293a2f280af84f0261de0e4005c9ca2253146fee1df862eaed0
+  - path: .yidam/corpus/person/edward-l-fair.yml
+    sha256: 14e713b84179ae979aeaee4134d5f7a8b346db058a033a22cfea99fec8bc76f3
+  - path: .yidam/corpus/person/elias-a-bogart.yml
+    sha256: fe8983089f70e0148d9ade21eb410c15552a71c840dc50e8e2ce78297395a1cc
+  - path: .yidam/corpus/person/ephraim-shay.yml
+    sha256: e6370cffc007ed50ae88c9be663a4c58b945e191f33f8bf21343f663cb123c54
+  - path: .yidam/corpus/person/eugene-barr.yml
+    sha256: 4a8c17ca037902c07e678c1728c45edd54bfd280b3e9e8e68aa9b7be918f9ecf
+  - path: .yidam/corpus/person/f-m-watt.yml
+    sha256: cc1d28e17d707e7a77138ec1111fe1841d610da48d992ee2c2f3a0d5d080a082
+  - path: .yidam/corpus/person/frank-a-burkhardt.yml
+    sha256: fd5f621429197e8cea136c79224a44665e0f43619ebbee371fbc3c70f9eaddd4
+  - path: .yidam/corpus/person/frank-e-mcclain.yml
+    sha256: 51f75048803bb2be5949c6040dc293b74d4f93cf6ca57c5a1bd0d08525208389
+  - path: .yidam/corpus/person/george-w-overmyer.yml
+    sha256: c2afd3e7a850a2788c97324e8bf898c0896c91228c19bd92a934de98287d1cd7
+  - path: .yidam/corpus/person/h-s-prophet.yml
+    sha256: e01e3bafcb5bbf0dc89bb3f9810aa63d5ccf51999f3cfd0dee55eee3ade9c33c
+  - path: .yidam/corpus/person/harvey-b-crosson.yml
+    sha256: b6c0496f6e42f58e06b489a67d8cac2fc882a586d798513f61824bac698b306b
+  - path: .yidam/corpus/person/henry-d-v-williams.yml
+    sha256: ce9039462e2812e2e7dfa2c2affecb175e832951266dcfe3363115ba94af94f5
+  - path: .yidam/corpus/person/henry-lippencott.yml
+    sha256: a044885ac108c6fb24710ba53f38ec75bbdf491b3b75029652363d5d825db846
+  - path: .yidam/corpus/person/henry-van-gunter.yml
+    sha256: 9dad5be452af187caadb123b3d26dfd8c03afb9269c2fb636ec3dfd164e92889
+  - path: .yidam/corpus/person/hiram-stotts.yml
+    sha256: 9e91223d65262d1cb7c5e3fea145832b5e7b438100886f461a710d1d86736294
+  - path: .yidam/corpus/person/isaac-bailey.yml
+    sha256: 7e665435ea677035db52dadaac3e07dc9cf53af6addb49100a364212750dc69b
+  - path: .yidam/corpus/person/isaiah-pillars.yml
+    sha256: 5e95d453ac56c2c3a5f5b30be0bbcc43e4a5801fe0246f020a5a1e55e9959912
+  - path: .yidam/corpus/person/james-a-colbath.yml
+    sha256: 92cf90b48cd147aed658e705b2cd23506caa5e46eb72a17ea9bedd71d6b57eb0
+  - path: .yidam/corpus/person/james-a-hover.yml
+    sha256: c0bc9fb84e3b2b1b89af61c15f1718bfe4e404d7257f823564a30a6828bc00fa
+  - path: .yidam/corpus/person/james-b-townsend.yml
+    sha256: 93b68c23c4c1aae730ab31c14875cab0a76e0e88e73d578dd3c0105cb1b8309e
+  - path: .yidam/corpus/person/james-d-jordan.yml
+    sha256: 66f0b286fdaf42091e0f956a8ebd63755528da453cafc23e8550c685149171a5
+  - path: .yidam/corpus/person/james-g-link.yml
+    sha256: aba849cc130c113bb2306a8cd84a891a961bcef5c1a57410e502dea8eb52cdbd
+  - path: .yidam/corpus/person/james-k-everett.yml
+    sha256: c2c21f682fe7af7c9a82a779fd5bacc3fb55c09112abcf2e8734ef33df07a407
+  - path: .yidam/corpus/person/jamie-lamar-dixon-jr.yml
+    sha256: dcd37307be9aac1802db39740fd59775928e13b047d701c1c9b747d79f45f657
+  - path: .yidam/corpus/person/jeannine-m-jordan.yml
+    sha256: bc531715aa454cb4433a7cf2ca4bd7401b274d768bdf571d211656a5259c19cd
+  - path: .yidam/corpus/person/jeffrey-l-reed.yml
+    sha256: f5adf045ab5836142e5e0192cb728eb963fcf3be2b282b57a4d94ef7a74474a8
+  - path: .yidam/corpus/person/jennifer-moree-mcbride.yml
+    sha256: 9145fb303ef4d8fffab59961b132a5a9fae37060377cb2cb48f7118c75232b50
+  - path: .yidam/corpus/person/jess-l-sarber.yml
+    sha256: 192f778d8b76a96b28862e810f84cae83ccedc7c53004d1724eb8350ed9a5285
+  - path: .yidam/corpus/person/jesse-james-lowe-ii.yml
+    sha256: 1b2bfcfb027cab28e43e22e3922d77faeac7ae56c4fed010f9353e40d63a69f4
+  - path: .yidam/corpus/person/john-allen.yml
+    sha256: 02d1c71483ae810bd0d219038537a3afd3c46f062bd07f40c46b3391743a2546
+  - path: .yidam/corpus/person/john-franks.yml
+    sha256: 6170d5ed3b5e295242a9857a33c7bf88de159faf9e721b9db406d31d062863ed
+  - path: .yidam/corpus/person/john-keller.yml
+    sha256: a7b6d3b7d36774f41deadf0ea8ca9933e13775312cda293b179199f76c8d5084
+  - path: .yidam/corpus/person/john-r-willamowski.yml
+    sha256: b4c23325baa8f04cd60cbdd833abe19d31213705234c0c6c0b7be0961b8f62ca
+  - path: .yidam/corpus/person/john-richard-payne.yml
+    sha256: 1a06067b370a6484243f3e7f2cd713408ea35c624e8b49b26762b6ba54e3cca7
+  - path: .yidam/corpus/person/john-thomas-meyer.yml
+    sha256: 13227be82976d7b86839ee37e8e7f63745b03c4b81b8ba6176b778328b696bcf
+  - path: .yidam/corpus/person/john-w-cook.yml
+    sha256: 99789ca9afcaffc5b0f8d848fdd10fc42d3d8dad6164b2b533f30dce2e9c1ed7
+  - path: .yidam/corpus/person/jonathan-m-neeper.yml
+    sha256: 64bd678398b9c1a3e8337ce8bd5170f39f25fc20e33fd7d28206c593a76eaafa
+  - path: .yidam/corpus/person/juergen-a-waldick.yml
+    sha256: e60e0d294761bd193dbb826f27acea92b6ec5c111ed74f221208326d0fd69606
+  - path: .yidam/corpus/person/krista-n-bohn.yml
+    sha256: f8734b768d47b2e24103ec3f33f6e38bbeb43947b2902ac8568052f8ca5f6556
+  - path: .yidam/corpus/person/lawrence-oneill.yml
+    sha256: 281af08b787450e5fdd6302541cd899bec949e2b588d1ffcb9062a134cbdbd72
+  - path: .yidam/corpus/person/mark-c-miller.yml
+    sha256: 4c96fe6ee4e3f6016a72dc9350bffb50d19ae358141ac1aeeff595a6e4f56e7e
+  - path: .yidam/corpus/person/mathias-h-nichols.yml
+    sha256: 60e628e44d9248bd1934803f10451fd1b1a3487a10fddf616fde408abf3b7bac
+  - path: .yidam/corpus/person/mathias-ridenour.yml
+    sha256: 7219df71fbf85828db79abd6731559707871b1fdf19c8e03020dc38683bb5d61
+  - path: .yidam/corpus/person/matt-c-staley.yml
+    sha256: a35bbffaea919e8a15330227c95a1f28fb7fb57623d2d307b707f0ef655eb69f
+  - path: .yidam/corpus/person/matthew-b-treglia.yml
+    sha256: eb721d3b350626cb7f8b8c43cc0901d52838cfd15068c0d3f4c64cbd21b531bf
+  - path: .yidam/corpus/person/matthew-c-huffman.yml
+    sha256: fc35bd0f0b0ee0e941c924996ab7a3f6013ac4b7a90322bc2558097e567d9bf3
+  - path: .yidam/corpus/person/mona-s-losh.yml
+    sha256: 3022fccdf77f64c3489ada21b1477d869c015c4df1e1b64660434abe5abf9d4e
+  - path: .yidam/corpus/person/mp-hoagland.yml
+    sha256: b0d7fab7d80f32836bd9c94309c294736e583985d196c33bd59ad2dad01d958c
+  - path: .yidam/corpus/person/peter-mccown.yml
+    sha256: 628690ca0903a1fa6793b1f08a001b949f97e964574ffb4cd7855ef1ae20e098
+  - path: .yidam/corpus/person/rachael-s-gilroy.yml
+    sha256: ba1f178ee53b24f1c0a98902db2a74926c4633e68e0bd71e63f82db2a978254d
+  - path: .yidam/corpus/person/ralph-s-marshall.yml
+    sha256: 0f1154e2eee6c36df8fbb54089d6d4ce0c489502fe582325607e95016a7a517a
+  - path: .yidam/corpus/person/randall-s-bartels.yml
+    sha256: b08e386d33a00bcd37773e9ac7fe2282e64d5d959226cc2d3bdea0865c48ebc8
+  - path: .yidam/corpus/person/richard-metheany.yml
+    sha256: 7945e83057ddd81f0629d32fcc9c3d5bd8d9dcbaf4df8f2ba08a98b460b927d1
+  - path: .yidam/corpus/person/samuel-a-baxter.yml
+    sha256: 01a50a4654b034bc143473fcd9337c40429bdb3af5dc5114e4ba33350ce5d2dc
+  - path: .yidam/corpus/person/samuel-a-crish.yml
+    sha256: da42c317d5b9c9e53ffc1811e7f32afabcb0cd22f973afcf4e93270a098bd237
+  - path: .yidam/corpus/person/samuel-buckmaster.yml
+    sha256: 95eb10dd3555776e3eaaf77700bdb66dab41e95d4d210f8276f456d6cf2d14dc
+  - path: .yidam/corpus/person/samuel-collins.yml
+    sha256: 06f6bca9c17d55d526c3ef752269ff8cfa3c0bc0894747fc9660d98cd05ca5d0
+  - path: .yidam/corpus/person/samuel-forrer.yml
+    sha256: 9eaae22bc6547a1d6737026760783e2728279fc38db2ae92a9147a3d977cdca0
+  - path: .yidam/corpus/person/samuel-s-yoder.yml
+    sha256: 3d2a17f959be6aa2de27c0bdcee65dc90579a6083bc7236cf2aea3d8df6565c9
+  - path: .yidam/corpus/person/sharetta-t-smith.yml
+    sha256: 7827cb4f2914f3e858e5fa9ba1bad544d1d8850b6ebb2da272b3d44e404c8016
+  - path: .yidam/corpus/person/sherman-e-eley.yml
+    sha256: f35aca828af388c85930acd7664b410cfc26272024fc0e0db85b223b914d46e0
+  - path: .yidam/corpus/person/susan-manchester.yml
+    sha256: 0962ba5a487d582e9ebbcf157357973b528a4bdb3b6e98ee7f072dabcd5d5ac6
+  - path: .yidam/corpus/person/tammie-k-hursh.yml
+    sha256: 02400c9c875b6d6861a79f04af9e27ca58b674fabc76aea3de85b758eb1af2a2
+  - path: .yidam/corpus/person/terri-lynn-kohlrieser.yml
+    sha256: c043de35c79a4d6f9ef4bd998432a8acf15fd935a75c747fb60e6a1c5ae44289
+  - path: .yidam/corpus/person/thomas-michael-wa-jones.yml
+    sha256: 2979f8a5502deeb9685e5a11eb584d1b5a17f818b384141fb0f65820092ed4a7
+  - path: .yidam/corpus/person/todd-e-kohlrieser.yml
+    sha256: 8d243737f85d1f51d1f1bf54df905c9e5601f40174c0c866d7cc0ef5651f5cf0
+  - path: .yidam/corpus/person/todd-gordon.yml
+    sha256: bcb4b3f1a21b770822ebb47dbdb24474b3923dd631c0003657f12494c5d07733
+  - path: .yidam/corpus/person/william-akerman.yml
+    sha256: ff0791d8d0c26982a96f9344f47f429be1d97ab631bbddaaa12091c9b307446f
+  - path: .yidam/corpus/person/william-h-harter.yml
+    sha256: 76bef8155632a58371c25ea92257d8687750caac78f862e0c4fc61a61d91a858
+  - path: .yidam/corpus/person/william-l-ferguson.yml
+    sha256: 61af01934fddf0004d956356cc30759246d716964a02366c369a36e66e2c310d
+  - path: .yidam/corpus/person/william-miller.yml
+    sha256: 42ccc5aba7647a6286e64919d426f5684e67f19da59e32404a2c88f2ad7e59f9
+  - path: .yidam/corpus/person/william-r-dailey.yml
+    sha256: e30460693c1d920ef899a02fa1f4a02a4aff81f76b41a1a145bff9feaeb7bcef
+  - path: .yidam/corpus/person/william-r-zimmerman.yml
+    sha256: 6269951b5c20c1b2b631127be23354d8f04d8a05efe3837f2ac3847b73fdbd78
+  - path: .yidam/corpus/person/william-tingle.yml
+    sha256: ab457709a7f8952cd18f50c959e12d46cbbad7a88d4c65dee2816c8c4723a194
+  - path: .yidam/corpus/person/william-v-daley.yml
+    sha256: ddc0405e228d052013ba62f6a1f3f7aa42cfdb4e0844cdf88a06c7681397bb1a
+  - path: .yidam/corpus/place.ont.yml
+    sha256: 358f187efcdae97d190d21b906dc4373fefde5af8818ea001a353c7a77000601
+  - path: .yidam/corpus/place/allen-county.yml
+    sha256: eafe663fefc55659b6b0eaf6f57f144200627c5eb20aba58ed0c021fa9be5e14
+  - path: .yidam/corpus/place/amanda-township.yml
+    sha256: 06f720d83f78427225716ddd48a17b3d8c94f2e3df2549c2d7adcbe5d770a950
+  - path: .yidam/corpus/place/american-township.yml
+    sha256: d0b028590fe6d327edce6657626ff0b5b359f4cba1dda2a370732ada170a37a6
+  - path: .yidam/corpus/place/auglaize-township.yml
+    sha256: 72afcdfd0583daedbe4f0badac2c82490c15a987f4a73089df0bc73013271a95
+  - path: .yidam/corpus/place/bath-township.yml
+    sha256: 29c92bc170658225fc753ef5ff538c96fd003e83e24dc212c45bb9b9718bf434
+  - path: .yidam/corpus/place/beaverdam.yml
+    sha256: 89856b87cb253de4b849a547558132e1af45d47e623f71519bc5bafdef52a039
+  - path: .yidam/corpus/place/bluffton.yml
+    sha256: 23f7f0dc954dc2c3e65a7defe55e4fa9a2766d6ac0037f9fd53bdaa1f7ce4785
+  - path: .yidam/corpus/place/cairo.yml
+    sha256: f96b208a437ae600f7fff88be9d820f51290827c5706d43666442cceb904bb54
+  - path: .yidam/corpus/place/delphos.yml
+    sha256: 4d98f278f13eb58ffd3828d74d4f8b27445c4b0cd639059c294f8691d53ce153
+  - path: .yidam/corpus/place/elida.yml
+    sha256: 4aa5b083e889abda037944500019bede7d033f7cf4336fa22bfa624e082bebdc
+  - path: .yidam/corpus/place/fort-shawnee.yml
+    sha256: ed1c3037eb3fac4aefeee27480b5c7579468c2a9851731951d5d8423a7af8003
+  - path: .yidam/corpus/place/gomer.yml
+    sha256: 8e43f7ef1d731a2e3131f214a5efce1ddb517b255357a4c7f8e56f0f3915569b
+  - path: .yidam/corpus/place/harrod.yml
+    sha256: 2a3a68d32cc0e57dc8c9904d444c6687715bf5289d75bd960f862b69999b8e8c
+  - path: .yidam/corpus/place/jackson-township.yml
+    sha256: 2399bfd436a1a3b4d8028c53a512294d8cb0762cc28c52b70ea0c037b8e19048
+  - path: .yidam/corpus/place/lafayette.yml
+    sha256: 66fcd8bab96258dd2f0395cce1170ac759044cf9e7572ae89276791dd62f68ee
+  - path: .yidam/corpus/place/lima.yml
+    sha256: b45e30034c5002dcb97a7a6d452c39b774df978cd1b2a56b906b6f41cf0b1ef4
+  - path: .yidam/corpus/place/marion-township.yml
+    sha256: 5aa3750aa337ed3697e441dbf6db3e5174a4228ec2b00091b99688fedf89c50c
+  - path: .yidam/corpus/place/monroe-township.yml
+    sha256: db80fa6810aa66afd94e879acce28eb44638de7d8e0f55bba1a6db085f538391
+  - path: .yidam/corpus/place/perry-township.yml
+    sha256: 14c7b0b106f09ebcaeb1d635304e9d9dea53d07e11fbef68ea8fc36eb181f2c4
+  - path: .yidam/corpus/place/richland-township.yml
+    sha256: 1fbc02ddeaea8058c6b1af83887951e03718211660eb60a46649cb5616f88afa
+  - path: .yidam/corpus/place/shawnee-township.yml
+    sha256: 6b6ae31e8196e581744a2b17139cc47c876004dd549b145034932eb2e8214002
+  - path: .yidam/corpus/place/spencer-township.yml
+    sha256: 1c74e89744c85b185d6711e0a6a2e104e9029ed73de213e0a2cfab5d754788c5
+  - path: .yidam/corpus/place/spencerville.yml
+    sha256: f7f962d22355a813507d7959ed15af37474d90e7ad2a2edf6eb59cc36d1e6e46
+  - path: .yidam/corpus/place/sugar-creek-township.yml
+    sha256: ec4a0e8fd45d42c8846fa19117b358f4aa73d8708cff2aea498e21bbe030a7c7
+  - path: .yidam/corpus/place/westminster.yml
+    sha256: 4cc5e8eb7b54b03112185ba41ffdc7e3f5a82ff7ab2c82af0da13c4a547e216e
+  - path: .yidam/corpus/question.ont.yml
+    sha256: 3491603d3e2ccda63c48f9a14c031b84969a928916ecaa4c967a11f8d3020528
+  - path: .yidam/corpus/question/allen-county-current-congressional-district.yml
+    sha256: a408aadf0a530339a68c6c58134973ddd50182d5f39cf4a59514975cc24289ec
+  - path: .yidam/corpus/question/namesake-of-allen-county.yml
+    sha256: 9eba071da18806a19764fff907ee68c858752059aa5e96ff2eb621d15f245669
+  - path: .yidam/corpus/question/pre-1970-population-series.yml
+    sha256: 7224647d20b39d9604af99d813756b5c2c35c0461e23c0a950b32adc9016b5f4
+  - path: .yidam/corpus/question/the-wettest-days-with-no-event.yml
+    sha256: e5b85bea1fa47eacaaafbb47e862b5d83fac46b6061929eaea59888305dcc85b
+  - path: .yidam/corpus/question/two-irregular-sheriff-transitions.yml
+    sha256: fb84043ac7eb182017cc8ed235c48a09a4d5e5ea8f5b5ccf9044b0a834dca35b
+  - path: .yidam/corpus/question/what-became-of-german-and-ottawa-townships.yml
+    sha256: 4aaca79b00cb7a187e502b36b150aae04cd29e96a7bdee71b5131f5ddbd57caf
+  - path: .yidam/corpus/question/what-happened-to-the-village-of-fort-shawnee.yml
+    sha256: 0c3eda246e4bff847283fd0b835d14b6cc7a6a3734b82f0a60619affafdd2267
+  - path: .yidam/corpus/question/when-allen-county-was-organized.yml
+    sha256: a50cd86dfa8d08b2d32e69bbf17367f9ea3bc684681944cee1dd8e01b9981b46
+  - path: .yidam/corpus/question/when-limas-first-congregation-was-organized.yml
+    sha256: 5f666e988511519f2fe349fbf86b76768309bffcbf139fdea8bb5dd7f3639554
+  - path: .yidam/corpus/question/when-the-farmland-went.yml
+    sha256: bcb2f647b403fbdd56412427fc7c22c6aa6b350fb8f82953c090a5200602ce0b
+  - path: .yidam/corpus/question/where-the-advanced-placement-went.yml
+    sha256: e157a0740baa4da82d37e4e87b551d7e955e0d5aafccead04c68eeeae4986c23
+  - path: .yidam/corpus/question/where-the-auglaize-rises.yml
+    sha256: 68d82f74f8fe264d090a7d80e98cc14e00f0ad6d2a47d820c5a8c8d2eafb01d7
+  - path: .yidam/corpus/question/who-lives-in-the-county-without-housing.yml
+    sha256: 9d4de7a2b03bf241cda365e437284a50deafab238cc040b11ed91bc1cca6e50b
+  - path: .yidam/corpus/question/why-allen-countys-lending-outcomes-differ.yml
+    sha256: 3cc257363bd2c3e6465929882b99efb21c913059bd1edbe8a0f3939450416e44
+  - path: .yidam/corpus/question/why-allen-countys-villages-are-staffed-by-appointment.yml
+    sha256: f5f5124d422f61578c3ced01f9f0f6b3db59354c1dd5b7ee7ffed030a2fc64d0
+  - path: .yidam/corpus/question/why-hud-and-the-survey-count-different-assisted-renters.yml
+    sha256: 3a90a57a77d7d6c19c1e6fcb5ab5b00b5e10cf0220b4b23b5bbfd24193498f2f
+  - path: .yidam/corpus/question/why-one-child-in-five-is-not-in-these-districts.yml
+    sha256: b87d7de779c1df6b6e5fcacfb75c674a9d713f555c63dda31d643f40bf4496c1
+  - path: .yidam/corpus/site.ont.yml
+    sha256: a68762856956bb35351ab205cadcf89e3af5a1bccf310a08de6b4e061c33ef22
+  - path: .yidam/corpus/site/allen-correctional-institution.yml
+    sha256: f5760f1312c4ff488f5246a66ddd344533e2d3234ae14b2029526bb9d81cfccc
+  - path: .yidam/corpus/site/allen-county-courthouse.yml
+    sha256: 7d48d70ff7d0385eedafefa4118e6f606bac4d8fa6ad2594624d6fa30db3b245
+  - path: .yidam/corpus/site/allen-county-justice-center.yml
+    sha256: 18aa8221192c73d201bccfc55e51e48582b0487dc7c9708ca6fb81b270b28587
+  - path: .yidam/corpus/site/camp-lima.yml
+    sha256: 03248a17823566690f9bdd97fb21f93b396ada89487702807049dbd06b424663
+  - path: .yidam/corpus/site/ford-lima-engine-plant.yml
+    sha256: 66b643ddf0ff83cc4e0256cee2193adec2287d560b4b38ac6466ed57e718af2c
+  - path: .yidam/corpus/site/fort-amanda.yml
+    sha256: e263b6030b8ca9e5766ad1002a6fe160ccc1ea4ff1e9a5ad42d46d28c5b03f7e
+  - path: .yidam/corpus/site/hay-road-bridge.yml
+    sha256: 33d747b8e6cf8cb109fe34876a2d5f59d9061dd47c08faabd2b41509b720946c
+  - path: .yidam/corpus/site/lima-army-tank-plant.yml
+    sha256: 650109304eeb29e9f1bb205f1a5734d4c9184a6f36bc6a5b3973721e1f38ec11
+  - path: .yidam/corpus/site/lima-locomotive-works-plant.yml
+    sha256: 54b845868db96e69aadd540ab35b9f194d266f473bb8884d9da0cce8f6994560
+  - path: .yidam/corpus/site/lima-memorial-hall.yml
+    sha256: 6b37ab9950264760edd4ef5a16857cda6c1b5c646f1778388758027292ef593d
+  - path: .yidam/corpus/site/lima-pennsylvania-railroad-depot.yml
+    sha256: 758d65a37c59e7fa882f7bd700c2dc103e7f9deab4ef74f1a2a7582ce0b4c7e2
+  - path: .yidam/corpus/site/lima-refinery.yml
+    sha256: 6345c71df31ae8a6aa71fd06cf4202e3471d7f8c158f36b967871f4bf3ffc9d7
+  - path: .yidam/corpus/site/lima-state-hospital.yml
+    sha256: 33e8bceab50feed55d75f4d354edea02c5b03f9230ebca214acb80467981669b
+  - path: .yidam/corpus/site/miami-and-erie-canal.yml
+    sha256: 436ead079d208397b3bad45fdf00299ebed24b557c792546b1d69c214abf7f60
+  - path: .yidam/corpus/site/national-lime-and-stone-lima-quarry.yml
+    sha256: 5607208ee4e60fc669e492951edc8b1e4ba977a8e90591cd05f744e06f557406
+  - path: .yidam/corpus/site/oakwood-correctional-facility.yml
+    sha256: d23bfb9d58aca81b885808dbaafb0f720a0822b8e96ebd3e9d81a5ac1e137f31
+  - path: .yidam/corpus/tenure.ont.yml
+    sha256: f54883b247e82e8fa7a2d82ad2219965392d0b951c7370031810b2981d8c5056
+  - path: .yidam/corpus/tenure/auditor-2023-rachael-s-gilroy.yml
+    sha256: 6689fe18aa1137e07046f106c039de5af0c4f733e3693796bbd23d44b80239a0
+  - path: .yidam/corpus/tenure/clerk-of-courts-2025-jennifer-moree-mcbride.yml
+    sha256: b85226d8cdf14b30ade805a70ac1cddac132dc53d36453cc5089e83da524919d
+  - path: .yidam/corpus/tenure/commissioner-1884-alexander-shenk.yml
+    sha256: c109fdc089a234b4a058da1ea8f7c83f94688e22f0f1c4c9284c31d496b96065
+  - path: .yidam/corpus/tenure/commissioner-2023-brian-winegardner.yml
+    sha256: 0c16542a72a622f21b671edc878cee74ccf6e5a287bd0916cf65feeb4d90864b
+  - path: .yidam/corpus/tenure/commissioner-2025-beth-a-seibert.yml
+    sha256: 59411899d1dce149ddc78ca88231378999f1d875f175ef65800b447f370beea0
+  - path: .yidam/corpus/tenure/commissioner-2025-cory-alan-noonan.yml
+    sha256: a138e318e7e8b370305e3e304451b4c075d5540f9a59f22190a317b49e4fa89d
+  - path: .yidam/corpus/tenure/congress-2025-james-d-jordan.yml
+    sha256: d11e9080b6d037d7b07e3e63e5ee29bc411f68dbb6637fbdec6f70f665aaa2ca
+  - path: .yidam/corpus/tenure/coroner-2025-john-thomas-meyer.yml
+    sha256: 3592f7a60a2cf032852cb102b62f83b23385840c92598b02775e607b01848a95
+  - path: .yidam/corpus/tenure/domestic-2023-matt-c-staley.yml
+    sha256: 54996ae6c4f05a2a7f3dd6f5b8e10ad3169b8ed414e6c2ece72d450413e796f3
+  - path: .yidam/corpus/tenure/engineer-2025-brion-e-rhodes.yml
+    sha256: 615364d4d1b4054926329a08adf4d3e492eacb533754fd7254ce66fb24d6ca48
+  - path: .yidam/corpus/tenure/general-2023-jeffrey-l-reed.yml
+    sha256: 006e3d3ed434819ff1503e3056c38a6d2aee70d90001fcb9a1bedc94b7f87828
+  - path: .yidam/corpus/tenure/general-2025-terri-lynn-kohlrieser.yml
+    sha256: 752297a330db797aec9ae6b8af186ffbc731891457f3e7697945d90103e92065
+  - path: .yidam/corpus/tenure/lima-auditor-2026-randall-s-bartels.yml
+    sha256: 9abfa72db02e4d95f7f1a1cc9c996aedd61c157c94179a1ed8c82f7d9fe5f51e
+  - path: .yidam/corpus/tenure/lima-council-1st-ward-2026-todd-gordon.yml
+    sha256: ac0d9cf7cd3df3abb60a2a0a1a6b42c4e07f3f5eec1ff589f9c008e154deab84
+  - path: .yidam/corpus/tenure/lima-council-2nd-ward-2024-anthony-c-wilkerson.yml
+    sha256: 149fceba5895fe8a6fefec5e7018312f20cd041ecdf3639b95f8198628c838c3
+  - path: .yidam/corpus/tenure/lima-council-3rd-ward-2026-jesse-james-lowe-ii.yml
+    sha256: 9c860d1b1be9be313008632fbf573533686f633eacbfdf7e1593c45f2a72d827
+  - path: .yidam/corpus/tenure/lima-council-4th-ward-2024-jeannine-m-jordan.yml
+    sha256: 43a119448d682205ba9a1cd44815f1c099dbf30daf36eb616a142606d18e7a39
+  - path: .yidam/corpus/tenure/lima-council-5th-ward-2026-thomas-michael-wa-jones.yml
+    sha256: cd296f95099636118d20d23bc0d2fa3b2914b9ebbed679f96cbd5cccf83bd362
+  - path: .yidam/corpus/tenure/lima-council-6th-ward-2024-derry-l-glenn.yml
+    sha256: 3df34cab9ee248dbc071f4e135e48b790d832b979707b8257d2009c5c47db41e
+  - path: .yidam/corpus/tenure/lima-council-7th-ward-2026-jonathan-m-neeper.yml
+    sha256: 1cdcd03ab911a423531ef32b61cfc720e1f6256cd421b8378e29ac7ce75371cd
+  - path: .yidam/corpus/tenure/lima-council-president-2024-jamie-lamar-dixon-jr.yml
+    sha256: bfbf22ea5abb9079239b8e63665b5c36e4d5479ef5ffe6fca187b56e90f56ef7
+  - path: .yidam/corpus/tenure/lima-law-2026-anthony-layton-geiger.yml
+    sha256: ef0541f3136c4641c7352c10e9cd054e7b12de6e4816061b3473b99981ecf529
+  - path: .yidam/corpus/tenure/lima-municipal-clerk-2022-james-g-link.yml
+    sha256: 7f65abade057ed2e913bf63bcfcab44cf29178b101b6702cf0721dfcc5f0a4f6
+  - path: .yidam/corpus/tenure/mayor-1842-henry-d-v-williams.yml
+    sha256: f100cba77171c21bd3beb5a7055f50dc7a5853431866b3371cbf6ad2ea7d65e3
+  - path: .yidam/corpus/tenure/mayor-1851-samuel-a-baxter.yml
+    sha256: b00d4a5ecadad6d11204cae39dcc348f37ec799f61f72d9769521fac7cb29495
+  - path: .yidam/corpus/tenure/mayor-1854-samuel-a-baxter.yml
+    sha256: 941ea786e6f9696ba830580f2c0bfbb3ff42ea883c2b77ae21ee543e1bfab8b2
+  - path: .yidam/corpus/tenure/mayor-1869-george-w-overmyer.yml
+    sha256: 45081501948c085d81cae75649c88574002d16a1cd3d16fda6dab2aeec8b75ec
+  - path: .yidam/corpus/tenure/mayor-1870-richard-metheany.yml
+    sha256: b09aa511763cc0c3e98b8e8729dc5abe6ed6726b263620e979e0fe83128bba2f
+  - path: .yidam/corpus/tenure/mayor-1882-h-s-prophet.yml
+    sha256: 28f9fc0281ee6210a3c1bbc75c05ee095dd13b92320a384fa48f99ac66f0a8fe
+  - path: .yidam/corpus/tenure/mayor-2025-sharetta-t-smith.yml
+    sha256: 6c504e6e4503dee578d2428de7516867020c0249851cbb180f6215b5fcfce471
+  - path: .yidam/corpus/tenure/municipal-2022-tammie-k-hursh.yml
+    sha256: 34bf5443d0df458eac65784d71b8c84ebb18cdb5aaf6f2fd7da899cdc062c0dc
+  - path: .yidam/corpus/tenure/municipal-2024-john-richard-payne.yml
+    sha256: 83b6530a6cc20337f7b2da8d33c29e04894f7d70fa7d4e1af1327393ef9a8a4d
+  - path: .yidam/corpus/tenure/ohio-house-2025-matthew-c-huffman.yml
+    sha256: e5fdaba93391e55f017b79c979a1d192de524f819f2ba45aa02629ead864f76d
+  - path: .yidam/corpus/tenure/ohio-senate-2025-susan-manchester.yml
+    sha256: 47d8a1ec331cfbefb9a7d0eae5b1c92441c360ef5d9c2002933777ae55087cdd
+  - path: .yidam/corpus/tenure/probate-2021-todd-e-kohlrieser.yml
+    sha256: 465232443ab2bcfb2ddde245b8cbca124406b2aea86ef083c010be589b0e8237
+  - path: .yidam/corpus/tenure/prosecutor-1851-mathias-h-nichols.yml
+    sha256: e96bdbb9fa63e55093a28d8e59fe874bb5941971aa302b79155e947cd3b38ad2
+  - path: .yidam/corpus/tenure/prosecutor-1852-charles-n-lamison.yml
+    sha256: e10d98e15966062af7eed41773a12e55968fb5983acb7d306072f611b4e8a0d6
+  - path: .yidam/corpus/tenure/prosecutor-2025-destiny-rae-caldwell.yml
+    sha256: ebf6e13df86f8d8b2d042484d2249ce24a044737465122f44f0cdd49a7881a24
+  - path: .yidam/corpus/tenure/recorder-2025-mona-s-losh.yml
+    sha256: 10329a67ae3f8c42181c30ad2b8c0ee0054f1ed66edf48eab80c9e222dbc3796
+  - path: .yidam/corpus/tenure/sheriff-1831-henry-lippencott.yml
+    sha256: f540e44604545fc66a3320e3854b0ab5ece7a5628e778985dedd4377a21e4917
+  - path: .yidam/corpus/tenure/sheriff-1835-john-keller.yml
+    sha256: 0834c26fa238bcff166741c6c4a1bdd5a0e2f8c9a8d664059d54099d26e41b7b
+  - path: .yidam/corpus/tenure/sheriff-1839-alexander-beatty.yml
+    sha256: a2c7877fb13c67926809d26a0fec49448f988b1cbe0e78e91f353dcb1e844f4f
+  - path: .yidam/corpus/tenure/sheriff-1843-john-keller.yml
+    sha256: eb55c192d154ea19a878254230d98a577e7c1fe64952235588d7206cfadbf704
+  - path: .yidam/corpus/tenure/sheriff-1845-charles-h-williams.yml
+    sha256: 8a342d4bd43c728ed901e12cccbd7211958f31821a5e6a4070d263a2e9190dd2
+  - path: .yidam/corpus/tenure/sheriff-1849-hiram-stotts.yml
+    sha256: 728c7ed9edd62cdba32715c2c300953d954a6e64fa2ad4bd74346fe02aa7ab04
+  - path: .yidam/corpus/tenure/sheriff-1853-mathias-ridenour.yml
+    sha256: b1d361e7f880dc2a03d3cd7e6847a02664ac9de7984e70c14c61c575f0236aa0
+  - path: .yidam/corpus/tenure/sheriff-1855-william-tingle.yml
+    sha256: cc4a37998d7e1dace3569ac05796325b0c3b727af66ab7d6f5b668f01b5bee9a
+  - path: .yidam/corpus/tenure/sheriff-1857-samuel-buckmaster.yml
+    sha256: 5e6a25ef1b60a35bc91603d2e73a626f65fb9b23f5c74b2922407e6785f4f145
+  - path: .yidam/corpus/tenure/sheriff-1861-samuel-collins.yml
+    sha256: 48c13c8baf1b855fb7a1246979a965b14b2cffe70a3be8f2d60835e8b3f3adb0
+  - path: .yidam/corpus/tenure/sheriff-1865-isaac-bailey.yml
+    sha256: 7cc9d5c0bc1ff0466389cf6608e593117a850d74322d8411fb4afdc4bae3bf24
+  - path: .yidam/corpus/tenure/sheriff-1869-james-a-colbath.yml
+    sha256: c8e94a190979591a5b21d64aa1fbab43ab09513e2739c8b4b362b38b8d81c523
+  - path: .yidam/corpus/tenure/sheriff-1873-william-miller.yml
+    sha256: 75a4f10744e5623ef88656f9056e8914c5c2cd526f4f5344fb6d93a636d39726
+  - path: .yidam/corpus/tenure/sheriff-1877-john-franks.yml
+    sha256: e99d946fd057f26e875ff391fb6262471de6bd2f6586861b3af2456e352ba130
+  - path: .yidam/corpus/tenure/sheriff-1881-william-h-harter.yml
+    sha256: 1d0be9e2d6fa379f6d2603215c62c69f0dbf0c36cb5225d505f8e0d55391ad6e
+  - path: .yidam/corpus/tenure/sheriff-1885-mp-hoagland.yml
+    sha256: 89a529f53ed3a9a13bb6f6dd71908c8a9f98a5702b6c93638750a2142ff10719
+  - path: .yidam/corpus/tenure/sheriff-1889-lawrence-oneill.yml
+    sha256: ba96eef42b34aa2322e71f2351657ec1d4b933d690fd82dc6d2e20caafbf8ffd
+  - path: .yidam/corpus/tenure/sheriff-1893-aaron-fisher.yml
+    sha256: 6d7ab2efeebfb400394e0719f33cf3872cf07b95a4e1d9fd77092e3d26ff4b8e
+  - path: .yidam/corpus/tenure/sheriff-1898-elias-a-bogart.yml
+    sha256: 912d2bf4c51e10f3c2e3711a00b2829b0fd6304ae0fbc8a84acaa12eb6cb07fe
+  - path: .yidam/corpus/tenure/sheriff-1902-eugene-barr.yml
+    sha256: a4ad2722c0351e964c40a75d4cb5f3537683c483c8bd4ba118e4101b6df69dea
+  - path: .yidam/corpus/tenure/sheriff-1906-henry-van-gunter.yml
+    sha256: d3b0159e9f7cd1b682540ed2cacbab38f69e191e439aff09ddcd0ee87e748ef1
+  - path: .yidam/corpus/tenure/sheriff-1910-f-m-watt.yml
+    sha256: ccf05416afe5b3903f798a2bd025c9a040ec2516c9ae5b8fdc6438943275a717
+  - path: .yidam/corpus/tenure/sheriff-1914-sherman-e-eley.yml
+    sha256: b7be5d4b06ff378be02df53db548a380149539ecc1fd39fbfe09f5687d1487b0
+  - path: .yidam/corpus/tenure/sheriff-1918-charles-w-baxter.yml
+    sha256: fff065035367a8d961298628301d24e665e19ad2a34003caa8077e8011d86111
+  - path: .yidam/corpus/tenure/sheriff-1923-harvey-b-crosson.yml
+    sha256: 560589f21ad3b9e1a1f85067211e3d3680d61f663f8cadb1ccfcbf41e90046ca
+  - path: .yidam/corpus/tenure/sheriff-1927-john-w-cook.yml
+    sha256: f60b2fad01b3004f2f854dceb4ef09e33c5357e98a259113198192959d8a3250
+  - path: .yidam/corpus/tenure/sheriff-1929-benjamin-s-miller.yml
+    sha256: 70575c314305d3d37e2246673eebd3355e0b7df83452ff7159d1fe16c6a1058c
+  - path: .yidam/corpus/tenure/sheriff-1931-jess-l-sarber.yml
+    sha256: e5243779bc41f7ccb361f4c620475308fd648d773a302cffd09563d86d411443
+  - path: .yidam/corpus/tenure/sheriff-1933-donald-f-sarber.yml
+    sha256: 47b205802c733963493d55e7a4ec779c85d14ab577e962008313f5e7abf67aef
+  - path: .yidam/corpus/tenure/sheriff-1935-ralph-s-marshall.yml
+    sha256: 8758ddc3033b4a0abf2a61f5ac8fd9c1f78e25dc711467e8e4c3badd4635ba68
+  - path: .yidam/corpus/tenure/sheriff-1937-william-v-daley.yml
+    sha256: 0d649ee832b5cf96dfffa112dc5657c81fbc7f64aeff910707ce97e368e31084
+  - path: .yidam/corpus/tenure/sheriff-1945-william-r-dailey.yml
+    sha256: 5b7076ad0fcde3b3e6205beee1d129b4ab2daa9b84665d5df7ce22ba6f3071a6
+  - path: .yidam/corpus/tenure/sheriff-1953-clay-t-cotterman.yml
+    sha256: 8fc607ff76800370bce49b1b71057195bd2875fc5a5c4e75b93fb3ff0cf06009
+  - path: .yidam/corpus/tenure/sheriff-1965-edward-l-fair.yml
+    sha256: 200202970e8624cc137f99027fd35fe17a3c2e687b1f7d32510047f169b498e6
+  - path: .yidam/corpus/tenure/sheriff-1977-charles-w-harrod.yml
+    sha256: 62f17a2f6752c7b1f49729c1f19561f6286ca1df1c643499b6516cb3e873b3c6
+  - path: .yidam/corpus/tenure/sheriff-1992-daniel-w-beck.yml
+    sha256: fa37966fe56520e7657ad1b1ee2a57e122bb50c1eeeccf3cbaaf4d4183861056
+  - path: .yidam/corpus/tenure/sheriff-2009-samuel-a-crish.yml
+    sha256: 8798ae2182dd48541a9470857ccd7ca282fa866aaf9c7754383cae1be46a9dbb
+  - path: .yidam/corpus/tenure/sheriff-2017-james-k-everett.yml
+    sha256: c22c7dbf39f2244d9cfb3ebb19f4dade99093e9bb348ed666ff347a4b47e14e2
+  - path: .yidam/corpus/tenure/sheriff-2017-matthew-b-treglia.yml
+    sha256: 55091567bb647e516a776618ef83d0c2293777dd791fb0b9a612dbcc455de9e7
+  - path: .yidam/corpus/tenure/third-district-2021-mark-c-miller.yml
+    sha256: 58031d7771354594415f9a62d5c5f62eb8530432097ed8caac2c7881444fa1c3
+  - path: .yidam/corpus/tenure/third-district-2023-juergen-a-waldick.yml
+    sha256: 4cf7c1c23496aa7c7acfd94389312775b12fd836e082d5a4077e8139e4c4f39b
+  - path: .yidam/corpus/tenure/third-district-2023-william-r-zimmerman.yml
+    sha256: 398201eccbb464045ef50ce730aa0965704668a8f30f001b9449c93ba11a9ae8
+  - path: .yidam/corpus/tenure/third-district-2025-john-r-willamowski.yml
+    sha256: 11b5944eabbfb662daea51ca06b316f7c2f49304d3684a0575e9ce6133c8c8d9
+  - path: .yidam/corpus/tenure/treasurer-2025-krista-n-bohn.yml
+    sha256: b9f24cd05b34995caf76fdd5b99f932ec4521732bcd1ffcddc8060fe3df0f85b
+  - path: crates/Cargo.lock
+    sha256: 15ba7c8ad64d4886e5ae93eeb551ba7fa90b8c9ae726b74e40f7a3b1103b453d
+  - path: crates/Cargo.toml
+    sha256: 9493abcf0f70858144b7c286e56ec2232ee1d7320571487d0b444dfce10036a2
+  - path: crates/chronology/Cargo.toml
+    sha256: f56dd78b1ec3d8490a3a9ae170baf835a0d8d1b5e8ee3f6841da57d4e80d3127
+  - path: crates/chronology/src/lib.rs
+    sha256: 0d34c8396bd82b841e4c26c23a2405bd803a08f4bc7570fb3ac10e13c8ddc1c3
+  - path: crates/chronology/src/load.rs
+    sha256: 2d5efa070775a35d5a97606bb8b2238aa1446d04fb4ad8fad9b5f515cfb40671
+  - path: crates/chronology/src/main.rs
+    sha256: c75df43c7ec4ca2e65189b9bbdf12e74fd0b1428dc309ab06883da9d12f10a7c
+  - path: crates/chronology/tests/corpus.rs
+    sha256: 1d947fc4a42b45150f6093bfa0f29c21e113dfb7c4e4fde1fb42e18b9eea5346
+  - path: crates/covering/Cargo.toml
+    sha256: e0f2859db3cb6d50b1a283bb588f67aaeaba829ad3901186fceb59d8007eb780
+  - path: crates/ground/Cargo.toml
+    sha256: c723a9743eb0dc80a0e81067195774f0e3eb0b328abed66e5cbe25304a55cd45
+  - path: crates/placement/Cargo.toml
+    sha256: 692de16aa8d7d6df5afe6f27cb6120e753d36246ca758e34ecd3680981849e0d
+  - path: crates/placement/src/lib.rs
+    sha256: 89eec5a1308e095260726cad3ff706e807bc76c3a6726ccf59333c885b3e3eef
+  - path: crates/placement/src/load.rs
+    sha256: 40fc5d985cc68eb8781adf012912d32e4e20f996ff57509de0f2d710a8e49f9c
+  - path: crates/placement/src/main.rs
+    sha256: 00cf1e412eb839a4405d98fa8cfd25a477c61f95faf7943c8c8568be46f4b30f
+  - path: crates/placement/tests/corpus.rs
+    sha256: aa7bc8298ff2ec3c8a0c92ca2d25a943969aae58a53325e026dbaf52636c8d44
+  - path: crates/provenance/Cargo.toml
+    sha256: a7dc8b181fc7a478301acc4daafea8c9504291f3103252e9395cd17ab984fe43
+  - path: crates/proximity/Cargo.toml
+    sha256: 365db50b4283409fda1df0610d6b3c2a880f4031e9579efd0c42ffbe375d4139
+  - path: crates/publish/Cargo.toml
+    sha256: e541a609be08545ff1270e3499e03eedb91c55cf924cf41c519b702f93e1c2a3
+  - path: crates/publish/src/claim.rs
+    sha256: caa37259e2002cc8d250ad11a385ae31ddd842a1bb224e27a014b118f0e1e7d4
+  - path: crates/publish/src/derived.rs
+    sha256: 5aed1a4eb543b63e94af2c1d5c992ebaf1fc6f699c404f91bf8dedb97ef776dc
+  - path: crates/publish/src/feed.rs
+    sha256: f081adfa69e091cf694f536e7685a3c8bd2f06b0099b235f9f9eca709835e6bc
+  - path: crates/publish/src/lib.rs
+    sha256: 7dfd6b6c45d15265ec78bdf529ff0d7d6715cd03b30579538a004059f256d00a
+  - path: crates/publish/src/load.rs
+    sha256: bbb92b70502f49ef4e162ea83a4624bc4337410f16cd56547fdc3ff9d27288b9
+  - path: crates/publish/src/main.rs
+    sha256: 02326944f36f52cbd31fd45c274f01f0e17ee6955d97806f6444cef321f036a7
+  - path: crates/publish/src/tier.rs
+    sha256: 1210413acbe755c5182ca752c070de889ce28d4c1cdfa73fbbf2e89f9af20f5b
+  - path: crates/publish/src/usage.txt
+    sha256: c7226e0d9382e5cd1237c38777671e03e0897c9b9991ea9d67b3f6f81f2cb8e9
+  - path: crates/publish/tests/corpus.rs
+    sha256: b8c631c412bebac234c2f72814520ba4b9f4c7272c790c8dfc678ca96f44304e
+  - path: crates/publish/tests/gate.rs
+    sha256: 50f7ad4250eabbcc9a78f709450eda14c59c4b6bc03c27b5cfa2b715c1231c19
+  - path: crates/rust-toolchain.toml
+    sha256: 9336c7aa3c31718003d839c3dbbef88838cf8c1903418a227dcd282e64205c05
+  - path: crates/succession/Cargo.toml
+    sha256: 4ead4dce19ebffa70b9a21b7b015f8a8781ec7933a4d26ff3e07ec1f1ff3a1e3
+  resolved_graph_sha256: 7f031fe4301b1b6f66370c922261bd58dd6cc0c7eadf75f9e57b458f467adc3c
+writes:
+- web/src/feeds/**
+outputs:
+- path: web/src/feeds/atlas.json
+  sha256: fb4c82cd8af36158f54c44f01e48652c667263524ca2c50f8950f0e2fa6b1355
+- path: web/src/feeds/graph.json
+  sha256: 701f7716a798bb5925a2f6e7737bc5e9cb5eab929eb3b2c8f7698f1faf66ad6b
+- path: web/src/feeds/manifest.json
+  sha256: 6cb88b9a22d2f52e3fc0be549ec68d838506d7ed52b25de2afe706e71a01a0dc
+- path: web/src/feeds/map.json
+  sha256: 3a49159f02236845c990a5aef2f4916b7d5f5c941c1b154980916f611bf2fa01
+- path: web/src/feeds/series.json
+  sha256: 6d22a16a54c4961ad72de1a0e2666bad86727c5f37720270bb0c39a5313453c7
