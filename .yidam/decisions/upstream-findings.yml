@@ -1,7 +1,7 @@
 id: upstream-findings
 summary: >-
   Eight findings against the pinned yidam. Six are fixed upstream and confirmed here; the other
-  two were last checked at template v0.5.0 and have not been re-checked since. Two defects in
+  two were re-checked at template v0.17.0 on 2026-12-02 and neither is simply closed. Two defects in
   `yidam crates-index` found while writing the first crate — both closed by template v0.3.0 —
   two gaps in the corpus format found while tagging every edge in the graph,
   one in what genesis installs, found the first time CI ran on a remote, and one in what a
@@ -9,11 +9,13 @@ summary: >-
   goedelsoup/yidam#587 through #590 and three of those closed at template v0.4.0. #647, that a
   REGEN block the CLI gates on `--check` read git refs and so could not be correct in two
   checkouts of one commit at the same time, was fixed at cli/v0.12.0, and the CI step that worked
-  around it was removed on 2026-12-02 once the pin carried the fix. Recorded as open at v0.5.0
-  and not revisited at v0.17.0: #587, that an edge cannot carry a claim tag while the conventions
-  call it a claim — the tracker shows it closed on 2026-09-21, which is not the same as checked
-  here — and finding 8, unfiled, that the CI staleness report warns on a file where it means a
-  table.
+  around it was removed on 2026-12-02 once the pin carried the fix. #587, that an edge cannot
+  carry a claim tag while the conventions call it a claim, closed upstream on 2026-09-21 at
+  cli/v0.13.0 with the keys and the rules this record proposed — as warnings, one of them opt-in
+  and not opted into here — so `crates/provenance` is still what fails the build on an untagged
+  edge and none of it is removed. Finding 8, unfiled, that the CI staleness report warns on a
+  file where it means a table, is still a defect at the pin and at upstream HEAD: the file moved
+  in 27 commits between the last two pins and the verb list in none of them.
 context: |
   Found on 2026-08-28 against the pinned yidam, 0.5.0 at commit 1162287 — the version this
   repository builds from `.yidam.toml`, and the newest the origin then had. Finding 5 was found
@@ -53,12 +55,20 @@ context: |
   itself, which is now the second time that has happened and the reason this file is opened on a
   re-vendor at all.
 
-  Revisited a fourth time on 2026-12-02, and for finding 7 only. The re-vendor to template
+  Revisited a fourth time on 2026-12-02, in two passes. The re-vendor to template
   v0.17.0 (commit d36075c, cli/v0.27.0), 1,060 commits upstream, merged earlier the same day
   without opening this file — the first re-vendor that did not. What brought it back was the workaround
   rather than the finding: a CI step this record said was held in place by a test, at a pin where
-  the thing it worked around no longer exists. Findings 3 and 8 were not re-checked on this visit
-  and their sections below still describe template v0.5.0.
+  the thing it worked around no longer exists. That pass was for finding 7 only, and for a few
+  hours this paragraph said findings 3 and 8 still described template v0.5.0.
+
+  The second pass was for those two, the same day and against the same pin. Neither came out the
+  way a tracker would have it. #587 is closed and the mechanism it asked for shipped, and the
+  workaround stays whole, because what shipped reports where this repository gates. Finding 8 was
+  never filed and the step it is about has been rewritten since — around the defect, which is
+  still there. Both were measured rather than read: one by breaking an edge at a time in a scratch
+  clone and asking both checkers, the other by walking every upstream commit that touched the
+  file the warning watches.
 
 decision: |
   **Finding 1 — `crates-index` misses `description` when the key is aligned. FIXED upstream in
@@ -171,6 +181,90 @@ decision: |
   one level up. And the upstream note says in as many words where it stops: prose under `links:`
   is "the edge vocabulary" and is not in this release. After three re-vendors the gap is a named
   gap rather than an unconsidered one, which is the most movement this finding has had.
+
+  **Closed upstream at cli/v0.13.0, as warnings — and `crates/provenance` keeps its job at
+  template v0.17.0.** Re-checked on 2026-12-02 at commit d36075c, cli/v0.27.0.
+  goedelsoup/yidam#587 closed on 2026-09-21 by pull request #859, which landed rebased as
+  26bbc52b. Two more commits followed the same day and in the same release — 558e40c3, which has
+  the reports count edge standings, and 6065850a, `edge-standing-unheld` — and bade4974 added
+  `edge-source-unresolved` at cli/v0.17.0. All four are ancestors of the pin.
+
+  What shipped is what this finding asked for, nearly key for key: `claim_tag` and `source` on
+  the link and in the published schema, the same three standings, structural relationships
+  exempt by a list the corpus declares, and two lint rules mirroring the prose ones —
+  `edge-untagged` and `edge-verified-unsourced`. A plain `yidam lint` registers 105 ids here
+  where it registered 53 at v0.5.0, and the edge rules are nine where they were five for three
+  re-vendors.
+
+  Checked against this repository rather than against the changelog. `yidam status --format
+  json` counts 1,360 verified edge claims, 314 inference and none open, which is `edge-audit`'s
+  count to the edge: 2,498 links, 1,674 empirical, 824 structural. The two read the same keys and
+  agree about every edge in the graph. They do not agree about what to do with a bad one. One
+  edge at a time was broken in a scratch clone and both were asked:
+
+      one edge changed                            edge-audit   yidam lint 0.27.0
+      empirical edge, tag removed                 fails        silent; a warning once declared
+      tag misspelt, `verifed`                     fails        silent; a warning once declared
+      `verified`, source removed                  fails        warning, gate passes
+      source names no catalog entry               fails        error, gate fails
+      `instance-of` carrying a tag                fails        silent
+      `concerns` carrying `inference`             fails        silent
+      `concerns` carrying `verified`, no source   fails        warning, gate passes
+      `because` on an edge that is no judgement   fails        silent
+
+  "Once declared" is `edge_claims: required: true` in `.yidam/corpus/universal.yml`, a file this
+  repository does not have. `edge-untagged` is opt-in by upstream's own argument: unconditionally
+  it would open with one finding per edge in a corpus that never agreed to it. Declared in the
+  scratch clone with the three structural relationships listed, no check's count moved in either
+  direction, `graph-check` stayed clean and `regen --check` stayed current — so upstream's
+  reading of which edges are empirical is this crate's, on all 1,674.
+
+  So the mechanism is the one proposed and the enforcement is not the one this corpus runs. The
+  upstream rules are warnings on principle — which standing an edge deserves is the author's
+  judgement — and `escalation_eligible` is false on all four, so `[lint] escalate_after`, the one
+  setting that turns a warning into a gate, does not reach them. That is "mirroring the prose
+  ones" met exactly: the prose `verified-unsourced` this section called a lint **error** is itself
+  a warning at this pin. It is the ground that moved, not the request that was missed. Only source
+  resolution gates. Of the crate's nine defect kinds, one is now gated twice, three are reported
+  upstream as warnings that cannot fail a build, and five have no upstream counterpart: a tag on a
+  structural edge, which upstream permits and the conventions here do not, and the four
+  comparability rules, which are this corpus's own and were never part of #587.
+
+  **Not removed, and what removing the one overlap would take.** `SourceNotInCatalog` and
+  `no_verified_edge_cites_a_catalog_entry_that_is_not_there` are the only part of the crate the
+  pin also gates, and the two are not the same rule. Upstream resolves the path the edge wrote,
+  where the crate compares a filename; upstream reads structural edges too, where the crate
+  stops at empirical ones; and upstream admits a decision record's `id:` as a source, where the
+  rule here is a catalog entry and the crate holds an edge to it. Taking the check out means
+  changing what `audit` is handed and the tests built on that, in exchange for a rule looser
+  than the one `.claude/CLAUDE.md` states. It stays. The crate's header still says the rule
+  "does not exist upstream yet", which was true for three re-vendors and now wants one sentence
+  changed — it exists, and it does not gate.
+
+  What would bring the two closer is the declaration, and it is not made here. One file,
+  measured above to change no count, would put an untagged or misspelt edge into `yidam lint`
+  as a warning where today only `cargo test` sees it. It is a statement about the
+  ontology rather than about a tool, which makes it the elector's, and the crate would still be
+  the gate afterwards.
+
+  **Two things the pin sees that the crate never looked for.** `edge-standing-unheld` reports
+  four edges asserting more than an endpoint's own declared standing, all `relates-to` between a
+  measure and a question:
+
+      measure/allen-county-housing-cost-burden-2006-2022    [inference] onto an [open] question
+      measure/allen-county-subsidized-housing-2005-2025     [inference] onto the same question
+      measure/the-twenty-wettest-days-against-the-river     [verified]  onto an [open] question
+      question/where-the-advanced-placement-went            [verified]  from an [open] node
+
+  They are warnings and the gate passes. Whether the edge or the node is the one that is wrong
+  is a question about the corpus, not about the tool, and is not answered in this record.
+
+  And the schema `yidam schema` publishes closes a link to five keys — `claim_tag`, `note`,
+  `relationship`, `source`, `target` — which leaves out `because`, written on 28 comparability
+  edges here. Nothing gates on the schema and `.yidam/schemas/` is not committed, so today it is
+  advisory. It is also the first place upstream's edge vocabulary and this corpus's disagree
+  about what a link may carry, where until this pin the only difference was that upstream's
+  carried nothing.
 
   **Finding 4 — `node-too-long` charges a node for being auditable.** Filed as
   goedelsoup/yidam#588.
@@ -559,6 +653,49 @@ decision: |
   **Not worked around.** The step is `continue-on-error` and warns rather than gating, so nothing
   is broken. Narrowing it here would be a repair invisible to every other derived repository that
   inherits this workflow at genesis, which is the thing this file exists to stop.
+
+  **Still a defect at template v0.17.0 and at upstream HEAD, and still not filed.** Re-checked on
+  2026-12-02 against the scaffold this workflow came from, `sadhana/github/workflows/ci.yml`, at
+  the pin (d36075c) and at upstream's HEAD (92da61c3). The step is the same at both and it has
+  been rewritten since v0.5.0 — around this finding rather than through it. What changed is what
+  the pin is measured against: the newest `cli/v*` release rather than `origin/HEAD`, with
+  nothing said at all when the pin is at or past it. What it warns on did not change. The
+  condition is still
+
+      git diff --name-only "$pin" "$target" -- yidam/prelude/GRAPH.md
+
+  and the message still says the vocabulary "may have gained or lost a verb". A file, where it
+  means a table.
+
+  The interval this re-vendor crossed is the measurement, and it is a larger one than v0.5.0
+  offered. Between 29962860 and d36075c, 1,060 commits, 27 touched GRAPH.md — 427 lines in, 334
+  out. The commit vocabulary holds thirty verbs at both ends, the same thirty; the 32 rows
+  counted above are those and two header rows. Each of the 27 was checked for whether it changed
+  the set and none does. One changes a gloss: `open` was "a question opened" and is now an
+  elector's position or a question, which is a sentence about a verb and not a verb. So a
+  repository that stayed on v0.5.0 would have been warned at every release after the first of
+  those commits that its log might be written against a vocabulary it no longer has, and the
+  vocabulary was the one thing in the file that held still.
+
+  The other half of what upstream would need has since been built, and not connected.
+  `yidam vocabulary --format json` at this pin prints the thirty verbs as a list, names the
+  vendored GRAPH.md as the `source` of their glosses, and carries a `drift` field comparing the
+  rows the document holds with the list the binary certifies — empty here. So there is now a
+  verb list that can be diffed and a comparison of two of them. The comparison runs between a
+  binary and the file beside it rather than between a pin and a release, and no scaffold
+  workflow calls `yidam vocabulary` at all.
+
+  **This repository's copy of the step is still the v0.5.0 one.** A workflow is installed at
+  genesis and a re-vendor does not reach `.github/`, so the step here measures against
+  `origin/HEAD` and reports 474 commits behind, where the scaffold's form would report nothing:
+  the pin is the newest release. Neither form warns today, because GRAPH.md has not moved since
+  the pin. Adopting the scaffold's form is a workflow change with its own test upstream and is
+  not made in a commit about what was found; it would fix how far behind the step says the pin
+  is and leave this finding exactly where it stands.
+
+  A search of the upstream tracker for the warning's own words found no issue about it, open or
+  closed. That is a search, not a reading of the tracker. Filing is left to the elector, as it
+  was for every finding here that was filed.
 
 rationale: |
   Why these are recorded rather than quietly fixed and forgotten.
