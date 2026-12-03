@@ -8,7 +8,8 @@ summary: >-
   as goedelsoup/yidam#2050 through #2052. Four more, all defects, were recorded later that day
   while measuring a vector index for #213, and filed that evening as goedelsoup/yidam#2063
   through #2066. Nine more, eight defects and a misfit, were recorded the same day while
-  putting the public feeds through `yidam run` for #214, and are not filed. Two defects in
+  putting the public feeds through `yidam run` for #214, and filed after that record merged as
+  goedelsoup/yidam#2071 through #2079. Two defects in
   `yidam crates-index` found while writing the first crate — both closed by template v0.3.0 —
   two gaps in the corpus format found while tagging every edge in the graph,
   one in what genesis installs, found the first time CI ran on a remote, and one in what a
@@ -918,16 +919,23 @@ decision: |
   2026-12-03 with cli/v0.28.0 (commit 1f5c3b7), declaring `publish-feeds` as a calculator in a
   scratch clone and running it about a dozen times for #214, which
   [the feeds run through yidam run](the-feeds-run-through-yidam-run.yml) records. Each says
-  whether it was run or only read in the source. None of the source files involved differs on
-  upstream `main` as far as `a127c45`, 57 commits past the pin, which is the newest commit the
-  local copy of upstream holds; the four commits from there to `ed60c3e` were not read.
-  [verified] — `git diff --stat` between the pin and `a127c45` over `cli/src/cmd/run/`,
-  `cli/src/capabilities.rs`, `cli/src/kuten.rs`, `cli/src/regen.rs`, `cli/src/cmd/doctor/`,
-  `sdks/rust/src/git.rs` and `prelude/guidelines/directories.md`. No tracker search was made.
-  **Not filed.**
+  whether it was run or only read in the source. When they were recorded, none of the source
+  files involved differed on upstream `main` as far as `a127c45`, 57 commits past the pin, the
+  newest commit the local copy of upstream holds. [verified] — `git diff --stat` between the pin
+  and `a127c45` over `cli/src/cmd/run/`, `cli/src/capabilities.rs`, `cli/src/kuten.rs`,
+  `cli/src/regen.rs`, `cli/src/cmd/doctor/`, `sdks/rust/src/git.rs` and
+  `prelude/guidelines/directories.md`. Before filing, the comparison was carried to `ce49856`,
+  63 commits past the pin. Of the files the reports quote, two differ there:
+  `cli/src/cmd/run/kit.rs` gains a test, and `prelude/GRAPH.md` changes in three places, none of
+  them the commit vocabulary. `cli/src/cmd/regen.rs`, where the fold of finding 17 lives and
+  which the first comparison did not list, is the same. [verified] — the compare view's list of
+  185 changed files and the patch for `GRAPH.md`; not a run of that build. The tracker was
+  searched by topic and nothing reporting any of the nine was found. That is a search, not a
+  reading of the tracker. **Filed on 2026-12-03 as goedelsoup/yidam#2071 through #2079**, after
+  this record merged and the nine drafts had been put before the elector.
 
   **Finding 16 — an uncommitted script is planned by the dry run and fails the real run with
-  exit 127.** A defect. Not filed.
+  exit 127.** A defect. Filed as goedelsoup/yidam#2071.
 
   With the manifest and its script both uncommitted, `yidam run --dry-run` planned the step,
   and `yidam run` then failed: the step "exited 127", with `sh` reporting no such file.
@@ -941,7 +949,7 @@ decision: |
   the working tree and not in HEAD, and say to commit it.
 
   **Finding 17 — a step is stale as of its own commit when its `reads` cover a file whose REGEN
-  block the run refreshes.** A defect. Not filed.
+  block the run refreshes.** A defect. Filed as goedelsoup/yidam#2072.
 
   A run folds every REGEN block stale against its commit into that commit. With `reads =
   [".yidam/corpus/**", …]`, a run refreshed the block in `.yidam/corpus/README.md`, and the
@@ -953,7 +961,7 @@ decision: |
   covers a file that carries a REGEN block.
 
   **Finding 18 — the commit body says the REGEN blocks were made stale by "this commit".** A
-  defect. Not filed.
+  defect. Filed as goedelsoup/yidam#2073.
 
   The body of a run's commit lists the blocks it refreshed under "REGEN blocks this commit made
   stale, refreshed in it". [verified] — run, and the wording read in `cmd/run/mod.rs`. In the
@@ -963,8 +971,8 @@ decision: |
   record. **Nothing to work around.** What upstream would need: wording such as "REGEN blocks
   stale against this commit, refreshed in it".
 
-  **Finding 19 — a receipt keeps its old `reads` when the outputs reproduce.** A defect. Not
-  filed.
+  **Finding 19 — a receipt keeps its old `reads` when the outputs reproduce.** A defect. Filed
+  as goedelsoup/yidam#2074.
 
   `Receipt::reproduces` compares a new receipt with the committed one after removing
   `input_state` and `input`. [verified] — read in `cmd/run/receipt.rs`. The declared `reads` and
@@ -977,8 +985,8 @@ decision: |
   first real run here writes a fresh receipt. What upstream would need: `reads` and the manifest
   hash compared, so a declaration change commits a receipt that states it.
 
-  **Finding 20 — the subject's file count counts files that did not change.** A defect. Not
-  filed.
+  **Finding 20 — the subject's file count counts files that did not change.** A defect. Filed
+  as goedelsoup/yidam#2075.
 
   The subject reads "compute: publish-feeds — 6 files" whether the commit changes one file or
   three. [verified] — run: one commit changed only the receipt, another the receipt, one feed
@@ -989,7 +997,7 @@ decision: |
   count of what the commit changes, or wording that says what is counted.
 
   **Finding 21 — the closing `git restore` line says "deleted" and leaves out the REGEN files it
-  refreshed.** A defect. Not filed.
+  refreshed.** A defect. Filed as goedelsoup/yidam#2076.
 
   After a run commits, it prints that "the paths above will read as deleted until you take
   them". The paths existed before the run and read as modified: `git status --short` shows
@@ -999,24 +1007,31 @@ decision: |
   [verified] — that run. The `git restore` line names the outputs and the receipt and not the
   REGEN-bearing files the commit also changed. [verified] — the trial's run printed six paths
   for a commit that changed the README too; the list is built from outputs and receipt only,
-  read in `cmd/run/mod.rs`. So after running it `.yidam/corpus/README.md` would still differ
-  from HEAD. [inference] — the restore was not run after that commit. **Not worked around.**
+  read in `cmd/run/mod.rs`. So after running it `.yidam/corpus/README.md` still differs from
+  HEAD: `git status --short` shows it staged as modified, `yidam regen --check` reports its
+  block stale and `yidam doctor` fails on `regen`. [verified] — run in the scratch clone before
+  filing, on a later commit there that refreshed the block. **Not worked around.**
   What upstream would need: "modified" where a path existed and "deleted" where the commit
   added it, and the refreshed files in the restore line.
 
   **Finding 22 — the remedy `doctor` prints for an unshared notes ref does not clear its
-  warning.** A defect. Not filed.
+  warning.** A defect. Filed as goedelsoup/yidam#2077.
 
   A run that reproduces writes a note in `refs/notes/yidam-runs`, which a plain `git push` does
   not carry. `yidam doctor` warns that no remote's fetch refspec reads that ref, "so another
   clone re-runs those steps". [verified] — run. Its suggested fix fetches, merges and pushes the
   ref once, by explicit refspec. The check reads only the `remote.*.fetch` refspecs configured
-  in git, so after the fix the warning stands. [inference] — read in `cmd/doctor/index.rs` and
-  `cmd/run/notes.rs`, not run. **Not worked around**; whether to share the ref at all is an open
+  in git, so after the fix the warning stands. [verified] — read in `cmd/doctor/index.rs` and
+  `cmd/run/notes.rs`, and run before filing in a scratch clone with a bare remote: the warning
+  stood after the remedy was run once and after it was run again, and cleared when a fetch
+  refspec for the ref was added. The remedy's first command also fails on first use, exit 128,
+  because the remote does not hold the ref until the third command pushes it. [verified] — the
+  same run. **Not worked around**; whether to share the ref at all is an open
   question in the record on the feeds. What upstream would need: a remedy that adds the fetch
   refspec, or a check that counts a ref already on the remote.
 
-  **Finding 23 — the object register cannot leave out one directory.** A misfit. Not filed.
+  **Finding 23 — the object register cannot leave out one directory.** A misfit. Filed as
+  goedelsoup/yidam#2078.
 
   `[object] paths` takes `*` and `**` and no negation, and a run refuses a `writes` that lies
   inside the register. [verified] — read in `kuten.rs` and `capabilities.rs`; the refusal was
@@ -1027,7 +1042,7 @@ decision: |
   `writes`, or a word that the register is meant to be whole directories only.
 
   **Finding 24 — the directory conventions name four operational verbs where the binary routes
-  fifteen.** A defect. Not filed.
+  fifteen.** A defect. Filed as goedelsoup/yidam#2079.
 
   The vendored conventions say "an operational verb" advances the current branch and name
   `compute`, `extract`, `refresh` and `reconcile`. The binary routes every verb in its
@@ -1151,9 +1166,19 @@ rationale: |
   as changed, and counted as unchanged once its modification time was set back. The report gives
   that run. The reports name the facts and not the nodes.
 
-  Findings 16 to 24 were recorded on 2026-12-03 and are not filed. They wait on the elector:
-  each is to be drafted after this record merges, shown before anything is sent, and checked
-  first against upstream `main` as it then stands, since the local copy of upstream reaches
-  only `a127c45`. Finding 22 rests on reading the source, and so does finding 21's claim that
-  the README still differs from HEAD after the printed `git restore`; a draft should run both
-  before it says so.
+  Findings 16 to 24 were recorded on 2026-12-03 and filed the same day, after their record
+  merged, as goedelsoup/yidam#2071 (finding 16) through #2079 (finding 24), in order. Eight went
+  on the template's form for a finding from a derived repository. Finding 23 went on the form
+  for a misfit, with the `from:derived-repo` label alone, because the rule it meets is stated in
+  upstream's `docs/configuration.md` and RFC-0028 and not in the prelude; it asks that the norm
+  be narrowed. The nine drafts were put before the elector with their titles, and the answer was
+  to file all nine. Upstream `main` had moved to `ce49856`, 63 commits past the pin, and none of
+  the source the reports quote had changed in a way that touches a finding. [verified] — the
+  compare view's file list, the patch for `prelude/GRAPH.md`, and for the two documents finding
+  23 quotes a search of each as it stands there for the quoted sentence; not a run of that
+  build. Two things were run before filing, both in scratch clones: the printed `git restore`
+  after a commit that refreshed a REGEN block, for finding 21, and `doctor`'s remedy against a
+  bare remote, for finding 22. Both reports give those runs, and the two findings above now say
+  verified where they said inference. A subagent wrote the drafts, and each code quote was
+  checked against the pin before the elector saw them. The reports name the facts and not the
+  nodes.
