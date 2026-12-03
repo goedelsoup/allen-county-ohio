@@ -4,7 +4,8 @@ summary: >-
   confirmed here; the other two were re-checked at template v0.17.0 on 2026-12-02 and neither is
   simply closed. Three more were recorded on 2026-12-03 at template v0.18.0, from reading the lint
   warnings one at a time — a check that takes a stream-gauge number for a commit, and two misfits
-  where a warning is right in general and cannot see what this corpus argued. Two defects in
+  where a warning is right in general and cannot see what this corpus argued — filed the same day
+  as goedelsoup/yidam#2050 through #2052. Two defects in
   `yidam crates-index` found while writing the first crate — both closed by template v0.3.0 —
   two gaps in the corpus format found while tagging every edge in the graph,
   one in what genesis installs, found the first time CI ran on a remote, and one in what a
@@ -710,7 +711,7 @@ decision: |
   was for every finding here that was filed.
 
   **Finding 9 — `prose-commit-unpinned` takes a stream-gauge number for a commit.** Found on
-  2026-12-03 at cli/v0.28.0. A defect. Not filed on the day it was written.
+  2026-12-03 at cli/v0.28.0. A defect. Filed as goedelsoup/yidam#2050.
 
   The check reads "at <commit>" in a node as dating a read, and reports one that resolves in
   neither this repository nor a `path` dependency. It reported four:
@@ -744,8 +745,8 @@ decision: |
 
   **Finding 10 — `edge-standing-unheld` reads a question's lifecycle as the ground an edge stands
   on.** A misfit, in the sense of [upstream](../.vendor/prelude/guidelines/upstream.md): the rule
-  is right in general and wrong here because of a fact about this corpus. Not filed on the day
-  it was written.
+  is right in general and wrong here because of a fact about this corpus. Filed as
+  goedelsoup/yidam#2051.
 
   The check compares an edge's tag with the standing each endpoint declares in a property its
   class marks `type: claim`, and warns when the edge is surer than the weaker end. The premise
@@ -789,8 +790,8 @@ decision: |
   be a change here too. Held, the answer would be that a question says it is open in its label
   and not in a claim property, which settles the rename.
 
-  **Finding 11 — `only-instance-of` cannot see an absence that is argued.** A misfit. Not filed
-  on the day it was written.
+  **Finding 11 — `only-instance-of` cannot see an absence that is argued.** A misfit. Filed as
+  goedelsoup/yidam#2052.
 
   The check reports a node whose only edge is to its class when the class declares a
   relationship its instances author. It exempts sink classes, and reads the exemption from the
@@ -915,6 +916,13 @@ rationale: |
   warning that cannot be cleared is one the next reader learns to skip, and these two checks are
   worth reading.
 
-  **Filing.** None of the three was filed on 2026-12-03. The elector asked that all three go
-  upstream once this record has merged, each read before it is sent, and each re-checked against
-  upstream HEAD first, as the four of 2026-09-04 were.
+  **Filing.** The elector asked that all three go upstream once this record had merged, each read
+  before it was sent, and each re-checked against upstream HEAD first, as the four of 2026-09-04
+  were. They were filed on 2026-12-03, ten minutes after the record merged, as
+  goedelsoup/yidam#2050 (finding 9, a defect), #2051 (finding 10) and #2052 (finding 11), the last
+  two on the template's form for a norm that does not fit a domain, each asking that the norm be
+  narrowed. Upstream
+  `main` had moved four commits between the reading and the filing, to `7840217`, and none of the
+  three source files the reports quote had changed. [verified] — the compare view, and a byte
+  comparison of each file. The reports name the facts and not the nodes, as the template's forms
+  ask.
