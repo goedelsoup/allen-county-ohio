@@ -101,7 +101,9 @@ decision: |
 
   **9. Declared calculators and `yidam run` — evaluate on one pipeline.** One existing
   computation is declared in `.yidam/capabilities.toml` and run through `yidam run`, and
-  whether the rest follow is decided from that run.
+  whether the rest follow is decided from that run. The trial, the feeds adopted into `yidam
+  run` with the object register narrowed to make room for them, and why no other computation
+  follows are in [the feeds run through yidam run](the-feeds-run-through-yidam-run.yml).
 
   **10. `edge-untagged` — the decision of 2026-12-02 stands.** `crates/provenance` is the gate
   for edge tags and `edge_claims: required` is not declared, as

@@ -191,8 +191,13 @@ repository* apply, and this is what enforces them: a tier computed from the corp
 declared, a verbatim span behind every assertion, a refusal answered rather than routed around,
 and `[open]` excluded absolutely. It also holds `web/src/feeds/` — derived from the corpus and
 committed — to what the corpus currently says, which is the derivation-is-the-gate rule the
-directory conventions ask for. Run `mise run publish` after changing a node the site cites, and
-commit the regenerated feeds.
+directory conventions ask for. After changing a node the site cites, commit the change, then
+run `yidam run publish-feeds`: it rebuilds the feeds from HEAD and commits them with a receipt
+in `.yidam/runs/`, and leaves the working tree behind HEAD until you run the `git restore` line
+it prints. `mise run publish` stays as a preview in place: run it first when `mise run ci` has
+to pass before the commit, and leave the feeds out of that commit. The gate is still the corpus
+test inside `cargo test`. Why, and what it costs, is in
+[the-feeds-run-through-yidam-run](.yidam/decisions/the-feeds-run-through-yidam-run.yml).
 
 The site's own gate is `mise run site-test`, also inside `ci`. Its subject is the one derivation
 performed under `web/`: joining a corpus GEOID to the census geometry vendored in

@@ -110,7 +110,8 @@ the structure it is rendering — that a tenure is a relator is *why* its dates 
 holding and not on the person — without this side of the line holding a second copy of it.
 
 ```
-mise run publish          # rewrite src/feeds/ from the corpus
+yidam run publish-feeds   # rebuild src/feeds/ from HEAD and commit them with a receipt
+mise run publish          # preview: rewrite src/feeds/ in place from the working tree
 mise run publish-check    # report whether what is committed is current
 ```
 
