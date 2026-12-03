@@ -142,7 +142,7 @@ points" that treats blank as missing overstates the coverage by a factor of two.
 `Exempt` in every price column, which is the partial exemption open to institutions below a
 volume threshold. Twenty-two lenders used it here, and one accounts for 474 of the 676: the First
 National Bank of Pandora, which lent in this county in all seven years and disclosed the price of
-none of it. [verified] — the register, and [GLEIF](https://api.gleif.org) for the name. The next
+none of it. [verified] — the register, and GLEIF for the name. The next
 three are Liberty National Bank of Ada, Minster Bank and the First Bank of Berne, Indiana. The
 exempt loans are not the small ones: their median is $135,000 against $105,000 for the loans whose
 price is reported, so the hole is in the local-bank book rather than at the bottom of the market.

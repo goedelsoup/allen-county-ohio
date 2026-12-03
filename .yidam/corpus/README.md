@@ -5,7 +5,7 @@ built works and natural features; the people, organizations and offices that hav
 it; and the events and periods that structure its history from pre-statehood occupation
 through the present. The level of analysis is the individual named thing: one township, one
 plant, one office, one happening — not the county in aggregate, which is what the edges
-between those nodes are for.
+between those nodes are for. The classes were founded in decisions/ontology.yml.
 
 Each file is one node. Nodes are small and focused — one concept, one relation, one artifact,
 or one open question. Every node must have at least one outgoing link.

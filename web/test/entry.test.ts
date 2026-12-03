@@ -201,7 +201,7 @@ describe('the life span a person entry draws', () => {
   })
 
   it('draws no bar for a serving officeholder, which is a decision and not a gap', () => {
-    // `a-living-officeholder-is-not-a-research-subject`. If this ever fails it should be
+    // `decisions/a-living-officeholder-is-not-a-research-subject`. If this ever fails it should be
     // because a source the corpus already holds named a date in passing — never because
     // somebody went looking. One holder carries a `born` on exactly that footing.
     const openTenure = new Set(

@@ -36,6 +36,12 @@ location:
       The same files for every vintage from 2012 to 2024 — there is no 2010 or 2011 Ohio place
       file. Retrieved 2026-08-31 for `place`, `cousubs` and `counties`, which is what turns a
       single snapshot into a thirteen-year series of the ground each entity is tabulated at.
+  - kind: url
+    value: https://www2.census.gov/geo/docs/reference/codes2020/national_county2020.txt
+    description: >-
+      The 2020 national county code list — state and county FIPS, the county's name and its
+      class code. Not a gazetteer file; it sits in the same reference tree and is cited for
+      the county codes alone.
 ---
 
 Tab-delimited files published by the Census Bureau's Geography Division, one row per

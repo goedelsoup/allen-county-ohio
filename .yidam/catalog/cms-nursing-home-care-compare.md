@@ -37,7 +37,7 @@ it reads *Van Wert*; the Census Bureau's address ranges put 800 Ambrose Drive in
 on an exact match, and CMS's own cost report for the same certification number reads *ALLEN* in
 every one of its six Delphos years. The provider file also misspells the street as `AMBOSE`, which
 is why a geocoder has to be asked twice. [verified] — the file, the
-[Census geocoder](https://geocoding.geo.census.gov/), and
+[Census geocoder](census-geocoder.md), and
 [the cost reports](cms-snf-cost-reports.md); and see
 [a postal address is not a municipality](../decisions/a-postal-address-is-not-a-municipality.yml).
 

@@ -44,6 +44,18 @@ decision: |
   applicant's domicile, the ballot-versus-register split for
   [the elected seats](../corpus/measure/allen-county-elected-seats-2026.yml), and now the address
   of record. The pattern is stable enough to check for by default.
+
+  **A district officer whose only edge is `instance-of` is finished, not thin.** Added on
+  2026-12-03, on the elector's answer to the triage that
+  [what-the-upgrades-offered](what-the-upgrades-offered.yml) question 4 asked for. Five of the
+  seven carry no outgoing edge but the one to their class — the four appellate judges this record
+  is about and the state senator — and `only-instance-of` reports each, because `person` declares
+  `resided-in` and `affiliated-with` and they author neither. That is their finished state.
+  `resided-in` is the one edge that would tie such a person to the county; this record says the
+  register cannot supply it, and decisions/a-living-officeholder-is-not-a-research-subject says
+  the corpus does not go looking for it by other means. Each of the five says so in its own
+  prose and is reached through the tenure that holds the office. The warning stays, five times,
+  as the known consequence of a refusal. Nothing is baselined and no edge is written to quiet it.
 rationale: |
   **A cited refusal is worth more than a closed marker.** Seven nodes said "this corpus has not
   read the provision that says so", which invited the next phase to go and read it. The provision
