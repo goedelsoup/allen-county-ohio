@@ -109,7 +109,8 @@ Writing the tests corrected the crate's own story twice — the right answer ran
 than second, and the plant's two coordinates, 0.81 miles apart and describing one installation,
 give opposite scale readings while the containment answer never moves.
 
-**Second crate — written.** [`covering`](covering/) implements the covering query, run as
+**Second crate — written.** [`covering`](covering/) implements the covering query
+— its limits are argued in decisions/what-the-covering-query-cannot-answer — run as
 `jurisdiction-at`. Its subject is not the traversal, which is short, but the fact that almost
 every edge it walks is undated: `place governed-by jurisdiction` says the City of Lima governs
 Lima and never says since when. Members the corpus dates and members it merely asserts come

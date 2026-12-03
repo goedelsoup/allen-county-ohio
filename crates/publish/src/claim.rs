@@ -106,6 +106,7 @@ fn tags(text: &str) -> Vec<Tier> {
 /// all of them ordinary prose containing the word *not*; these phrasings match four, and all
 /// four are the thing the rule is about — a node stating a fact and declining the inference
 /// from it in the next sentence.
+/// See decisions/a-refusal-the-gate-could-not-see.
 const REFUSALS: [&str; 12] = [
     "does not establish",
     "does not assert",
