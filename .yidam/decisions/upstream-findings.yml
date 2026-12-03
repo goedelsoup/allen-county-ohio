@@ -1,7 +1,10 @@
 id: upstream-findings
 summary: >-
-  Eight findings against the pinned yidam. Six are fixed upstream and confirmed here; the other
-  two were re-checked at template v0.17.0 on 2026-12-02 and neither is simply closed. Two defects in
+  Eleven findings against the pinned yidam. Of the first eight, six are fixed upstream and
+  confirmed here; the other two were re-checked at template v0.17.0 on 2026-12-02 and neither is
+  simply closed. Three more were recorded on 2026-12-03 at template v0.18.0, from reading the lint
+  warnings one at a time — a check that takes a stream-gauge number for a commit, and two misfits
+  where a warning is right in general and cannot see what this corpus argued. Two defects in
   `yidam crates-index` found while writing the first crate — both closed by template v0.3.0 —
   two gaps in the corpus format found while tagging every edge in the graph,
   one in what genesis installs, found the first time CI ran on a remote, and one in what a
@@ -69,6 +72,14 @@ context: |
   still there. Both were measured rather than read: one by breaking an edge at a time in a scratch
   clone and asking both checkers, the other by walking every upstream commit that touched the
   file the warning watches.
+
+  Revisited a fifth time on 2026-12-03, at template v0.18.0 (commit 1f5c3b7, cli/v0.28.0), and
+  for the first time not by a re-vendor. [what-the-upgrades-offered](what-the-upgrades-offered.yml)
+  question 4 asked that twenty-four warnings in five checks be read rather than fixed in bulk or
+  baselined. Thirteen had a repair in the corpus and got it. Eleven did not: the corpus is the
+  way the check objects to on purpose, and seven of the eleven nodes had already said so in prose.
+  Findings 9 to 11 are what that reading found about the checks; the passage on
+  `edge-standing-unheld` under finding 3, left open the day before, is answered in finding 10.
 
 decision: |
   **Finding 1 — `crates-index` misses `description` when the key is aligned. FIXED upstream in
@@ -257,7 +268,8 @@ decision: |
       question/where-the-advanced-placement-went            [verified]  from an [open] node
 
   They are warnings and the gate passes. Whether the edge or the node is the one that is wrong
-  is a question about the corpus, not about the tool, and is not answered in this record.
+  is a question about the corpus, not about the tool, and was not answered in this record on
+  2026-12-02. It is answered under finding 10: neither, and the four edges stand.
 
   And the schema `yidam schema` publishes closes a link to five keys — `claim_tag`, `note`,
   `relationship`, `source`, `target` — which leaves out `because`, written on 28 comparability
@@ -697,6 +709,122 @@ decision: |
   closed. That is a search, not a reading of the tracker. Filing is left to the elector, as it
   was for every finding here that was filed.
 
+  **Finding 9 — `prose-commit-unpinned` takes a stream-gauge number for a commit.** Found on
+  2026-12-03 at cli/v0.28.0. A defect. Not filed on the day it was written.
+
+  The check reads "at <commit>" in a node as dating a read, and reports one that resolves in
+  neither this repository nor a `path` dependency. It reported four:
+
+      event/the-flood-of-13-15-july-1992            at 04187100, at 04186500
+      measure/the-four-files-that-can-see-a-flood   at 04187500
+      measure/the-largest-river-days-in-a-hundred-years   at 04187100
+
+  All four are USGS site numbers. "Gauged at 04187100" is how a gauge is named, the number is
+  eight decimal digits, and eight decimal digits are also a well-formed abbreviated commit. The
+  check cannot tell them apart and does not try: it matches the shape and then reports the
+  failure to resolve as a dead reference, where the failure is the only evidence it has that the
+  token was never a reference.
+
+  Measured in a scratch clone, one phrase to a line, against the same binary. After the word
+  "at", decimal strings of seven, eight, nine and twelve digits were each reported, and so was
+  `19920713`, which is a date. Six digits were not. Capitalised "At" was. The same eight digits
+  after "site", after "in" and after "at gauge" were not, and neither was a date written with
+  hyphens.
+
+  **Reworded here, which is a workaround and is recorded as one.** Four phrases in three nodes
+  now read "at site 04187100" and "at sites 04187500, …". Nothing is lost by it and the prose is
+  arguably better, but the reason for the edit is the linter and not the reader, and the next
+  gauge number written after "at" will be reported again.
+
+  What upstream would need: a token that resolves nowhere and holds no letter is not evidence of
+  a commit. About one seven-character abbreviation in twenty-seven is all digits, so skipping
+  them is not free, but a real one in this repository resolves and is already left alone; what
+  would be missed is an all-digit abbreviation of a sibling's commit with no `path` dependency
+  declared, which the finding could not have named a home for either.
+
+  **Finding 10 — `edge-standing-unheld` reads a question's lifecycle as the ground an edge stands
+  on.** A misfit, in the sense of [upstream](../.vendor/prelude/guidelines/upstream.md): the rule
+  is right in general and wrong here because of a fact about this corpus. Not filed on the day
+  it was written.
+
+  The check compares an edge's tag with the standing each endpoint declares in a property its
+  class marks `type: claim`, and warns when the edge is surer than the weaker end. The premise
+  is sound: nothing can be verified about a relationship between two things the corpus has not
+  established. `question` has declared `claim_tag` as `type: claim` since genesis, described
+  there as "the standing of this question as a structured value — open until something closes
+  it."
+
+  The fact is what that property holds. Of seventeen question nodes eight read `open` and nine
+  read `verified`, and the nine are exactly the nine that carry `closed:` and a `resolution:`.
+  It is the standing of the question's *answer*, and it moves once, on closure. Eight tagged
+  edges touch a question, all `relates-to`; the four that touch an open one are the four
+  findings, and there is no fifth.
+
+  **The four edges stand, on the elector's answer of 2026-12-03.** Each says that a measure
+  bears on a question, and each is as sure as it says. The wettest-days measure is where that
+  question's fifteen days were carried to the gauges; the Advanced Placement question cites the
+  dual-enrolment measure for the figures that test its strongest explanation; the two housing
+  measures hold the two counts whose disagreement the HUD question is. That a question is
+  unanswered says nothing about whether the corpus knows what the question is about. Demoting
+  the edges to `open` would say it does not know. Promoting the nodes would call three open
+  questions answered. The count stays at four.
+
+  **The third repair is the prelude's own, and it is not taken either.** `GRAPH.evidence.md`
+  under `claim-property-undeclared` describes a corpus whose `inquiry.status` holds lifecycle
+  values and says declaring it `type: claim` "would make the corpus assert something it did
+  not — renaming the property is the fix." Two rows above, in the same table, another corpus's
+  `question.claim_tag` holding `verified`, `inference` and `open` is "a claim field by name,
+  vocabulary and intent." This corpus's property is the second by name and vocabulary and the
+  first by behaviour. Renaming it would be a `migrate` of a class, and by the same passage would
+  take eight open questions out of everything that reads `type: claim` properties — `yidam
+  status`, `open-questions`, the `due` questions clock that question 6 of
+  [what-the-upgrades-offered](what-the-upgrades-offered.yml) is about to declare. That is a
+  larger change than four warnings justify, and it is the elector's.
+
+  What upstream would be asked: to narrow the norm, or to hold it and say why. Narrowed, an
+  endpoint that is an open *question* would not count as weak ground for an edge that points at
+  the question rather than at its answer. `GRAPH.md` already has a mark for such a node, the `?`
+  that begins its label, and says in terms that it "is not the `[open]` evidence tag". One of
+  this corpus's seventeen question labels carries it, so a narrowing keyed on the marker would
+  be a change here too. Held, the answer would be that a question says it is open in its label
+  and not in a claim property, which settles the rename.
+
+  **Finding 11 — `only-instance-of` cannot see an absence that is argued.** A misfit. Not filed
+  on the day it was written.
+
+  The check reports a node whose only edge is to its class when the class declares a
+  relationship its instances author. It exempts sink classes, and reads the exemption from the
+  ontology "rather than switched on per class", on the evidence of 79 such nodes across sixteen
+  corpora, 51 of them in a class that authors something. That evidence counts nodes. It does not
+  say how many of the 51 were stubs and how many had been left bare on purpose.
+
+  Seven here, and all seven on purpose, each saying so in its own description:
+
+      person        four judges of the Third District Court of Appeals, one state senator
+      organization  ford-motor-company, ohio-electric-railway
+
+  The five people are district officers. `resided-in` is the edge that would tie one to the
+  county, and [an-address-of-record-is-not-a-residence](an-address-of-record-is-not-a-residence.yml)
+  now says that such a node is finished as it stands. The two organizations each decline
+  `seated-in` in a paragraph that begins by naming it. Ford is the parent of a plant in the
+  county and is not headquartered here; the Ohio Electric Railway ran six hundred miles of line
+  of which Lima held fifteen, and
+  [the-name-is-the-seat-not-the-extent](the-name-is-the-seat-not-the-extent.yml) is why it is
+  not pointed at Lima. For both, writing the edge would put something false in a structured
+  field to avoid an empty one. Neither needs a record of its own; the node is the argument and
+  this paragraph is its address.
+
+  **Nothing is worked around.** No edge is added, nothing is baselined — the baseline holds
+  errors and this is a warning — and `.yidam/policy/` can lower a rule's severity for every node
+  but not for seven. The count stays at seven, and the eighth, when it comes, will be read
+  against this list.
+
+  What upstream would be asked: to narrow the norm, or to hold it and say so. Narrowed, a node
+  could state that an authored relationship is deliberately absent, in a form the check reads —
+  the declaration would be a claim like any other and could be required to carry its reason.
+  Held, the answer would be that a permanent warning is the intended state of an argued absence,
+  which this repository can live with and would rather be told than assume.
+
 rationale: |
   Why these are recorded rather than quietly fixed and forgotten.
 
@@ -776,3 +904,17 @@ rationale: |
   three was removable only because the record said where it was — and one of the three has been
   removed only in this file so far, deliberately: a gate change does not belong in a `vendor:`
   commit. A workaround outlives the defect unless something is holding its address.
+
+  **Why findings 10 and 11 are written as misfits.** Neither check is wrong about corpora in
+  general, and both say so about themselves: one that "which of the two sides is wrong is the
+  author's judgement", the other with a measurement across sixteen repositories. What this
+  corpus adds is the case each rule did not have in front of it — a standing that belongs to an
+  answer, and an absence with a paragraph behind it. The conventions ask that a misfit worth a
+  workaround be sent back, and say which of three answers it wants. Here there is no workaround
+  to speak of, only eleven warnings left standing on purpose, and that is the cost reported: a
+  warning that cannot be cleared is one the next reader learns to skip, and these two checks are
+  worth reading.
+
+  **Filing.** None of the three was filed on 2026-12-03. The elector asked that all three go
+  upstream once this record has merged, each read before it is sent, and each re-checked against
+  upstream HEAD first, as the four of 2026-09-04 were.
