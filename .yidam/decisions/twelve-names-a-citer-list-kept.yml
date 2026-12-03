@@ -1,0 +1,129 @@
+id: twelve-names-a-citer-list-kept
+summary: >-
+  The twelve citer names the `used-by` migration kept, read one at a time. Two were real
+  citations the node never wrote, and both are added. Ten are stale: seven were never links,
+  and three were links that later left the node. None is left to the elector, but one
+  convention question that four of the ten turn on is.
+context: |
+  The `used-by` migration in `87a6f0c` deleted the hand-kept `used_by:` lists from the catalog
+  and kept twelve names it could not match to a citation. They are listed under
+  `claimed_not_citing:` in
+  [the migration record](../migrations/used-by-stored-citer-lists-out-of-the-catalog.yml).
+  Question 5 of [what the upgrades offered](what-the-upgrades-offered.yml) asked for each one to
+  be read: add the citation where the node rests on the source, and record the name as stale
+  where it does not.
+
+  **A missing link was the premise and not the finding.** Every one of the twelve was missing a
+  link by construction, and a node about the same subject as a source is not a node resting on
+  it. Each name was read against what the node says now and against every commit that touched
+  it.
+
+  **Most of these names were written alongside the node, not read from it.** For eight of the
+  twelve, the catalog commit that put the name on the list and the node commit it named are
+  under three minutes apart. That is seven pairs of commits, five of them under thirty seconds:
+  `62ae05f` with `08e7571` and `33f02b2`, `1b24161` with `e85b628`, `765317f` with `10b867f`, `5bf1589` with
+  `caeb286`, `0402f3a` with `a3315e3`, and `3fd9e73` with `8ca7982`. [verified] — `git log`
+  dates on each pair. A list written that way names the nodes that were meant to cite the
+  source, and is not a record that they did. [inference]
+decision: |
+  **Two are added.** Each is a sentence that already rested on the source and never named it.
+  No claim tag was changed.
+
+  - [The Common Core of Data](../catalog/nces-common-core-of-data.md) in
+    [why one child in five is not in these districts](../corpus/question/why-one-child-in-five-is-not-in-these-districts.yml).
+    The node said "Two federal files were read against this question" and linked one of them.
+    The 313 community-school children and the Ohio Virtual Academy's 14,334 are both from the
+    second, which is where the catalog entry records them. The sentence now names both files.
+  - [The SPC tornado database](../catalog/spc-tornado-database.md) in
+    [the Ohio tornadoes of 11 April 1965](../corpus/measure/ohio-tornadoes-of-11-april-1965.yml).
+    The count of "eleven records with `st` = OH" and the twelfth under Indiana is tagged
+    `[verified] — the three sources, counted here`, and the node linked two of the three. The
+    words "the Storm Prediction Center" are now the link.
+
+  **Seven were never links.** No version of the node in its history names the source.
+  [verified] — `git log -S` on the catalog name, run on each node.
+
+  - [Caselaw Access Project](../catalog/caselaw-access-project.md) →
+    [the hospital in the reports](../corpus/measure/lima-state-hospital-in-the-reports-1920-2021.yml).
+    The measure counts CourtListener's search results and cites only CourtListener. The name was
+    put on the list in `62ae05f`, 28 seconds before the measure was written in `08e7571`. The
+    hospital's site node does cite CAP, and that list did not name it. The likeliest reading is
+    that the measure and the site were swapped between the CAP and CourtListener lists.
+    [inference]
+  - [The 2020 redistricting file](../catalog/census-2020-redistricting-file.md) →
+    [Allen County](../corpus/place/allen-county.yml) and [Lima](../corpus/place/lima.yml). Both
+    carry its group-quarters and occupancy figures, and both cite them as `[verified]` through
+    [the group quarters](../corpus/measure/allen-county-group-quarters-2020.yml) and
+    [the occupancy](../corpus/measure/allen-county-occupancy-2020.yml), which cite the file.
+    That paragraph went into both nodes in `e85b628`, and the catalog entry naming them was
+    `1b24161`, 15 seconds later.
+  - [CourtListener](../catalog/courtlistener.md) →
+    [Lima State Hospital](../corpus/site/lima-state-hospital.yml). The node's dated successor
+    names rest on [the reports](../corpus/measure/lima-state-hospital-in-the-reports-1920-2021.yml),
+    which cites CourtListener. Paragraph `33f02b2`, list `62ae05f`.
+  - [HRSA shortage designations](../catalog/hrsa-shortage-designations.md) →
+    [coverage types, 2023](../corpus/measure/allen-county-coverage-types-2023.yml). The node
+    mentions the county's shortage designations once, through
+    [the designations measure](../corpus/measure/allen-county-shortage-designations-1985-2026.yml),
+    and reports no figure from the file. Node `10b867f`, list `765317f`.
+  - [NRHP nomination documents](../catalog/nrhp-nomination-documents.md) →
+    [the Miami and Erie Canal](../corpus/site/miami-and-erie-canal.yml). The canal's listing
+    facts come from the National Register itself and its Deep Cut depth from 3DEP. The
+    nomination's dimensions are used in
+    [the Deep Cut measure](../corpus/measure/miami-and-erie-canal-deep-cut-2026.yml), not here.
+    List `3fd9e73`, node revision `8ca7982`.
+  - [Ohio Revised Code](../catalog/ohio-revised-code.md) →
+    [who stood for the village seats](../corpus/measure/who-stood-for-the-village-seats-2023-2025.yml).
+    The measure counts ballots and the canvass and makes no claim about the law. The citation
+    runs the other way: the catalog's §731.43 entry links to the measure. The name went on the
+    list in `98db8e4`, the same commit that wrote that link, and the statute is cited where it is
+    applied, in
+    [why the villages are staffed by appointment](../corpus/question/why-allen-countys-villages-are-staffed-by-appointment.yml).
+
+  **Three were links that left.** In each case the node changed and the list did not.
+
+  - [OpenFEMA declarations](../catalog/fema-disaster-declarations.md) →
+    [the tornado of 11 April 1965](../corpus/event/the-tornado-of-11-april-1965.yml). Written in
+    `8b95cbb` ("establish: what the sky did, and the eleven the county lost in a minute") as part
+    of a paragraph on the declaration of 14 April 1965. That paragraph was removed in `b8facfe`
+    ("revise: it killed thirteen, and eleven is what this county's row holds"), whose message
+    does not mention it. The declaration now stands in
+    [the tornadoes of April 1965](../corpus/event/the-tornadoes-of-april-1965.yml), which cites
+    FEMA. [verified] — `git show` on both commits.
+  - [OpenElections](../catalog/openelections-ohio.md) →
+    [why the villages are staffed by appointment](../corpus/question/why-allen-countys-villages-are-staffed-by-appointment.yml).
+    The question opened in `531e0e9` linking the returns, and only to say they had never been
+    checked for a village line. `78abb19` put it on the list. The link left in `98db8e4` ("close:
+    the village seats are appointed because nobody stands for them"), when the paragraph saying
+    what would close the question was replaced by the answer from the county's own ballots.
+  - [Rusler's 1921 history](../catalog/rusler-allen-county-1921.md) →
+    [Samuel A. Baxter](../corpus/person/samuel-a-baxter.yml). Written in `3bf9147`, citing the 1921
+    book for the claim that the 1906 co-author was this man. The link left in `8f068d5`
+    ("establish: twenty lives out of the biographical halves, and two men out of one node"), when
+    the 1885 book showed the co-author was his son. The citation now stands in
+    [Dr. Samuel A. Baxter](../corpus/person/dr-samuel-a-baxter.yml), where the claim moved.
+rationale: |
+  **Why four of the stale ten are stale and not missing.** The two redistricting names, the
+  CourtListener name and, more loosely, the HRSA name each sit on a node that rests on a measure,
+  and the measure rests on the source. This corpus writes such claims as `[verified]` followed
+  by a link to the measure, throughout, and that is the form these nodes already use. Adding the catalog
+  entry beside the measure would duplicate a citation the measure carries. It would also make
+  these four nodes unlike the many others that cite the same measures and never named the
+  source. The hand-kept lists did not name those others either: `place/allen-county.yml` cites
+  measures built on LODES, QCEW, IPEDS and OpenFEMA, and none of those four lists named it.
+  [inference]
+
+  **What the elector may still want to decide is the convention itself.** The hospital node
+  shows the corpus doing it both ways in one commit: `33f02b2` cites the CAP opinions as
+  "the class action, from the Caselaw Access Project", naming the source behind the node, and
+  cites the successor names through the reports measure without naming CourtListener. Whether a
+  node that leans on a measure should also name the measure's source is a choice of style, and
+  nothing here makes it. [open] If the answer is yes, these four names stop being stale and the
+  same change reaches many other paragraphs, which is why it is not made one name at a time.
+
+  **One tag concern, noted and not changed.** In the child-in-five question, "Ohio Virtual
+  Academy alone holds 14,334" is a sourced figure with no tag of its own; the paragraph's closing
+  `[open]` covers the three unmeasured categories, not that number.
+
+  **What was not checked.** No source was re-fetched. The figures named above were checked
+  against the catalog entries, not against the files they describe.
