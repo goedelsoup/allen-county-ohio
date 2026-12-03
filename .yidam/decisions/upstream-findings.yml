@@ -6,7 +6,8 @@ summary: >-
   warnings one at a time — a check that takes a stream-gauge number for a commit, and two misfits
   where a warning is right in general and cannot see what this corpus argued — filed the same day
   as goedelsoup/yidam#2050 through #2052. Four more, all defects, were recorded later that day
-  while measuring a vector index for #213, and are not yet filed. Two defects in
+  while measuring a vector index for #213, and filed that evening as goedelsoup/yidam#2063
+  through #2066. Two defects in
   `yidam crates-index` found while writing the first crate — both closed by template v0.3.0 —
   two gaps in the corpus format found while tagging every edge in the graph,
   one in what genesis installs, found the first time CI ran on a remote, and one in what a
@@ -837,10 +838,11 @@ decision: |
   issue for any of the four. The nearest are goedelsoup/yidam#19 (closed), which proposed the
   mtime design finding 13 is about; #1029 (closed), which introduced `--where`; #895 (closed), the
   index ignore rule; and #364 (closed), on the `.gitignore` a derived repository inherits. That
-  is a search, not a reading of the tracker. **Not filed.** They go upstream after this record
-  merges, each shown to the elector first.
+  is a search, not a reading of the tracker. **Filed on 2026-12-03 as goedelsoup/yidam#2063
+  through #2066**, after this record merged and the four drafts had been put before the elector.
 
-  **Finding 12 — `yidam retrieve` serves a stale index silently.** A defect. Not filed.
+  **Finding 12 — `yidam retrieve` serves a stale index silently.** A defect. Filed as
+  goedelsoup/yidam#2063.
 
   After a node is edited, `retrieve` gives no sign that the index no longer matches it: nothing in
   the text output, `degraded: false` in the JSON, and 0 bytes on stderr. `yidam status` says
@@ -862,7 +864,7 @@ decision: |
   line on stderr in the CLI.
 
   **Finding 13 — a local index is called stale by mtime, so a restored file counts as
-  changed.** A defect. Not filed.
+  changed.** A defect. Filed as goedelsoup/yidam#2064.
 
   `doctor` and `index-status` judge a local index stale by comparing each corpus file's
   modification time with the build time (`count_stale_corpus_files` in `cmd/status.rs`). A file
@@ -882,7 +884,7 @@ decision: |
   where `meta.json` carries no commit or the corpus is not a git repository.
 
   **Finding 14 — `retrieve --help` says `--where` needs an index, and it does not.** A defect.
-  Not filed.
+  Filed as goedelsoup/yidam#2065.
 
   The help text says of `--where` that it is "only answerable over an index built with typed
   property columns". With no index, `--where` filters correctly, and `degraded: no_index` is
@@ -893,8 +895,8 @@ decision: |
   **Nothing to work around.** What upstream would need: the help to say the predicate is applied
   in both modes.
 
-  **Finding 15 — the scaffold's ignore file leaves `.yidam/embeddings/` out.** A defect. Not
-  filed.
+  **Finding 15 — the scaffold's ignore file leaves `.yidam/embeddings/` out.** A defect. Filed
+  as goedelsoup/yidam#2066.
 
   Upstream's scaffold ignore file, `sadhana/root/gitignore`, ignores `.yidam/index/`,
   `.fastembed_cache/`, `*.lance/` and `.yidam/vault/`, and not `.yidam/embeddings/`, which
@@ -1012,5 +1014,15 @@ rationale: |
   comparison of each file. The reports name the facts and not the nodes, as the template's forms
   ask.
 
-  Findings 12 to 15 were recorded on 2026-12-03 and are not filed: the elector asked that they go
-  upstream after this record merges, each shown first, as findings 9 to 11 did.
+  Findings 12 to 15 were recorded on 2026-12-03 and filed the same day, after their record
+  merged, as goedelsoup/yidam#2063 (finding 12), #2064 (finding 13), #2065 (finding 14) and #2066
+  (finding 15), all four on the template's form for a finding from a derived repository. The
+  elector had asked that they go upstream after the merge, each shown first; the four drafts were
+  put before the elector with their titles, and the answer was to file them. Upstream `main` had
+  moved ten commits between the record and the filing, to `ed60c3e`, 61 past the pin, and none of
+  the source files the reports quote had changed. [verified] — a diff of each file between the pin
+  and `a127c45`, four commits earlier, and the compare view's file list for the last four; not a
+  run of either build. One thing was run again before filing: finding 13's
+  steps, cleanly, on one node — edited, restored byte for byte with the tree clean, still counted
+  as changed, and counted as unchanged once its modification time was set back. The report gives
+  that run. The reports name the facts and not the nodes.
