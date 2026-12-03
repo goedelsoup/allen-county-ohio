@@ -1,0 +1,307 @@
+id: eighteen-questions-keep-a-local-index
+summary: >-
+  Issue #213 closes on the first of its three options: the vector index is kept, built locally
+  on each machine with `Xenova/bge-small-en-v1.5`, and kept out of git. Eighteen questions fixed
+  before any ranker ran put their answer in the top ten 13 times with that model, 11 with the
+  default model and 11 with keyword search alone. The gain is modest, one question got worse,
+  and five of the six questions an index exists for are still outside the top ten; this record
+  says so. `index_after` is declared at 25 corpus files, CI and any machine without a build stay
+  keyword-only, and four tool findings are recorded for upstream and not yet filed.
+context: |
+  **The question.** [What the upgrades offered](what-the-upgrades-offered.yml) question 7 chose
+  to build one index locally and compare retrieval with and without it before anything was
+  declared. Issue #213 carried that work and named three ways to close it: keep building
+  locally, adopt upstream's `index.yml` workflow with a vault store, or stay keyword-only and
+  accept the `doctor` warning. Installing `index.yml` and declaring a vault were out of its
+  scope. It also said that if an index is kept, `[due] index_after` follows, which is the clock
+  [five clocks declared, two declined](five-clocks-declared-two-declined.yml) declined until
+  this was settled.
+
+  Everything below was measured or read on 2026-12-03 with yidam cli/v0.28.0 (commit 1f5c3b7),
+  against the corpus as of commit 838bf2b: 724 nodes and 173 catalog sources.
+
+  **How the index works at the pin.** [verified] — from the yidam source and by running it.
+  `yidam embed` writes one JSON record per node and per catalog source to `.yidam/embeddings/`:
+  897 records, 5.4 MB on disk, in 0.17 seconds. `yidam index-build` splits them into passages
+  (splitter "lines", at most 1,200 characters; 3,478 passages here), embeds each one locally
+  with fastembed on ONNX Runtime, and writes `.yidam/index/` (`corpus.arrow`, `meta.json`,
+  `embed.config.json`). The model is fetched from huggingface.co on first use into
+  `[index] cache_dir`, else `$FASTEMBED_CACHE_DIR`, else `.fastembed_cache/` under the corpus
+  root. A rebuild is always full; nothing is incremental.
+
+  Without an index, `yidam retrieve` ranks by BM25 over label, description and content and
+  reports `degraded: no_index`. With one, it fuses dense similarity with that same BM25 ranking
+  by reciprocal rank fusion, constant 60. No flag selects a single ranker, so "with the index"
+  always means the fusion, never vectors alone. The MCP `retrieve` tool takes the same code
+  path. `retrieve` reads the model from the index's own `embed.config.json`; `index-build` reads
+  `[index] model` from `.yidam/config.toml`. With only that key set and no `--model` flag, the
+  build used bge-small.
+
+  **The test set.** [verified] Eighteen questions, each with its answering node or nodes named
+  in advance, written by an agent that was barred from running retrieval. It wrote them in two
+  passes, twelve and then six; the second pass filled gaps the first had named in itself. The
+  set was fixed and fingerprinted on 2026-12-03 (sha256
+  562e64118bf8244cc4ebb8e73a114594343652037f90e4834e60366c1339907a) before either ranker ran.
+  Six questions share heavy vocabulary with their target, six share some, and six share none
+  with the target's id, label or opening paragraph. Every kind #213 asked for is present: a
+  named entity, a date range, a concept with no keyword overlap, and an open question. Each
+  question was scored on the rank of its primary target among the top 100 results. Every
+  ranking was run twice by different agents, and the top-ten lists matched exactly. The
+  orchestrating session then recomputed the ranks itself from the saved output.
+
+  **What the set is biased toward.** Its author recorded these before any result was seen, and
+  they bound what the result can mean:
+
+  - Targets were found by reading file names first. That favours nodes with descriptive ids
+    and under-samples the `measure` class, whose names describe tables rather than answers.
+    The second pass added three measures (q13, q14, q16), still picked by name, and two of
+    them open with prose rather than a bare table.
+  - Prose-rich nodes were preferred, so the set leans toward long, argued descriptions, which
+    an embedding represents most distinctively. Thin nodes, where keyword search may do
+    better, are one question (q17).
+  - The no-overlap questions were written after reading their target and then checked with
+    `grep -w` for the absence of their content words. They test whether a ranker finds that
+    one node from a paraphrase, not whether the corpus has one best answer. Another node may
+    answer as well; for q08 the common pleas court node plausibly would.
+  - Named-entity, date and open-question kinds carry overlap by construction: a name or a
+    year is the overlap.
+  - Secondary targets for the multi-hop questions were taken from the primary's own `links:`,
+    so they do not test discovery of unlinked support. Only the primary target was scored.
+  - q13 and q16 share a target on purpose, so q16 is a phrasing control for q13 only; q14
+    has none. One thin node and one buried `[open]` claim (q18) are single cases, not
+    samples.
+  - The author knew the corpus only from that session. "A resident would ask it this way" is
+    a guess about phrasing, not a sample of real queries.
+
+  **The comparison.** [verified] "Default" is upstream's default model,
+  `Xenova/all-MiniLM-L6-v2`, quantized. Top-ten counts for each overlap class are out of six.
+
+      mode            rank 1  top 3  top 5  top 10  MRR (top 10)  heavy  partial  none
+      keyword only       5      9     10      11       0.3987        6       5      0
+      default model      6      8     10      11       0.4204        6       5      0
+      bge-small          7     10     12      13       0.5037        6       6      1
+
+  Per question, the rank of the primary target in each mode, keyword / default / bge-small.
+  ">100" means outside the top 100. Target paths are under `.yidam/corpus/`.
+
+      q01  heavy     1 /  1 /  1   organization/lima-locomotive-works
+           What kind of engines did the Lima Locomotive Works build?
+      q02  heavy     2 /  2 /  2   natural-feature/great-black-swamp
+           How much of Allen County was under the Great Black Swamp?
+      q03  heavy     7 /  5 /  2   site/fort-amanda
+           Was Fort Amanda actually inside Allen County?
+      q04  heavy     1 /  1 /  1   event/allen-county-jail-raid-1933
+           What happened at the Lima jail in October 1933?
+      q05  partial  13 /  6 /  5   event/lima-adopts-commission-government-1922
+           Did Lima have a mayor in the 1920s?
+      q06  none   >100 / 42 / 56   office/allen-county-coroner
+           Who works out why someone died in a shooting or car wreck?
+      q07  none   >100 / 19 / 13   site/lima-state-hospital
+           Where were mentally ill convicts sent in the early 1900s?
+      q08  none   >100 / 64 / 64   jurisdiction/lima-municipal-court
+           Where do I fight a speeding ticket I got near Bluffton?
+      q09  partial   1 /  1 /  1   question/namesake-of-allen-county
+           Was the county named after Ethan Allen?
+      q10  partial   3 /  1 /  1   question/two-irregular-sheriff-transitions
+           Why did one sheriff serve only a few months in 2017?
+      q11  partial   5 /  5 /  1   tenure/sheriff-2017-matthew-b-treglia
+           Who is the Allen County sheriff now and when did he start?
+      q12  partial   1 / 17 /  6   tenure/congress-2025-james-d-jordan
+           Who represents Allen County in Congress, and which district is it in now?
+      q13  none   >100 />100/ 20   measure/allen-county-frost-free-season-1902-2025
+           When is it safe to set out tomato plants in the garden here?
+      q14  none   >100 / 18 / 15   measure/allen-county-housing-cost-burden-2006-2022
+           How many tenants are stretched thin each month by what the landlord charges?
+      q15  none     88 / 31 /  5   period/depopulation
+           Why has the town kept getting smaller since my grandparents' day?
+      q16  heavy     1 /  1 /  1   measure/allen-county-frost-free-season-1902-2025
+           Allen County frost-free season length over the years
+      q17  heavy     2 /  2 /  2   person/william-tingle
+           Who was William Tingle?
+      q18  partial   2 /  1 /  1   event/the-buses-replace-the-streetcars-1938
+           Who operated Lima's city buses when they first replaced the streetcars?
+
+  The questions are kept here, with their targets, so the same test can be run against a later
+  model, a query prefix, or a later corpus. A re-run should be scored the same way: the primary
+  target's rank, top 100, both modes run from one corpus commit.
+
+  Against keyword search, bge-small moved two questions into the top ten (q05 and q15) and lost
+  none from it. One question got worse: q12, from rank 1 to rank 6, and to 17 with the default
+  model. Of the six no-overlap questions, the case an index exists for, one reached the top ten
+  (q15, from 88 to 5). The other five sit at 13, 15, 20, 56 and 64. In no mode was any of the
+  180 top-ten slots a catalog source, although catalog rows are in the index.
+
+  bge v1.5 models are conventionally queried with an instruction prefix. yidam embeds the raw
+  query string: the retrieval path calls `.embed(vec![query.to_string()], None)`. [verified] —
+  yidam's source. fastembed 7.1.1 has no query-prefix facility for dense text models, so this is
+  a measurement of bge-small without its prefix. [inference] — read in the fastembed source in
+  the local cargo registry, which may not be the exact version the binary links.
+
+  **What each model costs.** [verified]
+
+                              default model                       bge-small
+      model file              onnx/model_quantized.onnx,          onnx/model.onnx (full precision),
+                              22,972,370 bytes                    133,093,490 bytes
+      first build, download   46 s wall                           67 s wall
+      rebuild, warm cache     35 s wall, 112 s CPU                60 s wall, 227 s CPU
+      index on disk           9.0 MB                              9.0 MB (corpus.arrow 9,426,354 bytes)
+      query, three runs       0.73 / 0.61 / 0.61 s                0.95 / 0.64 / 0.62 s
+
+  Both models are 384-dimensional, which is why the index is the same size. Keyword-only
+  queries took 0.59, 0.55 and 0.53 seconds.
+
+  **What a stale index does.** [verified] unless marked. After a node is edited, `retrieve` gives
+  no sign of it: nothing in the text output, `degraded: false` in the JSON, and 0 bytes on
+  stderr. `yidam status` says nothing about the index. `yidam doctor` warns ("built 2026-12-03,
+  and N corpus file(s) have changed since"), and `yidam index-status` lists the stale nodes.
+
+  A stale index degrades rather than misleads, because the keyword half reads the live files. A
+  sentence with an invented word, added to a node after the build, was found by that word. A
+  paraphrase of the sentence without the invented word moved the edited node from outside the
+  top five to rank 1. [inference] — attributed to the live keyword half; the two halves were not
+  isolated. The passage text returned with the hit is the old, indexed text.
+
+  For a local index, staleness is judged by file modification time against the build time
+  (`count_stale_corpus_files` in `cmd/status.rs`). A file restored byte for byte with
+  `git checkout --` still counts as changed, and setting its mtime back cleared the warning. For
+  a shared index (below) staleness is judged by commit instead. The `yidam due` index clock takes
+  its count from the same function, so it inherits the mtime reading. [verified] — `clock_index`
+  in `cmd/due.rs`, in the packaged 0.28.0 source.
+
+  **Worktrees.** [verified] — in a scratch worktree, with the default model. A linked git
+  worktree reads the main worktree's index (`index_source: "shared"`; `doctor`: "ok … the main
+  worktree's"), and still did after the worktree moved a commit ahead. One build in the main
+  checkout therefore serves every worktree on the machine. The model cache is not shared: each
+  worktree resolves `.fastembed_cache/` under its own root unless `[index] cache_dir` or
+  `$FASTEMBED_CACHE_DIR` says otherwise. `yidam model fetch --from <directory holding the
+  model>` copies it in with no network; five files were copied and retrieval then fused. Without
+  a seeded cache the first query downloads the model, and if it cannot, `retrieve` falls back to
+  keyword ranking with `degraded_reason: model_unavailable`. [inference] — read in the source,
+  not run.
+
+  **The history the clock is argued from.** [verified] — `git log` on `main`. Since 2026-09-10,
+  14 pull requests merged to `main`. Three of them touched the corpus at all, changing 13, 3 and
+  1 files: 15 distinct files between them. In the burst of 2026-08-28 to 2026-09-09 the count ran
+  from 26 files in a day to 210.
+
+  **The order of the elector's choices.** Two rounds, both on 2026-12-03. With keyword search and
+  the default model measured, and the two tied at 11 of 18 in the top ten, the elector was asked
+  what #213 should decide and chose to test a stronger model first rather than decide on the
+  default model's evidence. With bge-small measured as well, the elector chose to keep building
+  locally with it, chose 25 for the clock over 10 and 50, and asked that the tool findings be
+  recorded now and filed upstream after this merges.
+decision: |
+  **Keep building locally, with `Xenova/bge-small-en-v1.5`.** The first of #213's three
+  options. Declined: staying keyword-only; keeping a local index on the default model; adopting
+  `index.yml` with a vault.
+
+  What changes, and nothing else:
+
+  - [The repository config](../config.toml) gains an `[index]` table with
+    `model = "Xenova/bge-small-en-v1.5"`, so every build uses the model that was measured,
+    whether or not anyone remembers `--model`.
+  - `.gitignore` gains `.yidam/index/` and `.yidam/embeddings/`. Each machine builds its own
+    index and nothing derived from it is committed.
+  - `mise.toml` gains an `index` task: `yidam embed`, then `yidam index-build`. It is not in the
+    `ci` composite.
+  - `[due] index_after = 25` is declared, in corpus files changed since the build, and the
+    `index` entry under `[due.declined]` is removed. The coverage decline stands.
+  - `AGENTS.md` says in a few sentences how to build the index and what it will not tell you.
+
+  **How to build.** In the main checkout, `mise run index`, which is `yidam embed` then
+  `yidam index-build`. It takes about a minute warm, and about 67 seconds the first time, when
+  it downloads the 133 MB model. A linked worktree then reads the main checkout's index with no
+  build of its own, but it resolves the model cache under its own root, so it needs the model
+  seeded before its first fused query:
+  `yidam model fetch --from <main checkout>/.fastembed_cache`. Without that it downloads the
+  model on first query, or falls back to keyword ranking if it cannot.
+
+  **Where there is no build, retrieval is keyword-only, and that is accepted.** CI builds no
+  index, and neither does a fresh clone. `retrieve` there reports `degraded: no_index` and
+  `doctor` warns. Nothing in the gate reads retrieval, so nothing in the gate changes.
+
+  **`index_after = 25`, in corpus files changed since the build.** 25 is about 3.5% of 724
+  nodes. No single pull request since 2026-09-10 would trip it; two the size of the largest
+  would. It is also the value the `inquiry` profile proposes (`due.index_after: 25`).
+  [The kuten record](kuten.yml) declined it in September, with the profile's other clocks, so
+  that the practice and the intervals would not be adopted at one moment; the five-clocks record
+  declined it again on 2026-12-03 because no index was kept. Neither decline was about the
+  number. The clock
+  counts files under `.yidam/corpus/` only, so a catalog edit does not move it although catalog
+  rows are indexed. A rebuild costs a minute, so a clock that speaks early costs little. Until
+  the main checkout builds, the row reads due, owing the index itself: declaring the interval
+  says one is wanted. [verified] — `clock_index` returns due when an interval is declared and no
+  index exists.
+
+  **The tool findings.** Four, met while measuring, are recorded in
+  [upstream-findings](upstream-findings.yml) as findings 12 to 15: `retrieve` serves a stale
+  index silently; staleness of a local index is judged by mtime; `retrieve --help` misdescribes
+  `--where` without an index; and upstream's scaffold ignore file omits `.yidam/embeddings/`.
+  None is filed yet. Each goes upstream after this merges, and each is shown to the elector
+  before it is sent.
+rationale: |
+  **Why keep an index at all.** Against keyword search alone, bge-small put two more answers in
+  the top ten, two more at rank 1, and raised MRR from 0.40 to 0.50. It did that without losing
+  any question from the top ten. Where it helped was where an index should: q15 went from 88 to
+  5, and q13 and q14 came from outside the top 100 to 20 and 15. Keyword search put none of the
+  six no-overlap targets in the top ten and five of them outside the top 100; with bge-small all
+  six are inside the top 64. [inference] — that the dense half is what reaches them; nothing here
+  ran it alone, because nothing can. The cost is a minute of build, two ignored directories, and
+  a `doctor` warning that already fires today. A stale index degrades toward keyword search
+  rather than toward a wrong answer, because the keyword half reads the live files.
+
+  **How modest the gain is.** Eighteen questions, and the difference between the top two modes
+  is two of them. One question got worse: q12, which keyword search answered at rank 1, falls
+  to 6. Five of the six no-overlap questions are still outside the top ten, so a paraphrase is
+  still more often missed than found. The set was written by one agent, leans toward prose-rich
+  nodes, and paraphrases one known node per question (see the bias list above). None of that
+  makes the result wrong. It makes it small, and this record does not claim more for it than a
+  measured, cheap, two-question improvement on one set. [inference]
+
+  **Why not the default model.** On its own it did not move the top-ten count (11 and 11), and
+  it lost a question from the top three while gaining one at rank 1. It took q12 from 1 to 17.
+  An index on that model would cost the same build and the same caveats for a result no better
+  than keyword search on the measure #213 cared about. [inference] The comparison is not
+  model-only: the default model is quantized and bge-small runs at full precision, so some of
+  the difference may be precision rather than model. [open] — no full-precision run of the
+  default model and no quantized run of bge-small was made.
+
+  **Why not `index.yml` and a vault.** A vault is a store and credentials to hold an artifact
+  that takes a minute to rebuild on any machine that wants it, and worktrees on one machine
+  already share the main checkout's index for nothing. Nothing measured here justifies the
+  store. #213 also put installing `index.yml` and declaring a vault out of scope, so choosing
+  it would have been deciding something the issue had not asked to be measured.
+
+  **Why the index stays out of git.** It is "a re-encoding of the corpus", as
+  [the directory conventions](../.vendor/prelude/guidelines/directories.md) say, 9 MB of it,
+  rebuilt whole every time, and its embeddings directory is 897 more files. Committing it would
+  put a derived artifact in every corpus commit's diff, or
+  leave a committed copy that is stale the moment a node changes. Each machine building its own
+  is the cheaper way to keep it true.
+
+  **What reopens this.**
+
+  - A re-run of the eighteen questions in which bge-small no longer beats keyword search, or
+    a later model or a query prefix beats bge-small. The questions are above for that.
+  - A heavy-overlap question that leaves the top ten with the index and not without it. That
+    would be the fusion costing what keyword search already had.
+  - A need for retrieval somewhere that cannot build: CI, or a machine without the model. That
+    is the case for a shared index, and it would reopen the vault.
+  - A rebuild that grows past minutes as the corpus grows, since a rebuild is always full.
+  - Upstream changing the fusion, or adding a flag for one ranker, either of which changes what
+    "with the index" means.
+
+  **What is left open.**
+
+  - Whether bge-small's documented query prefix would lift it further. yidam sends the raw
+    query and fastembed, as read, offers no prefix. [open]
+  - Whether `[index] cache_dir` should name one model cache shared by every worktree, instead
+    of seeding each with `yidam model fetch`. [open]
+  - Whether the gain holds on real questions from real readers rather than eighteen written by
+    one agent. [open]
+  - Why no catalog source reached a top-ten slot in any mode, when catalog rows are indexed.
+    Whether that is the questions or the ranking was not examined. [open]
+
+  **Why the findings wait.** The elector asked that they be filed after this record merges, so
+  the issues can point at a record that exists, and that each be shown first. The same order was
+  kept for findings 9 to 11.
