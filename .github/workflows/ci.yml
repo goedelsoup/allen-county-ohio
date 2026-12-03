@@ -56,6 +56,7 @@ env:
   CARGO_TERM_COLOR: always
 
 jobs:
+  # <!-- YIDAM:CI --> placed by `yidam migrate scaffold`; the next re-vendor fills it
   # ── Paths that may not sit in a public repository ──────────────────────────
   #
   # Opt-in. Absent `.yidam/private-paths`, this job passes immediately and costs
@@ -140,22 +141,6 @@ jobs:
           echo "Either make the repository private again, or remove these files and"
           echo "the entry in $manifest that covers them. Do not silence this job."
           exit 1
-
-  detect:
-    name: detect layers
-    runs-on: ubuntu-latest
-    outputs:
-      crates: ${{ steps.check.outputs.crates }}
-      packages: ${{ steps.check.outputs.packages }}
-      web: ${{ steps.check.outputs.web }}
-    steps:
-      - uses: actions/checkout@v4
-      - id: check
-        run: |
-          test -f crates/Cargo.toml     && echo "crates=true"   >> "$GITHUB_OUTPUT" || echo "crates=false"   >> "$GITHUB_OUTPUT"
-          test -f packages/pyproject.toml && echo "packages=true" >> "$GITHUB_OUTPUT" || echo "packages=false" >> "$GITHUB_OUTPUT"
-          test -f web/package.json      && echo "web=true"      >> "$GITHUB_OUTPUT" || echo "web=false"      >> "$GITHUB_OUTPUT"
-
   corpus:
     name: corpus (graph gate)
     runs-on: ubuntu-latest
@@ -430,6 +415,22 @@ jobs:
       # command answers the same question on a dirty tree.
       - name: REGEN blocks are current
         run: yidam regen --check
+  # <!-- /YIDAM:CI -->
+
+  detect:
+    name: detect layers
+    runs-on: ubuntu-latest
+    outputs:
+      crates: ${{ steps.check.outputs.crates }}
+      packages: ${{ steps.check.outputs.packages }}
+      web: ${{ steps.check.outputs.web }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: check
+        run: |
+          test -f crates/Cargo.toml     && echo "crates=true"   >> "$GITHUB_OUTPUT" || echo "crates=false"   >> "$GITHUB_OUTPUT"
+          test -f packages/pyproject.toml && echo "packages=true" >> "$GITHUB_OUTPUT" || echo "packages=false" >> "$GITHUB_OUTPUT"
+          test -f web/package.json      && echo "web=true"      >> "$GITHUB_OUTPUT" || echo "web=false"      >> "$GITHUB_OUTPUT"
 
   crates:
     name: crates (domain computer)

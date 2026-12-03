@@ -11,6 +11,8 @@ bootstrap skill is no longer vendored.
 Read [AGENTS.md](../AGENTS.md) before taking substantive action. It names the prelude files
 that govern conduct here and the gate that CI runs.
 
+<!-- YIDAM:CLAUDE -->
+
 ## The short version
 
 - **Nodes** are files in [`.yidam/corpus/`](../.yidam/corpus/). One concept per file. Every
@@ -48,3 +50,5 @@ build all the same.
 The Rust version is pinned in **two** files that must agree: `crates/rust-toolchain.toml` is what
 CI and a bare clone read, and `mise.toml` is what wins locally. Bump both together; `gate.rs`
 fails the build if you don't.
+
+<!-- /YIDAM:CLAUDE -->
