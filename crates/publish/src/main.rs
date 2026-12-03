@@ -83,7 +83,7 @@ fn main() {
             for s in &stale {
                 eprintln!("  {s}");
             }
-            eprintln!("\nrun `mise run publish` and commit the result.");
+            eprintln!("\ncommit the corpus change, then run `yidam run publish-feeds`.");
             std::process::exit(1);
         }
         println!(

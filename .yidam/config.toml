@@ -21,8 +21,8 @@
 #
 # The three, and why each is the artifact rather than the corpus:
 #
-#   web/      the published site. Derived FROM .yidam/corpus/ — the feeds under web/src/feeds/
-#             are computed and committed — so a commit that changes both the derivation and its
+#   web/      the published site, all of it but web/src/feeds/ (see below the list). It is
+#             derived FROM .yidam/corpus/, so a commit that changes both the derivation and its
 #             input spans the registers and stays corpus work, which is the behaviour wanted.
 #   crates/   the domain computer. The calculators read the corpus; a `compute:` run commits
 #             their output into .yidam/ and therefore spans both. What lands here alone is
@@ -41,8 +41,30 @@
 # hook, before the commit exists, so it cannot ask git for paths and still warns where `lint`
 # now stays quiet. Tracked as goedelsoup/yidam#652. It costs nothing here — this repository
 # installs no commit-msg hook.
+#
+# Since 2026-12-03 `web/` is named part by part, and `web/src/feeds/` is the one part left out.
+# The feeds are what `yidam run publish-feeds` writes (.yidam/capabilities.toml), and the pinned
+# binary refuses a step whose `writes` lie inside these paths: a commit there is exempt from the
+# vocabulary, and a run commits under a corpus verb. The grammar here has `**` and `*` and no
+# negation, so leaving one directory out means listing every other one.
+#
+# THE LIST IS KEPT BY HAND. A new top-level file or directory under web/, or a new directory
+# under web/src/, is corpus register until it is added below — which is the safe direction: a
+# commit to it is checked against the vocabulary, not let past it. Nothing gates the list.
+#
+# What it moved: a commit touching only web/src/feeds/ is corpus work now, as its `compute:`
+# verb always said. Over the history on that day, 139 commits changed register, the kuten's
+# measure went from 1,447 commits to 1,586, and phase-commit-share from 13.5% to 12.4% against
+# a declared floor of 12%. The argument is in
+# .yidam/decisions/the-feeds-run-through-yidam-run.yml.
 [object]
-paths = ["web/**", "crates/**", "design/**"]
+paths = [
+  "web/*.json", "web/*.md", "web/*.mjs", "web/*.ts", "web/.oxlintrc.json",
+  "web/e2e/**", "web/public/**", "web/scripts/**", "web/test/**",
+  "web/src/components/**", "web/src/layouts/**", "web/src/lib/**", "web/src/pages/**",
+  "web/src/scripts/**", "web/src/styles/**", "web/src/types/**",
+  "crates/**", "design/**",
+]
 
 # ── The vector index ──────────────────────────────────────────────────────────
 #

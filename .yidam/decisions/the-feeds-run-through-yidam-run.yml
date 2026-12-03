@@ -1,0 +1,206 @@
+id: the-feeds-run-through-yidam-run
+summary: >-
+  Issue #214 closes on adoption. The public feeds are declared as a calculator in
+  `.yidam/capabilities.toml` and rebuilt by `yidam run publish-feeds`, which commits them with a
+  receipt naming the input commit and the hash of every file read and written. To make room,
+  the object register stops naming `web/**` and names 16 globs covering every other part of
+  `web/`, kept by hand. That moves 139 past commits into the practice measure and takes
+  phase share from 13.5% to 12.4% against a 12% floor. The receipt is about 110 KB, added once,
+  and a feed change then alters a few of its lines. Each run rebuilds without a cache in 6 to 11
+  seconds against about 1 second by hand. No other computation here follows, because none of
+  them is a calculator in the sense `yidam run` means. Nine tool findings are recorded for
+  upstream and not yet filed.
+context: |
+  **The question.** [What the upgrades offered](what-the-upgrades-offered.yml) question 9 chose
+  to declare one existing computation in `.yidam/capabilities.toml`, run it through `yidam run`,
+  and decide from that run whether the rest follow. Issue #214 carried the work. The trial
+  chose `publish-feeds`, the one computation here whose output is committed and is a function of
+  the corpus alone.
+
+  Everything below was run or read on 2026-12-03 with yidam cli/v0.28.0 (commit 1f5c3b7), in
+  scratch clones of this repository. Nothing was pushed from them.
+
+  **What a run is at the pin.** [verified] — by running it, and in the source. `yidam run` runs
+  only steps declared `kind = "calculator"`. It copies the files a step declares in `reads` out
+  of HEAD into a scratch directory, runs the step there with the caller's environment, and keeps
+  only what lands under `$YIDAM_OUT` inside the step's `writes`. It commits that output with a
+  receipt at `.yidam/runs/<step>.yml`. The commit is authored by `yidam run <run@yidam>`, with
+  the user as committer, and it advances the current branch without touching the working tree
+  or the index. The run then prints a `git restore` line to bring the checkout up to HEAD. The
+  manifest and the config are read from the working tree, while the inputs come from HEAD.
+
+  The receipt holds the step, its kind, verb and command, an input-state hash, the input commit,
+  the hashes of the manifest and the config, the declared `reads`, the path and sha256 of every
+  file read, a hash of the resolved graph, the declared `writes`, and the path and sha256 of
+  every output. It carries no timestamp. A re-run whose outputs and receipt reproduce what is
+  committed writes no commit. It writes a note in `refs/notes/yidam-runs` instead. A commit that
+  changes the tree also refreshes, in the same commit, every REGEN block that is stale against
+  it.
+
+  **The trial, as it happened.** Each change of manifest was forced by a failure, in this order.
+
+  - The first manifest declared `writes = ["web/src/feeds/**"]`, and the dry run refused it,
+    because that path lay inside `[object] paths`, which then named `web/**`. A run commits
+    under a corpus verb, and a commit inside the object register is exempt from the
+    vocabulary, so the binary will not let a run write there. [verified] The register had to
+    be narrowed before anything could run.
+  - With the manifest and its script not yet committed, the dry run planned the step, and the
+    real run then failed with exit 127 because the script was not in HEAD. [verified] — finding
+    16 in [the upstream findings](upstream-findings.yml). From then on, both were committed
+    before every run.
+  - With `reads` covering all of `.yidam/corpus/`, a run whose parent had changed a node
+    committed the feeds, the receipt and a refreshed REGEN block in `.yidam/corpus/README.md`.
+    That made the step stale against its own commit, and `yidam doctor` said so at once.
+    [verified] — finding 17. `reads` became `.yidam/corpus/**/*.yml`, because the loader in
+    `crates/publish/src/load.rs` reads only `.yml` files there. [verified] — read in the source.
+  - With `reads` narrowed from `crates/**` to the crates the build uses, the build failed with
+    exit 101, because Cargo loads the manifest of every workspace member. [verified] Every
+    member's `Cargo.toml` was added to `reads`, and the build passed.
+  - The script changes into `crates/` before it builds, so that rustup reads the toolchain pin
+    in `crates/rust-toolchain.toml`.
+
+  **The two routes side by side.** The same corpus edit was carried both ways, in two clones.
+
+  - The feeds are byte-identical. All five files have the same sha256 by either route.
+    [verified]
+  - By hand, `mise run publish` took 0.98 seconds warm and 5.38 seconds cold, then two commits:
+    a `compute:` commit holding the one changed feed, and a `regen:` commit refreshing the
+    corpus index. [verified]
+  - By `yidam run`, one commit held the changed feed, the receipt and the refreshed REGEN block,
+    and it was 6 to 11 seconds per run, 7.17 seconds on a re-run at a load average of 10.66.
+    [verified] Each run builds in a new scratch directory, so nothing is reused between runs.
+    [inference] — from the mechanism; the times fit it. A run with nothing changed was skipped
+    in 0.60 seconds. [verified]
+  - The receipt was 1,686 lines on the first run, which read all of `.yidam/corpus/` and
+    `crates/`, and 1,632 lines and 113,292 bytes once the corpus reads were `.yml` only. With
+    `reads` as declared here it is 1,580 lines and 110,073 bytes. [verified] That is its size as
+    a file, paid once. A run after one node changed altered 8 of its lines, 4 out and 4 in: the
+    input state, the input commit, the node's hash and the changed feed's hash. [verified] —
+    the diff of that run's commit.
+  - After the runs, in the clone, `cargo test -p publish` passed, `publish-feeds --check`
+    reported the feeds current over 724 nodes in 13 classes, and `yidam lint --commits` found no
+    unrecognised verb. [verified]
+
+  **What narrowing the register costs.** `web/**` becomes 16 globs. Of the 254 files tracked
+  under `web/`, the only ones they leave out are the five in `web/src/feeds/`. [verified] — by
+  a re-implementation of the binary's matcher, not by the binary. A commit that touches only the
+  feeds is now corpus work, as its `compute:` verb always said. Over the history as of commit
+  b301af3, 139 commits changed register, the kuten's measure grew from 1,447 commits to 1,586,
+  and `phase-commit-share` fell from 13.5% to 12.4%, against a declared band of 12% to 27%.
+  [verified] — `yidam kuten check`. Re-run on this branch before this record: 1,587 commits and
+  12.4%. [verified]
+
+  **Whether the rest follow.** Each candidate was checked against `mise.toml` and `crates/`.
+
+  - REGEN blocks have their own route. `yidam regen` refreshes them and a `regen:` commit lands
+    them, and a run already refreshes in its own commit any block that is stale against it.
+    [verified]
+  - The other seven binaries in the workspace answer questions on stdout: `edge-audit`,
+    `succession-audit`, `when`, `where-is`, `proximity`, `jurisdiction-at` and `ground-at`. Of
+    the eight crates, only `crates/publish` writes a file. [verified] — read in the source. The
+    two audits and the gate tests run inside `cargo test` and commit nothing.
+  - `ground-fixture`, `boundaries` and `fonts` fetch from the county's map server, from
+    TIGERweb and from Google Fonts, and commit what they fetch. [verified] — read in
+    `crates/ground/fixtures/refresh.py` and `web/scripts/`. A step that reaches the network is
+    a connector, and `yidam run` runs only calculators.
+  - Two tasks the question did not name were also checked. `read-scan` may reach the network
+    and writes images that are not committed. `index` writes `.yidam/index/` and
+    `.yidam/embeddings/`, which git ignores. Neither has a committed output for a receipt to
+    describe. [verified]
+  - The five directories under `crates/` outside the workspace (`auditor-parcels`, `gnis`,
+    `nhd`, `nrhp`, `sos-elections`) each hold only a README describing a connector stub.
+    [verified]
+
+  So no other computation here is a calculator in `yidam run`'s sense.
+decision: |
+  On 2026-12-03 the elector chose **Adopt now**. The option read: commit the manifest, a wrapper
+  script and the receipt, and replace `web/**` with 16 globs naming every other part of `web/`,
+  at the cost of a hand-kept list, 139 past commits moved into the practice measure, phase share
+  down from 13.5% to 12.4% against a 12% floor, a 113 KB receipt diff on each feed change, and
+  a rebuild without a cache on each run, 6 to 11 seconds against 1 second.
+
+  One cost in that option was overstated, and the error was in the question, not in the
+  answer. The receipt is about 113 KB as a file, 110 KB with the reads declared here, and it is
+  added once. A later feed change alters a few lines of it, 8 in the trial, and does not add
+  113 KB of diff each time. This was found while checking the record after the elector had
+  answered. The true cost is lower than the one accepted, so the choice is recorded as made.
+
+  What is committed: [the manifest](../capabilities.toml), which declares one step,
+  `publish-feeds`, its script under `.yidam/capabilities/`, the narrowed `[object] paths` in
+  [the repository config](../config.toml), and, from the first run, the receipt at
+  `.yidam/runs/publish-feeds.yml`.
+
+  **The route.** After changing a node the site cites:
+
+  1. Commit the change. A run reads HEAD, so an uncommitted edit is not in what it builds.
+  2. Run `yidam run publish-feeds`. If the feeds change, it commits them with the receipt and
+     any REGEN block the commit makes stale. If they reproduce, it writes a note and no commit.
+  3. Run the `git restore --source=HEAD --worktree --staged -- <paths>` line it prints.
+
+  `mise run publish` stays as a preview, rewriting the feeds in place without committing.
+  `mise run ci` fails on a working tree whose nodes have moved past its feeds, so the preview
+  is also how the gate is made to pass before step 1. The commit of step 1 then holds the
+  node change alone, and the run of step 2 lands the same feeds the preview wrote. This is
+  the order the hand route had: there too the feeds followed in a commit of their own.
+  The gate does not change. The corpus test in `crates/publish` still compares the committed
+  feeds with a fresh derivation inside `cargo test`. CI is unchanged, runs no `yidam run`, and
+  reads no receipt. [verified] — `.github/workflows/ci.yml`.
+
+  **Why the reads are narrow.** `reads` names the corpus's `.yml` files, the manifest and script,
+  every member's Cargo manifest with the lockfile and toolchain pin, the source of `publish` and
+  of the two crates it depends on, `chronology` and `placement`, and the vendored geodesics
+  crate. The geodesics crate is a path dependency of `proximity`, another workspace member, and
+  Cargo resolves the whole workspace. Without it the build fails with exit 1, "failed to load
+  manifest for dependency `yidam-domain-geodesics`". [verified] — run. Narrow reads keep an
+  edit to an unrelated crate from making the step stale. If `publish` gains a dependency that
+  `reads` does not name, the build fails in the scratch tree and the run commits nothing.
+  [verified] — the exit 101 above.
+
+  **No other step is declared.** The reasons are under *Whether the rest follow*.
+
+  **The first run here.** A run reads HEAD, so the first one in this repository can only
+  follow the commit that carries this record. That commit is `cfc7724`, and the run against it
+  wrote `87bcf12`, "compute: publish-feeds — 6 files at cfc7724". All five feeds reproduced
+  byte for byte, so the commit holds one file, the receipt: 1,580 lines and 110,073 bytes, the
+  size the trial gave for these reads. The subject's "6 files" counts the five unchanged feeds,
+  which is finding 20. The run took 9.5 seconds. Before the printed `git restore` line the
+  receipt read as a staged deletion and nothing else differed; after it the tree was clean and
+  `yidam run --dry-run publish-feeds` reported the step fresh. [verified] — run, 2026-12-03.
+  This paragraph was added by the commit after the run. Decision records are not in the
+  step's `reads`, so adding it does not make the step stale.
+rationale: |
+  **What the run buys.** One commit instead of two, a record of exactly which commit and which
+  file hashes the feeds were derived from, and a quick skip when nothing they read has moved.
+  The hand route could be audited only by re-running it. The receipt says what was run. The
+  gate already proves that the feeds are current. The receipt adds which inputs made them.
+
+  **What it costs.** All of it was put to the elector as stated. The list of 16 globs is kept by
+  hand, and a new file or directory under `web/` falls into the corpus register until it is
+  added. That is the safe direction: such a commit is checked against the vocabulary rather than
+  let past it. Phase share now sits 0.4 points above its floor. The kuten binds nobody, but
+  `yidam kuten check` reports a reading outside the declared band as a divergence for a person
+  to look at. [inference] — from its output, which marks each measure against its band. The
+  receipt is about 110 KB in the tree. Each run spends 6 to 11 seconds on a build the hand
+  route does in about 1.
+
+  **What reopens this.** An upstream change that lets the object register leave one directory
+  out, or lets a run write inside it, removes the list of 16 globs. A connector route in `yidam
+  run` would reopen the three network tasks. A phase share below 12% puts the register change
+  to the elector again.
+
+  **What is left open.**
+
+  - Whether to push and fetch `refs/notes/yidam-runs`. A plain push does not carry it, and
+    `yidam doctor` warns that no remote's fetch refspec reads it, so another clone re-runs
+    steps this one already found fresh. [open]
+  - Nothing guards the hand-kept glob list. A test that every tracked file under `web/` outside
+    `web/src/feeds/` is covered would. [open]
+  - The receipt does not record the Rust toolchain. The step inherits the caller's environment,
+    and locally mise exports `RUSTUP_TOOLCHAIN`, which wins over `crates/rust-toolchain.toml`.
+    Both name 1.98.1 today, and the build fails if they stop agreeing. Still, two machines
+    could produce the same receipt from different compilers. [open]
+  - Phase share is 12.4% against a floor of 12%. [open]
+
+  **The findings.** Nine things met in the trial are written up as findings 16 to 24 in
+  [the upstream findings](upstream-findings.yml), each re-checked against the pin and marked not
+  filed. They wait on the elector, as findings 12 to 15 did.

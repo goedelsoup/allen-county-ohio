@@ -1,0 +1,29 @@
+# Steps `yidam run` may execute. One is declared: the public feeds.
+#
+# A run copies the declared `reads` out of HEAD into a scratch directory, executes `run` there,
+# keeps only what lands under $YIDAM_OUT inside `writes`, and commits that with a receipt at
+# .yidam/runs/<step>.yml naming the input commit and the hash of every file read and written.
+# The working tree is not touched; the run prints the `git restore` that brings it up to date.
+#
+# Because it reads HEAD, a change must be committed before the run that derives from it —
+# this file and the script included. Why this step and no other, what the trial found, and
+# what the receipt costs: .yidam/decisions/the-feeds-run-through-yidam-run.yml.
+[capability.publish-feeds]
+kind   = "calculator"
+run    = ["sh", ".yidam/capabilities/publish-feeds.sh"]
+reads  = [
+  # The loader reads only *.yml. README.md under corpus/ carries REGEN blocks a run folds into
+  # its own commit, and a step that read them would be stale as of the commit it just made.
+  ".yidam/corpus/**/*.yml",
+  ".yidam/capabilities/**",
+  # Cargo resolves the whole workspace, so every member's manifest, and the vendored geodesics
+  # crate that `proximity` depends on by path: without it the build cannot load its manifest.
+  # Then the source of the crate that is built and of the two it depends on. A dependency
+  # added to `publish` and not named here fails the build in the scratch tree. It cannot go
+  # unnoticed.
+  "crates/*/Cargo.toml", "crates/Cargo.toml", "crates/Cargo.lock", "crates/rust-toolchain.toml",
+  "crates/publish/**", "crates/chronology/**", "crates/placement/**",
+  ".yidam/.vendor/domains/geodesics/rust/**",
+]
+writes = ["web/src/feeds/**"]
+verb   = "compute"

@@ -90,7 +90,7 @@ fn the_committed_feeds_are_what_the_corpus_says() {
         assert_eq!(
             on_disk,
             f.json,
-            "{} is stale — run `mise run publish` and commit the result",
+            "{} is stale — commit the corpus change, then run `yidam run publish-feeds`",
             path.display()
         );
     }
