@@ -1,0 +1,134 @@
+id: five-clocks-declared-two-declined
+summary: >-
+  The `yidam due` clocks get intervals, as question 6 of what the upgrades offered asked. Five
+  are declared and two declined, each decline naming this record. The clocks do not share a
+  unit: three count days, one counts corpus-touching commits, one counts upstream releases. Two
+  numbers rest on a measurement here. Three have nothing to test them yet, and this record says
+  so rather than defend them.
+context: |
+  **The clocks do not all count days, and the issue that asked for them assumed they did.**
+  Issue #212 argued every interval in days. Only three keys count days: `phases_after`,
+  `superseded_after` and `asks_after`. `questions_after` counts corpus-touching commits,
+  because upstream's view is that a corpus that has not committed has not ignored anything.
+  `template_after` counts `cli/v*` releases past the pin. `index_after` counts corpus files
+  changed since the index was built. [verified] — the doc comment on each field of
+  `DueConfig` in `config.rs` and the matching clock in `due.rs`, read in the yidam source at
+  the pin, cli/v0.28.0. The difference matters most for questions. 731 of this corpus's 736
+  corpus-touching commits fall between 2026-08-28 and 2026-09-09; after that none land until
+  2026-12-02. [verified] — `git log --format=%ad --date=short -- .yidam/corpus`, counted by
+  day. Measured in commits, a question's age stood still through those 83 days. Measured in
+  days, every open claim in the corpus would have come due at once.
+
+  Question 6 of [what the upgrades offered](what-the-upgrades-offered.yml) chose to declare
+  every clock that applies, over the recommended two. Its rationale asked for something
+  specific: where an interval has nothing to measure it against, say so "rather than pick a
+  number to fill the field". This record is that work. The values were set by the elector on
+  2026-12-03.
+
+  Before this change `yidam due` read eight clocks. One was owed: the catalog TTL, with
+  `bls-laus` 2 days expired. Seven had no interval and could never come due. [verified] —
+  `yidam due` in this worktree before the edit to `.yidam/config.toml`.
+decision: |
+  Written into [the repository config](../config.toml) under `[due]` and `[due.declined]`.
+  Each key there carries its unit and its evidence in a comment.
+
+  **questions — `questions_after = 600`, in corpus-touching commits.** The clock counts every
+  node that owes an open claim, not the `question` class: 476 nodes, of which 17 are question
+  nodes. Declaring a threshold in a scratch clone and reading the report measured the
+  oldest. At 524, 22 of 476 are due, and the longest is 524
+  ([the erection of Allen County](../corpus/event/erection-of-allen-county.yml)); at 525, none
+  is. [verified] — `yidam due` with `questions_after` set to 524 and then 525. So 600 is clear
+  today and first comes due after 76 more corpus-touching commits. The number is meant to be
+  passed. The aim is a clock that stays quiet while the corpus is still, and speaks once it has
+  grown by about a tenth of what it now holds. [inference]
+
+  **template — `template_after = 5`, in upstream releases.** Upstream cut 29 `cli/v*` releases
+  between 2026-08-23 and 2026-12-03, about one every 3.6 days. [verified] — `gh release list -R
+  goedelsoup/yidam`. The pin moved on 2026-09-07 and next on 2026-12-02, 86 days apart.
+  [verified] — `git log --date=short -- .yidam.toml`. The pin of 2026-09-07 was the commit
+  upstream tagged `cli/v0.11.0`. [verified] — GitHub's compare of that commit against the tag
+  reports them identical. Seventeen releases followed it before the re-pin. The fifth past it
+  was `cli/v0.16.0` on 2026-09-28. Had this interval been declared then, the clock would have
+  come due that day and stayed due 65 days. [inference] — `.yidam.toml` carried no `release`
+  field then for the clock to read, so this is the clock run over the release list after the
+  fact, not a report that ran.
+
+  **phases — `phases_after = 14`, in days. Untested.** The clock sees only refs named
+  `rigpa/*` and `phase/*`; `ma/*` is a standing position and is excluded by construction.
+  [verified] — `clock_phases` in `due.rs`. This repository merged 36 `phase/*` pull requests,
+  the last on 2026-09-17, and each was merged within 23 hours of being opened. [verified] —
+  `gh pr list --state merged --json headRefName,createdAt,mergedAt`, filtered to `phase/`.
+  Work here now runs on `claude/*` branches settled by pull request, which the clock cannot
+  see. So 14 days has never been tested against an inquiry this clock could read, and today it
+  reads nothing in flight. Whether inquiry branches should be named `phase/*` again, so that
+  this clock and `yidam phases` can see them, is a question this record does not answer.
+  [open]
+
+  **superseded — `superseded_after = 14`, in days. Untested.** The clock needs a source that
+  holds a second version. No catalog entry records an `artifacts:` digest or a pinned
+  `commit:`; none of 173 does. [verified] — `grep` over `.yidam/catalog/`. 14 is upstream's
+  documented example for this key, not a measurement here.
+
+  **asks — `asks_after = 7`, in days. Untested.** There is no `.yidam/tonpa.toml` and no
+  `.yidam/asks/`, so there is no dependency to ask and nothing to age. 7 is upstream's
+  documented example for this key.
+
+  **index — declined.** Issue #212 said to declare `index_after` "only if an index is to be
+  kept". Issue #213 builds one index locally and compares retrieval with and without it, which
+  is question 7 of what the upgrades offered. Until that settles whether an index is kept, an
+  interval here would be a clock on work nobody has chosen. The decline follows #212's own
+  condition. The elector gave no separate answer on it. What reopens it: #213 deciding to keep
+  an index. Then `index_after` is declared, in corpus files changed since the build, and this
+  decline is removed.
+
+  **coverage — declined.** The clock reads held bytes only: the newest `artifacts:` record whose
+  digest is in the local cache, or a `file` location pinned to a commit. It never reads a URL.
+  [verified] — `due/coverage.rs` in the yidam source at the pin. The likeliest universe here is
+  the census geography. 35 of 39 `jurisdiction` nodes carry a `fips_code`; the four without
+  are the three courts and the educational service center. 25 of 25 `place` nodes carry a `geoid`.
+  [verified] — `grep` over `.yidam/corpus/jurisdiction/` and `.yidam/corpus/place/`. But
+  [the gazetteer](../catalog/census-gazetteer-2020.md) is catalogued by URL alone, so there is
+  nothing for the clock to read. What reopens it: issue #223, which carries the work of
+  deciding the universe and holding its bytes.
+
+  Both declines name this record, by file stem, in `[due.declined]`. The catalog TTL is
+  unchanged. It is declared per entry and is not part of this decision.
+rationale: |
+  **Against the kuten record's two declines.** [The kuten record](kuten.yml) twice declined
+  the clocks the `inquiry` profile proposes: `due.questions_after: 100`,
+  `due.phases_after: 60`, `due.index_after: 25` and `catalog.ttl_days: 180`. Its reason was
+  that adopting intervals at the same moment as the practice would make it impossible to tell
+  which one had changed anything. Question 6 is a later choice by the same elector, and it
+  supersedes those declines for `questions` and `phases`. It does not reopen the profile's
+  values. 600 replaces 100 because at 100, 424 of 476 open claims would be due on the first
+  run, by the research pass's count; a clock that opens with four hundred rows is read once
+  and skipped. [inference] 14 replaces 60 without evidence either way. `index` stays
+  declined, for a new reason: no index exists to keep, not that adoption should wait.
+  `catalog.ttl_days` is not touched; the corpus keeps its per-entry TTLs. The kuten adoption
+  is now some way in the past, so the worry that two changes would land together no longer
+  holds. [inference]
+
+  **Against the profile.** The profile says its values were chosen from yidam's own
+  configuration documentation, and it pre-registers a rule: three members of its cluster
+  holding a key at matched maturity replace that key's value with their median. This corpus
+  is a named member. Declaring `questions_after` and `phases_after` makes it one of those
+  holders, at values far from the profile's. [inference] That is a fact for upstream to read,
+  not a proposal; nothing is sent from this record.
+
+  **Why every key was checked by running `yidam due`, not by reading the file.** Three
+  failure modes at cli/v0.28.0 make a wrong table look like a quiet one. An unknown key under
+  `[due]` is silently ignored, so a misspelled key leaves its clock undeclared and nothing
+  warns. A value of the wrong type is a parse error that stops every clock. An unknown id
+  under `[due.declined]` is a warning only. So the eight rows were read after the edit: five
+  give their interval, two show this record as the decline, and the catalog row reads as it
+  did before. The comment above `[due]` in the config says the same thing to the next editor.
+
+  **What was not measured.** The questions curve below 524 was measured coarsely by a research
+  pass and not re-run here. That pass recorded 471 past 10 commits, 424 past 100, 312 past 300
+  and 143 past 400. The 76-commit margin is a count of commits, not a prediction of when they
+  will land. `yidam due` is much slower once `questions_after` is declared, because the clock
+  replays history to date every open claim: the run that checked this record took 25 seconds of
+  CPU and 2 minutes 20 seconds of wall time, against under one second of CPU and under four
+  seconds of wall time before the edit. [verified] — `time yidam due`, once each way, on one
+  machine. Nothing here was tested against a live `phase/*` ref, a second source version
+  or an open ask, because none exists.

@@ -1,7 +1,8 @@
 # Repository configuration read by the yidam CLI.
 #
 # Every section defaults, and only what is written here departs from the default. This file
-# declares one thing.
+# declares two things: which paths are the artifact rather than the corpus, and when each
+# `yidam due` clock is owed a look.
 
 # ── The artifact register ─────────────────────────────────────────────────────
 #
@@ -42,3 +43,54 @@
 # installs no commit-msg hook.
 [object]
 paths = ["web/**", "crates/**", "design/**"]
+
+# ── The due clocks ────────────────────────────────────────────────────────────
+#
+# `yidam due` reads eight clocks and calls one owed only once this file gives it an interval.
+# Until 2026-12-03 one ran — the catalog TTL, which each entry declares for itself — and seven
+# could never come due. Five are declared below and two declined. The argument for every number
+# is .yidam/decisions/five-clocks-declared-two-declined.yml; this comment is its summary.
+#
+# THE UNITS DIFFER, and nothing warns when one is misread. Three keys count days.
+# `questions_after` counts corpus-touching commits, `template_after` counts upstream releases,
+# and `index_after` (declined) would count corpus files changed since the index was built.
+# Read a key's comment for its unit before changing its number.
+#
+# Three ways to get this table wrong, at cli/v0.28.0. A misspelled key is silently ignored and
+# its clock stays undeclared. A value of the wrong type is a parse error that stops every clock.
+# An unknown id under [due.declined] is a warning. After any edit here, run `yidam due` and
+# read all eight rows.
+[due]
+# CORPUS-TOUCHING COMMITS a node may owe an open claim before it is due a look — not days. The
+# clock counts every node with an open claim, not the `question` class: 476 nodes at the time of
+# writing, 17 of them questions. The oldest had stood 524 commits (22 nodes, all at exactly that
+# age), so 600 is clear today and first comes due after 76 more. It does not age with the
+# calendar: 731 of the 736 corpus-touching commits fall between 2026-08-28 and 2026-09-09.
+questions_after = 600
+# RELEASES — upstream `cli/v*` tags cut past the `release` pinned in .yidam.toml — not days.
+# Upstream cut 29 between 2026-08-23 and 2026-12-03, about one every 3.6 days. The pin went 86
+# days unmoved, 2026-09-07 to 2026-12-02, and fell 17 releases behind; at 5 the clock would have
+# come due on 2026-09-28 and stayed due 65 days. The one clock that reads the network.
+template_after = 5
+# DAYS an inquiry ref may be in flight. UNTESTED. The clock sees only `rigpa/*` and `phase/*`
+# branches (`ma/*` is a standing position and excluded), and work here now runs on `claude/*`
+# branches it cannot see. The 36 `phase/*` pull requests merged before 2026-09-18 each did so
+# within 23 hours of opening, which does not say where 14 should sit.
+phases_after = 14
+# DAYS a node may go on citing a source from before the source's latest recorded version.
+# UNTESTED: no catalog entry records an `artifacts:` digest or a pinned `commit:` (0 of 173), so
+# the clock has no subject. 14 is upstream's documented example, not a measurement.
+superseded_after = 14
+# DAYS an open ask may stand after the pin it was asked at moves. UNTESTED: there is no
+# .yidam/tonpa.toml and no .yidam/asks/. 7 is upstream's documented example, not a measurement.
+asks_after = 7
+
+# Each decline names the decision record that argues it, by `id:` or file stem, and one naming
+# no record here is not honoured. Declined is not unset: the row still reports what it measures.
+[due.declined]
+# Until #213 builds an index once and decides whether one is kept. A clock on an index nobody
+# keeps would be permanently due.
+index = "five-clocks-declared-two-declined"
+# Until #223 decides whether there is a universe to declare. The clock reads held bytes, never a
+# URL, and the census gazetteer this corpus would cover against is catalogued by URL alone.
+coverage = "five-clocks-declared-two-declined"
