@@ -1,16 +1,19 @@
 id: upstream-findings
 summary: >-
-  Eight findings against the pinned yidam, of which five are now fixed upstream and three remain
-  open. Two defects in `yidam crates-index` found while writing the first crate — both closed by
-  template v0.3.0 — two gaps in the corpus format found while tagging every edge in the graph,
+  Eight findings against the pinned yidam. Six are fixed upstream and confirmed here; the other
+  two were last checked at template v0.5.0 and have not been re-checked since. Two defects in
+  `yidam crates-index` found while writing the first crate — both closed by template v0.3.0 —
+  two gaps in the corpus format found while tagging every edge in the graph,
   one in what genesis installs, found the first time CI ran on a remote, and one in what a
   vendored crate does to this repository's own formatting gate. Four were filed on 2026-09-04 as
-  goedelsoup/yidam#587 through #590 and three of those closed at template v0.4.0. What is still
-  open is #587, that an edge cannot carry a claim tag while the conventions call it a claim,
-  #647, that a REGEN block the CLI gates on `--check` reads git refs and so cannot be correct in
-  two checkouts of one commit at the same time — demonstrated on this repository's own `main` at
-  the v0.5.0 re-vendor, where it is red — and finding 8, unfiled, that the CI staleness report
-  warns on a file where it means a table.
+  goedelsoup/yidam#587 through #590 and three of those closed at template v0.4.0. #647, that a
+  REGEN block the CLI gates on `--check` read git refs and so could not be correct in two
+  checkouts of one commit at the same time, was fixed at cli/v0.12.0, and the CI step that worked
+  around it was removed on 2026-12-02 once the pin carried the fix. Recorded as open at v0.5.0
+  and not revisited at v0.17.0: #587, that an edge cannot carry a claim tag while the conventions
+  call it a claim — the tracker shows it closed on 2026-09-21, which is not the same as checked
+  here — and finding 8, unfiled, that the CI staleness report warns on a file where it means a
+  table.
 context: |
   Found on 2026-08-28 against the pinned yidam, 0.5.0 at commit 1162287 — the version this
   repository builds from `.yidam.toml`, and the newest the origin then had. Finding 5 was found
@@ -49,6 +52,13 @@ context: |
   being a reasoned hazard and became a red build. One new finding was found by the re-vendor
   itself, which is now the second time that has happened and the reason this file is opened on a
   re-vendor at all.
+
+  Revisited a fourth time on 2026-12-02, and for finding 7 only. The re-vendor to template
+  v0.17.0 (commit d36075c, cli/v0.27.0), 1,060 commits upstream, merged earlier the same day
+  without opening this file — the first re-vendor that did not. What brought it back was the workaround
+  rather than the finding: a CI step this record said was held in place by a test, at a pin where
+  the thing it worked around no longer exists. Findings 3 and 8 were not re-checked on this visit
+  and their sections below still describe template v0.5.0.
 
 decision: |
   **Finding 1 — `crates-index` misses `description` when the key is aligned. FIXED upstream in
@@ -472,6 +482,52 @@ decision: |
   re-running the job afterwards rather than assuming. Committing `0` while the branch survives
   would move the red from CI onto every developer machine, which is the deadlock this finding
   named and the reason it is about where a gated field may read from rather than about a count.
+
+  **Fixed at cli/v0.12.0, and the workaround is removed at template v0.17.0.** goedelsoup/yidam#647
+  closed on 2026-09-10, three days after the paragraphs above were written, and the fix is the
+  rule this finding asked for rather than a fourth refspec. Three upstream commits, all ancestors
+  of the pin: e2ae6658 takes `active phase(s)` out of the block `yidam status` renders and leaves
+  the counts in `status --format json` and `yidam phases`, which are reports and may depend on
+  the checkout; f016e7b0 makes `yidam regen` refuse in a shallow clone, because `genesis` had the
+  same defect along the depth axis and nobody had met it yet; e3f45b92 puts the contract under
+  test — a gated block must be a function of what every checkout of a commit has in common.
+
+  Checked against this repository rather than against the changelog. A clone was built in the
+  shape of a pull-request checkout with the fetch step gone: HEAD detached at `2dac1e2`, the
+  merge of the re-vendor; one ref, `origin/main`, at the commit before it; no local branch at
+  all. Under 0.27.0:
+
+      refs held                                   status --format json     regen --check
+      origin/main only                            0 active, 0 settled      current
+      + one unmerged and one merged phase ref     2 active, 0 settled      current
+      + a local main, behind                      1 active, 1 settled      current
+
+  The report moved twice and the gate did not move. `graph-check` and
+  `lint --commits --range origin/main..HEAD` passed in the first and last rows as well. That is
+  the experiment that turned this gate red at `1d33ce5` and at `14b0720`, run in both directions,
+  and it no longer has anything to turn.
+
+  **What was removed.** The `Fetch the branches the status block counts` step in the corpus job
+  — both halves, the all-heads fetch and the `git update-ref` that gave a detached checkout a
+  local `main` — the workflow comment that explained it, and
+  `ci_fetches_the_branches_the_status_block_counts` in `crates/publish/tests/gate.rs`, which
+  existed to stop exactly this removal and was right to until the pin moved.
+
+  **What stays is `fetch-depth: 0`, for a reason this finding did not know about.** A
+  `--depth 1` clone of the same commit was tried and `regen --check` refuses in it, naming the
+  cause. So the line the workflow once credited with fetching branches, and which this record
+  corrected to say it did not, is load-bearing after all — for history rather than for refs.
+  The workflow comment now says that.
+
+  **The middle row is worth keeping.** With no local `main`, a merged phase ref is counted as
+  active: the CLI still tests settlement against local `main`, which is what the removed
+  `update-ref` was compensating for. Nothing this repository gates reads that number, so it is
+  not a ninth finding. It is a thing to remember before anything in CI is made to read
+  `yidam phases` or the JSON report.
+
+  **The `regen/after-the-*-phase` habit has nothing left to repair.** The merge of the re-vendor
+  itself is the first instance: `regen --check` passed on `2dac1e2` with the merged branch still
+  on origin, where every phase merge before it left `main` red until a one-digit commit landed.
 
   **Finding 8 — the staleness report warns on a file where it means a table.** Found at the
   v0.5.0 re-vendor, by the re-vendor. Not filed.
