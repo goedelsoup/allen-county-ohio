@@ -994,13 +994,15 @@ decision: |
   After a run commits, it prints that "the paths above will read as deleted until you take
   them". The paths existed before the run and read as modified: `git status --short` shows
   `M` for the receipt and the changed feed, and nothing after the printed line is run.
-  [verified] — run. The `git restore` line names the outputs and the receipt and not the
+  [verified] — run. The word is right only for a path the commit adds: on the first run in
+  this repository the receipt was new and read `D`, staged, until the line was run.
+  [verified] — that run. The `git restore` line names the outputs and the receipt and not the
   REGEN-bearing files the commit also changed. [verified] — the trial's run printed six paths
   for a commit that changed the README too; the list is built from outputs and receipt only,
   read in `cmd/run/mod.rs`. So after running it `.yidam/corpus/README.md` would still differ
   from HEAD. [inference] — the restore was not run after that commit. **Not worked around.**
-  What upstream would need: "modified" where a path existed, and the refreshed files in the
-  restore line.
+  What upstream would need: "modified" where a path existed and "deleted" where the commit
+  added it, and the refreshed files in the restore line.
 
   **Finding 22 — the remedy `doctor` prints for an unshared notes ref does not clear its
   warning.** A defect. Not filed.

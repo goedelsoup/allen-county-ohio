@@ -159,8 +159,15 @@ decision: |
   **No other step is declared.** The reasons are under *Whether the rest follow*.
 
   **The first run here.** A run reads HEAD, so the first one in this repository can only
-  follow the commit that carries this record. Its outcome is added here by the commit after
-  the run.
+  follow the commit that carries this record. That commit is `cfc7724`, and the run against it
+  wrote `87bcf12`, "compute: publish-feeds — 6 files at cfc7724". All five feeds reproduced
+  byte for byte, so the commit holds one file, the receipt: 1,580 lines and 110,073 bytes, the
+  size the trial gave for these reads. The subject's "6 files" counts the five unchanged feeds,
+  which is finding 20. The run took 9.5 seconds. Before the printed `git restore` line the
+  receipt read as a staged deletion and nothing else differed; after it the tree was clean and
+  `yidam run --dry-run publish-feeds` reported the step fresh. [verified] — run, 2026-12-03.
+  This paragraph was added by the commit after the run. Decision records are not in the
+  step's `reads`, so adding it does not make the step stale.
 rationale: |
   **What the run buys.** One commit instead of two, a record of exactly which commit and which
   file hashes the feeds were derived from, and a quick skip when nothing they read has moved.
