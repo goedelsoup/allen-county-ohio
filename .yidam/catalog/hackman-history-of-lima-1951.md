@@ -5,7 +5,7 @@ description: >-
   February 1952 and prepared for the Allen County Anthony Wayne Parkway Committee. It is the first
   narrative account of this county in the corpus written after 1921, and it carries Lima's civic
   and industrial chronology from the commission charter of 1922 to the census of 1950.
-type: book
+type: document
 obtained: true
 retrieved: 2026-09-04
 location:

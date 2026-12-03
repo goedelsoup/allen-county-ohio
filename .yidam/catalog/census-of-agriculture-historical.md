@@ -4,7 +4,7 @@ description: >-
   The printed county tables of the United States Census of Agriculture, scanned. Two Ohio volumes
   reach into the ninety-two years this corpus could not see between 1910 and 2002, and each prints
   the census before it beside its own, so two volumes give four census years at county grain.
-type: publication
+type: document
 obtained: true
 retrieved: 2026-09-01
 ttl_days: 3650

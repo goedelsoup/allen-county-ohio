@@ -16,7 +16,9 @@ location:
       forty-seven data segments. The housing tables H3 occupancy, H4 tenure, H5 vacancy status and
       H14 tenure by race of householder are all in segment 44, at data fields 1, 4, 8 and 79.
   - kind: url
-    value: https://www2.census.gov/census_2010/04-Summary_File_1/Ohio/oh2010.sf1.zip#oh2010.sf1.prd.packinglist.txt
+    value: https://www2.census.gov/census_2010/04-Summary_File_1/Ohio/oh2010.sf1.zip
+    members:
+      - oh2010.sf1.prd.packinglist.txt
     description: >-
       The packing list inside the archive, which is the layout key: one line per table, giving the
       segment and the number of cells, in file order. Accumulating the cell counts within a segment

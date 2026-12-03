@@ -4,7 +4,7 @@ description: >-
   The operating agency's own list of its institutions. Almost all of it is loaded by JavaScript and
   invisible to a plain client; the one table that is in the served HTML is the list of closed
   facilities, and that is the table this corpus needed.
-type: reference
+type: other
 obtained: true
 retrieved: 2026-08-31
 ttl_days: 180

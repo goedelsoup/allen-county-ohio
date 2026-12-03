@@ -4,7 +4,7 @@ description: >-
   Ohio's codified statutes, as published by the Legislative Service Commission. The corpus uses it
   for the structure of county government — how many people hold an office, for how long, from what
   day, and what a holder must be.
-type: reference
+type: statute
 obtained: true
 retrieved: 2026-09-09
 ttl_days: 365

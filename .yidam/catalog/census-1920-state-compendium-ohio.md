@@ -5,7 +5,7 @@ description: >-
   reads. It carries county tables the abstracts do not: composition of the population by colour,
   race, nativity and sex for every Ohio county, country of birth of the foreign-born white for every
   county, and the same for every city of 10,000 or more.
-type: publication
+type: document
 obtained: true
 retrieved: 2026-09-01
 ttl_days: 3650

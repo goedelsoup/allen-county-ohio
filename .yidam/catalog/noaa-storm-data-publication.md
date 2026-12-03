@@ -7,7 +7,7 @@ description: >-
   under every county the storm crossed, it writes a paragraph about what the storm did, and it
   reports damage as a category on a nine-step ladder rather than as an amount. Scanned page images
   with no text layer, so nothing in it is searchable and nothing in it has an identifier.
-type: publication
+type: document
 obtained: true
 retrieved: 2026-09-06
 ttl_days: 3650

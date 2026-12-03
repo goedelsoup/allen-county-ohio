@@ -4,7 +4,7 @@ description: >-
   The full printed run of the United States Census of Agriculture, scanned county table by county
   table, on the National Agricultural Statistics Service's own host. Nine Ohio volumes read here
   fill every remaining gap in Allen County's farmland record between 1910 and 2002.
-type: publication
+type: document
 obtained: true
 retrieved: 2026-09-02
 ttl_days: 3650

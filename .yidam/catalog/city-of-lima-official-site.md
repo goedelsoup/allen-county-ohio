@@ -4,7 +4,7 @@ description: >-
   The municipal government's own site. It is the corpus's first source published by the city rather
   than about it, and the only one that names the city's departments, its appointed officers and the
   existence of its charter.
-type: website
+type: other
 obtained: true
 retrieved: 2026-09-01
 ttl_days: 180
