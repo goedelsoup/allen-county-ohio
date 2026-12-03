@@ -12,14 +12,6 @@ location:
   - kind: url
     value: https://hydro.nationalmap.gov/arcgis/rest/services/wbd/MapServer
     description: layers 1–8 are HUC 2, 4, 6, 8, 10, 12, 14 and 16; layer 0 is WBDLine
-used-by:
-  - ../corpus/measure/allen-county-watershed-boundaries-2026.yml
-  - ../corpus/natural-feature/auglaize-river.yml
-  - ../corpus/natural-feature/maumee-river-basin.yml
-  - ../corpus/natural-feature/ottawa-river.yml
-  - ../corpus/natural-feature/scioto-river-basin.yml
-  - ../corpus/place/auglaize-township.yml
-  - ../corpus/measure/allen-county-elevation-2026.yml
 ---
 
 Queried exactly like [TIGERweb](tigerweb-census2020.md) and for the same reason: a point or a

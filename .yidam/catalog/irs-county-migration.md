@@ -17,9 +17,6 @@ location:
       is the same for arrivals. Nineteen pairs exist, `0405` through `2223`; `0304` and `2324` return
       404. Nine columns in every vintage — two FIPS pairs, a state abbreviation, a name, returns,
       exemptions and aggregate AGI in thousands of dollars.
-used-by:
-  - ../corpus/measure/allen-county-migration-flows-2004-2023.yml
-  - ../corpus/measure/allen-county-migration-by-county-2004-2023.yml
 ---
 
 **The two files put their columns in opposite orders and neither says so in the header of the

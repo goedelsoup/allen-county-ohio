@@ -23,13 +23,6 @@ location:
       The upstream record, and unreachable. Every request returns a Cloudflare 403 interstitial,
       including for ids this corpus holds (N000093, L000039, Y000020). The `id.bioguide` field in the
       file above is the key that would open it if the host answered.
-used-by:
-  - ../corpus/measure/allen-county-in-congress-1831-1933.yml
-  - ../corpus/person/calvin-s-brice.yml
-  - ../corpus/person/samuel-s-yoder.yml
-  - ../corpus/person/benjamin-f-welty.yml
-  - ../corpus/person/mathias-h-nichols.yml
-  - ../corpus/person/charles-n-lamison.yml
 ---
 
 **What it is authority for, and what it is not.** It is authority for who sat, for which state, in

@@ -22,8 +22,6 @@ location:
       and States, from book page 2; 2, counties, from page 12, with Ohio's eighty-eight beginning
       at page 282; 3, standard metropolitan statistical areas, from page 432; 4, cities, from
       page 464.
-used-by:
-  - ../corpus/measure/allen-county-presidential-vote-1960-1964.yml
 ---
 
 **The three items, and what they are not.** Items 13, 14 and 15 are *total vote cast for

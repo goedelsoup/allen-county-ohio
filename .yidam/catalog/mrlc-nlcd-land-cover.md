@@ -44,9 +44,6 @@ location:
       The county boundary in the same projection, which is what turns a rectangle into a county.
       Rasterised onto the coverage's own grid it burns 1,170,809 pixels — 260,382 acres, the
       Census Bureau's own land-plus-water figure for Allen County to the acre.
-used-by:
-  - ../corpus/measure/allen-county-land-cover-2001-2021.yml
-  - ../corpus/measure/allen-county-developed-land-2001-2021.yml
 ---
 
 **The producer of the corpus's existing land-cover figures says to use this one instead.** The

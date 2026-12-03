@@ -26,9 +26,6 @@ location:
     description: >-
       The index of reporters. Federal Supplement is `f-supp`; the whole of the American case
       reporters is here under similar names.
-used-by:
-  - ../corpus/event/davis-v-watkins.yml
-  - ../corpus/measure/lima-state-hospital-in-the-reports-1920-2021.yml
 ---
 
 **Three opinions in one case, one docket, one judge, six years.** *Davis v. Watkins*,

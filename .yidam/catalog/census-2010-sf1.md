@@ -26,9 +26,6 @@ location:
     description: >-
       The technical documentation, 6-1 through 7-9 of which carry the table shells, the geographic
       header layout and the chapter on how the 2010 census protected what it published.
-used-by:
-  - ../corpus/measure/allen-county-vacancy-status-2010-2020.yml
-  - ../corpus/measure/allen-county-tenure-2010-2020.yml
 ---
 
 **Its geographic header is fixed-width and its data are comma-separated, in the same archive.**

@@ -41,27 +41,6 @@ location:
       `EVENT_ID` with a `LOCATION_INDEX`, a range and azimuth from a named place, and a latitude and
       longitude. Fetched for 1972 and for every year 1996 through 2026 — the whole of its non-empty
       run — and joined to this county's rows. What that found is below.
-used-by:
-  - ../corpus/measure/the-four-files-that-can-see-a-flood.yml
-  - ../corpus/event/the-flood-of-27-february-1997.yml
-  - ../corpus/event/the-flood-of-14-april-1979.yml
-  - ../corpus/measure/the-flood-studys-flood-history.yml
-  - ../corpus/measure/the-twenty-wettest-days-against-the-river.yml
-  - ../corpus/event/the-flood-of-13-14-june-1981.yml
-  - ../corpus/event/the-flash-flood-at-cairo-28-may-2014.yml
-  - ../corpus/event/the-flood-at-bluffton-26-april-2019.yml
-  - ../corpus/event/the-flood-of-16-june-2015.yml
-  - ../corpus/event/the-flood-of-22-august-2007.yml
-  - ../corpus/event/the-flood-of-28-february-2011.yml
-  - ../corpus/event/the-tornado-of-11-april-1965.yml
-  - ../corpus/event/the-tornado-of-19-july-1950.yml
-  - ../corpus/event/the-tornadoes-of-april-1965.yml
-  - ../corpus/event/the-windstorm-of-22-june-2006.yml
-  - ../corpus/measure/allen-county-disaster-declarations-1965-2020.yml
-  - ../corpus/measure/allen-county-storm-events-1950-2026.yml
-  - ../corpus/measure/allen-county-tornadoes-1950-2026.yml
-  - ../corpus/measure/ohio-tornadoes-of-11-april-1965.yml
-  - ../corpus/office/allen-county-sheriff.yml
 ---
 
 **What a row is.** An event, not an episode and not a storm. One thunderstorm crossing this county

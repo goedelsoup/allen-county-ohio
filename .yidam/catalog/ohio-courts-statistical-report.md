@@ -28,9 +28,6 @@ location:
       *2020 Ohio Courts Statistical Summary*, 68 pages. The 2018, 2019 and 2020 releases are
       summaries: charts, maps and statewide totals, with **no county tables at all**. The detailed
       report stops at 2017.
-used-by:
-  - ../corpus/measure/allen-county-court-caseloads-2007-2017.yml
-  - ../corpus/measure/allen-county-foreclosures-and-evictions-2007-2017.yml
 ---
 
 **It is the courts reporting on themselves, on a form the Supreme Court writes.** Rule 37 of the

@@ -34,11 +34,6 @@ location:
       one eligible who has sat on that board within the year previous. Terms were seven years and
       became four for anyone appointed on or after 30 September 2025, by House Bill 96 of the 136th
       General Assembly. All three of this county's libraries report this legal basis.
-used-by:
-  - ../corpus/measure/allen-county-libraries-2024.yml
-  - ../corpus/organization/lima-public-library.yml
-  - ../corpus/organization/bluffton-public-library.yml
-  - ../corpus/organization/delphos-public-library.yml
 ---
 
 **Every Allen County figure taken from this file is reported rather than imputed.** The public-use

@@ -23,8 +23,6 @@ location:
       `PERMIT_ISSUED_DATE`, `COMP_DATE`, `PLUG_DATE`, `TOTAL_DEPTH` and a different status
       vocabulary. It has no county column; `API_NO LIKE '34003%'` is the filter, and it returns
       4,834 rows.
-used-by:
-  - ../corpus/measure/allen-county-oil-and-gas-wells-2026.yml
 ---
 
 **The two services disagree about the status of three wells in five.** Of the 4,831 wells in both,

@@ -21,8 +21,6 @@ location:
     description: >-
       Fiscal 2023, the latest final year, 122 columns. Twelve Allen County rows; the county's whole
       run is 2011 through 2023 and holds 10 to 14 rows a year.
-used-by:
-  - ../corpus/measure/allen-county-nursing-home-days-2011-2023.yml
 ---
 
 **The days are sound and the beds are not.** `Total Days Total` — resident days, split into Title

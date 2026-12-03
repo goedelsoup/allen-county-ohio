@@ -24,9 +24,6 @@ location:
       variable its module, its data year, its label, its universe and **the agency it was taken
       from**. Without it the file is six thousand unlabelled integers; with it, every figure carries
       a publisher that is not HRSA.
-used-by:
-  - ../corpus/measure/allen-county-health-workforce-2023.yml
-  - ../corpus/measure/allen-county-shortage-designations-1985-2026.yml
 ---
 
 **Nothing in it is HRSA's own count, and the documentation says so column by column.** Physicians

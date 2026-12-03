@@ -48,8 +48,6 @@ location:
       *Annual Report* for 1910/11, 1,110 images. "TABLE GIVING VOTE FOR GOVERNOR, 1910, AND
       PRESIDENT, 1908, WITH TOTAL VOTE AND GAINS OR LOSSES IN EACH COUNTY" is book page 337 =
       leaf n342, and it is the only place read here that prints a total vote beside the 1908 figures.
-used-by:
-  - ../corpus/measure/allen-county-presidential-vote-1888-1908.yml
 ---
 
 **Why this was not found before, and what the corpus had wrong.**

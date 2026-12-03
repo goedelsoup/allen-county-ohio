@@ -22,9 +22,6 @@ location:
       The item record that points at the zip. The download URL is not linked from any ODNR services
       directory this corpus could reach — `gis.ohiodnr.gov/arcgis/rest/services` lists sixteen
       folders and one map service, none of them this — so the item record is how the file is found.
-used-by:
-  - ../corpus/natural-feature/great-black-swamp.yml
-  - ../corpus/measure/allen-county-original-vegetation.yml
 ---
 
 **The legend is inside the shapefile and nowhere else in it.** The attribute table carries

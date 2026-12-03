@@ -23,8 +23,6 @@ location:
       Incidence for the same geography, 2018–2022, on a different window from mortality and with an
       extra `stage=` parameter. Its table carries a state row and **no national row**, so a county
       can be set against Ohio here and against the United States only on the mortality side.
-used-by:
-  - ../corpus/measure/allen-county-cancer-2018-2023.yml
 ---
 
 **The site codes are not guessable and not documented in the response.** `001` is all sites, `047`

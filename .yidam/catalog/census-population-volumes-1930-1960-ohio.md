@@ -43,9 +43,6 @@ location:
       counties, Allen second. Book page = PDF page + 43. The chapter files are named with an
       underscore, which is why the pattern that works for every other state's part returns 404 here;
       the standalone `37749282v1p37.pdf` at the same path is a nine-page cover.
-used-by:
-  - ../corpus/measure/allen-county-population-by-race-1930-1960.yml
-  - ../corpus/measure/allen-county-foreign-born-1930-1950.yml
 ---
 
 **Three of the four have no text layer at all and every figure here was read off a page image.**

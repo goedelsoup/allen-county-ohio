@@ -12,13 +12,6 @@ location:
   - kind: url
     value: https://redistricting.lls.edu/state/ohio/
     description: Ohio's adopted maps, with dates and the bodies that adopted them
-used-by:
-  - ../corpus/division/ohio-house-district-4-2020.yml
-  - ../corpus/division/ohio-house-district-78-2023.yml
-  - ../corpus/division/ohio-senate-district-12-2023.yml
-  - ../corpus/office/representative-in-congress-for-ohios-4th-district.yml
-  - ../corpus/question/allen-county-current-congressional-district.yml
-  - ../corpus/tenure/congress-2025-james-d-jordan.yml
 ---
 
 **It supplies the vintage the roster leaves out**, and the vintage turns out to be the whole

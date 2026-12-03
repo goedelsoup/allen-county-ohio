@@ -37,12 +37,6 @@ location:
       The summary tables that count issues by county and type rather than reporting votes. They are
       the only check on whether a parse of the detail reports found everything, and they are the
       only record of the May 2013 primary, whose detail reports are not archived.
-used-by:
-  - ../corpus/measure/allen-county-ballot-questions-2003-2012.yml
-  - ../corpus/measure/allen-county-local-option-elections-2003-2012.yml
-  - ../corpus/question/what-happened-to-the-village-of-fort-shawnee.yml
-  - ../corpus/jurisdiction/village-of-fort-shawnee.yml
-  - ../corpus/event/fort-shawnee-declared-in-fiscal-emergency-2010.yml
 ---
 
 **A question is filed under one county and its votes are all the counties'.** The header on every

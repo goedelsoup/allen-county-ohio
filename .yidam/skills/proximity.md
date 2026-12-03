@@ -19,7 +19,7 @@ cargo run --manifest-path crates/Cargo.toml --bin proximity -- 40.7085,-84.1280 
 ```
 
 Implemented by [`crates/proximity`](../../crates/proximity/). Calls `haversine_km` from the
-vendored [`geodesics`](../.vendor/prelude/domains/geodesics/) domain — the only prelude domain
+vendored [`geodesics`](../.vendor/domains/geodesics/) domain — the only yidam domain
 this repository vendored, and the reason it was vendored. **Do not reimplement the formula**;
 it is pinned across Rust, TypeScript and Python by shared parity fixtures.
 

@@ -26,8 +26,6 @@ location:
       `documentst.ecosphere.fws.gov`, answers 403 to an automated client. Not a gate — the map
       service above serves the identical data without challenge — but recorded because the route
       the documentation names is not the route that works.
-used-by:
-  - ../corpus/measure/allen-county-wetlands-2026.yml
 ---
 
 **The classification is the source, not the acreage.** A polygon's `ATTRIBUTE` is a Cowardin code:

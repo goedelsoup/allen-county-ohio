@@ -30,9 +30,6 @@ location:
     value: https://redistricting.ohio.gov/api/committee/districtmaps/
     description: >-
       The same shape for maps submitted to the legislative committees rather than the commission.
-used-by:
-  - ../corpus/division/ohio-congressional-district-4-2025.yml
-  - ../corpus/question/allen-county-current-congressional-district.yml
 ---
 
 **Every path on this host answers 200 with the same 2,462 bytes.** `robots.txt`, `sitemap.xml`,

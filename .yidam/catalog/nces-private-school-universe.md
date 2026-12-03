@@ -30,9 +30,6 @@ location:
       The index of editions. It lists five public-use files back to 2013–14 and nothing after
       2021–22; `pss2223` and `pss2324` both return 404, so this survey's latest word on Allen
       County is four years old.
-used-by:
-  - ../corpus/measure/allen-county-private-schools-2013-2021.yml
-  - ../corpus/question/why-one-child-in-five-is-not-in-these-districts.yml
 ---
 
 **It is a universe survey and not a sample, which is a different promise from the one this corpus

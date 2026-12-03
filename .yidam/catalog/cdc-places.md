@@ -23,8 +23,6 @@ location:
     description: >-
       Place file, for the City of Lima, GEOID 3943554. The same 80 rows, on a total population of
       35,579 — which is the corpus's own 2020 census figure for the city, unrounded.
-used-by:
-  - ../corpus/measure/allen-county-health-2023.yml
 ---
 
 **It says what it is, in the dataset's own description**, and the corpus takes the caution as

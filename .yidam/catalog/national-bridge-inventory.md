@@ -23,12 +23,6 @@ location:
       and the editions for 1995, 1998, 2001, 2004, 2007, 2010, 2013, 2016, 2019 and 2022 are now
       read as well, which makes this the first source in the catalog held as a series of editions
       rather than as a snapshot.
-used-by:
-  - ../corpus/measure/allen-county-bridge-crossings-2025.yml
-  - ../corpus/measure/allen-county-bridges-2025.yml
-  - ../corpus/measure/allen-county-national-register.yml
-  - ../corpus/site/hay-road-bridge.yml
-  - ../corpus/measure/allen-county-bridge-condition-1992-2025.yml
 ---
 
 **What it is.** A federal register of highway bridges, compiled from state inspection returns under

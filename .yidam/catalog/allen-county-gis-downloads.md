@@ -12,33 +12,6 @@ location:
   - kind: url
     value: https://gis.allencountyohio.com/GIS/downloads.html
     description: Index page — 15 downloads. Only Political_Subdivisions.zip and Addresses_ft.zip were retrieved; see the access-terms decision.
-used-by:
-  - ../corpus/division/voting-district-lima-1a-2020.yml
-  - ../corpus/jurisdiction/amanda-township.yml
-  - ../corpus/jurisdiction/american-township.yml
-  - ../corpus/jurisdiction/auglaize-township.yml
-  - ../corpus/jurisdiction/bath-township.yml
-  - ../corpus/jurisdiction/jackson-township.yml
-  - ../corpus/jurisdiction/marion-township.yml
-  - ../corpus/jurisdiction/monroe-township.yml
-  - ../corpus/jurisdiction/perry-township.yml
-  - ../corpus/jurisdiction/richland-township.yml
-  - ../corpus/jurisdiction/shawnee-township.yml
-  - ../corpus/jurisdiction/spencer-township.yml
-  - ../corpus/jurisdiction/sugar-creek-township.yml
-  - ../corpus/jurisdiction/village-of-cairo.yml
-  - ../corpus/jurisdiction/village-of-lafayette.yml
-  - ../corpus/organization/bluffton-hospital.yml
-  - ../corpus/organization/bluffton-university.yml
-  - ../corpus/organization/institute-for-orthopaedic-surgery.yml
-  - ../corpus/place/american-township.yml
-  - ../corpus/place/shawnee-township.yml
-  - ../corpus/question/who-lives-in-the-county-without-housing.yml
-  - ../corpus/site/allen-correctional-institution.yml
-  - ../corpus/site/allen-county-courthouse.yml
-  - ../corpus/site/ford-lima-engine-plant.yml
-  - ../corpus/site/lima-army-tank-plant.yml
-  - ../corpus/site/lima-refinery.yml
 ---
 
 **Read [the access-terms decision](../decisions/auditor-parcels-access-terms.yml) before using

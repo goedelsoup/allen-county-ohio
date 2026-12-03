@@ -36,21 +36,6 @@ location:
       The data dictionary as data. `$filter=openFemaDataSet eq 'NfipClaims'` returns all 84 field
       descriptions, and it is the only place the numeric code lists are written down — the cause of
       damage, the occupancy type, and what each letter of a flood zone means.
-used-by:
-  - ../corpus/event/the-flood-of-5-7-february-2008.yml
-  - ../corpus/event/the-flood-of-8-11-march-2009.yml
-  - ../corpus/event/the-flood-of-13-15-july-1992.yml
-  - ../corpus/measure/the-largest-river-days-in-a-hundred-years.yml
-  - ../corpus/measure/the-four-files-that-can-see-a-flood.yml
-  - ../corpus/event/the-flood-of-27-february-1997.yml
-  - ../corpus/event/the-flood-of-17-may-2019.yml
-  - ../corpus/event/the-flood-of-14-april-1979.yml
-  - ../corpus/measure/the-flood-studys-flood-history.yml
-  - ../corpus/event/the-flood-of-14-march-1978.yml
-  - ../corpus/measure/the-twenty-wettest-days-against-the-river.yml
-  - ../corpus/event/the-flood-of-13-14-june-1981.yml
-  - ../corpus/measure/allen-county-flood-insurance-1978-2023.yml
-  - ../corpus/measure/allen-county-flood-hazard-2026.yml
 ---
 
 **It carries a coordinate for every damaged house, and this corpus does not publish one.** Each

@@ -46,18 +46,6 @@ location:
     description: >-
       Residence of first-time students, by state. `EFCSTATE` 99 is the total and 39 is Ohio; 58 is
       a sub-total line and not a state, which is easy to read as one.
-used-by:
-  - ../corpus/measure/allen-county-college-enrollment-2010-2023.yml
-  - ../corpus/measure/allen-county-group-quarters-2020.yml
-  - ../corpus/measure/allen-county-higher-education-2023.yml
-  - ../corpus/organization/apollo-career-center.yml
-  - ../corpus/organization/bluffton-university.yml
-  - ../corpus/organization/james-a-rhodes-state-college.yml
-  - ../corpus/organization/ohio-state-beauty-academy.yml
-  - ../corpus/organization/ohio-state-university-at-lima.yml
-  - ../corpus/organization/university-of-northwestern-ohio.yml
-  - ../corpus/place/bath-township.yml
-  - ../corpus/question/who-lives-in-the-county-without-housing.yml
 ---
 
 **What it is.** A collection of about a dozen annual surveys that every institution participating in

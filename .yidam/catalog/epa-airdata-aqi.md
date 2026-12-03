@@ -17,8 +17,6 @@ location:
       the country in each. Allen County, Ohio has a row in all forty-five. The columns read here
       are `Days with AQI`, `Good Days`, `Moderate Days`, the four unhealthy columns, `90th
       Percentile AQI`, `Median AQI`, `Max AQI` and the `Days <pollutant>` columns.
-used-by:
-  - ../corpus/measure/allen-county-air-quality-1980-2024.yml
 ---
 
 **The denominator is the number of days a monitor reported, and it changes.** Allen County has 31

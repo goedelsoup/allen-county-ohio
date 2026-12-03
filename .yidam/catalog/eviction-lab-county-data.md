@@ -27,8 +27,6 @@ location:
     description: >-
       The third series, built from a commercial records vendor rather than from the courts, 21,232
       rows. It is the lowest of the three in every year this county appears in all of them.
-used-by:
-  - ../corpus/measure/allen-county-evictions-2001-2018.yml
 ---
 
 **Three files from one project give three counts of one thing and never agree.** For the thirteen

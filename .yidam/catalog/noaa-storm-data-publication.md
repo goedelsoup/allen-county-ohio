@@ -27,11 +27,6 @@ location:
       index, no OCR and no per-storm identifier: a citation into this source is a volume, a page and
       a place name. The files are image-only — `pdftotext` returns nothing — so they must be
       rendered and read.
-used-by:
-  - ../corpus/event/the-tornado-of-11-april-1965.yml
-  - ../corpus/event/the-tornadoes-of-april-1965.yml
-  - ../corpus/measure/allen-county-tornadoes-1950-2026.yml
-  - ../corpus/measure/ohio-tornadoes-of-11-april-1965.yml
 ---
 
 **Its damage column is a category and not an amount.** The footnote at the end of every table reads:

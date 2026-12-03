@@ -30,8 +30,6 @@ location:
       The Census Bureau's delineation of every metropolitan and micropolitan area, and the file
       that establishes the identity this entry rests on. CBSA 30620 has exactly one row: Allen
       County, Ohio, `Central`.
-used-by:
-  - ../corpus/measure/allen-county-occupations-2014-2024.yml
 ---
 
 **The Lima metropolitan area is one county, and that is a fact about this corpus's reach.** Most

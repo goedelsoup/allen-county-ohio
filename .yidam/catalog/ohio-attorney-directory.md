@@ -32,25 +32,6 @@ location:
       The compiled templates, which carry the status definitions and the address disclaimer. They
       are not reachable from the rendered page without opening a panel, and they are the only
       documentation of what the fields mean.
-used-by:
-  - ../corpus/measure/allen-county-attorney-register-2026.yml
-  - ../corpus/person/anthony-layton-geiger.yml
-  - ../corpus/person/destiny-rae-caldwell.yml
-  - ../corpus/person/james-d-jordan.yml
-  - ../corpus/person/jeffrey-l-reed.yml
-  - ../corpus/person/john-r-willamowski.yml
-  - ../corpus/person/john-richard-payne.yml
-  - ../corpus/person/juergen-a-waldick.yml
-  - ../corpus/person/mark-c-miller.yml
-  - ../corpus/person/matt-c-staley.yml
-  - ../corpus/person/matthew-c-huffman.yml
-  - ../corpus/person/susan-manchester.yml
-  - ../corpus/person/tammie-k-hursh.yml
-  - ../corpus/person/terri-lynn-kohlrieser.yml
-  - ../corpus/person/todd-e-kohlrieser.yml
-  - ../corpus/person/william-r-zimmerman.yml
-  - ../corpus/place/bluffton.yml
-  - ../corpus/place/delphos.yml
 ---
 
 **The county field is a business address, and the source says so.** Its own disclaimer reads: "The

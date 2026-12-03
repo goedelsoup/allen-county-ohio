@@ -27,9 +27,6 @@ location:
       The March 2026 codebook, and the only place the definitions are written down — what a jail
       population is measured on, why the pretrial count is not directly comparable to it, and that
       the prison figures are counted by county of commitment.
-used-by:
-  - ../corpus/measure/allen-county-jail-1970-2023.yml
-  - ../corpus/measure/allen-county-in-state-prison-1983-2019.yml
 ---
 
 **Its two families of numbers are about two different populations, and the county line means

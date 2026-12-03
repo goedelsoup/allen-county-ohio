@@ -11,49 +11,6 @@ location:
   - kind: url
     value: https://www2.census.gov/geo/docs/maps-data/data/baf2020/BlockAssign_ST39_OH.zip
     description: Ohio — CD, SLDL, SLDU, SDUNI, VTD and INCPLACE_CDP assignment files
-used-by:
-  - ../corpus/division/ohio-congressional-district-4-2020.yml
-  - ../corpus/division/ohio-house-district-4-2020.yml
-  - ../corpus/division/ohio-senate-district-12-2020.yml
-  - ../corpus/division/voting-district-lima-1a-2020.yml
-  - ../corpus/jurisdiction/allen-east-local-school-district.yml
-  - ../corpus/jurisdiction/bath-local-school-district.yml
-  - ../corpus/jurisdiction/bluffton-exempted-village-school-district.yml
-  - ../corpus/jurisdiction/city-of-delphos.yml
-  - ../corpus/jurisdiction/columbus-grove-local-school-district.yml
-  - ../corpus/jurisdiction/delphos-city-school-district.yml
-  - ../corpus/jurisdiction/elida-local-school-district.yml
-  - ../corpus/jurisdiction/lima-city-school-district.yml
-  - ../corpus/jurisdiction/pandora-gilboa-local-school-district.yml
-  - ../corpus/jurisdiction/perry-local-school-district.yml
-  - ../corpus/jurisdiction/shawnee-local-school-district.yml
-  - ../corpus/jurisdiction/spencerville-local-school-district.yml
-  - ../corpus/jurisdiction/village-of-beaverdam.yml
-  - ../corpus/jurisdiction/village-of-cairo.yml
-  - ../corpus/jurisdiction/village-of-elida.yml
-  - ../corpus/jurisdiction/village-of-harrod.yml
-  - ../corpus/jurisdiction/village-of-lafayette.yml
-  - ../corpus/jurisdiction/village-of-spencerville.yml
-  - ../corpus/jurisdiction/waynesfield-goshen-local-school-district.yml
-  - ../corpus/measure/allen-county-home-lending-2023.yml
-  - ../corpus/measure/allen-county-population-2020-census.yml
-  - ../corpus/measure/allen-county-voting-districts-2020.yml
-  - ../corpus/measure/lima-population-2020-census.yml
-  - ../corpus/organization/bluffton-university.yml
-  - ../corpus/place/amanda-township.yml
-  - ../corpus/place/auglaize-township.yml
-  - ../corpus/place/beaverdam.yml
-  - ../corpus/place/cairo.yml
-  - ../corpus/place/fort-shawnee.yml
-  - ../corpus/place/gomer.yml
-  - ../corpus/place/harrod.yml
-  - ../corpus/place/lafayette.yml
-  - ../corpus/place/lima.yml
-  - ../corpus/place/monroe-township.yml
-  - ../corpus/place/sugar-creek-township.yml
-  - ../corpus/place/westminster.yml
-  - ../corpus/question/allen-county-current-congressional-district.yml
-  - ../corpus/measure/allen-county-house-prices-by-tract-1986-2025.yml
 ---
 
 Pipe-delimited files, one row per census block, mapping a 15-digit block GEOID to a district

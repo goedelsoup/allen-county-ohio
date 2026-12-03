@@ -17,8 +17,6 @@ location:
       2000-01-31 to 2026-07-31 with no missing month. The filename is the specification: `uc` all
       homes, `sfrcondo` single-family and condominium together, `tier_0.33_0.67` the middle third
       of the value distribution, `sm` smoothed, `sa` seasonally adjusted.
-used-by:
-  - ../corpus/measure/allen-county-house-prices-1975-2025.yml
 ---
 
 **What one number is.** The typical value of a home in the 33rd to 67th percentile of the local

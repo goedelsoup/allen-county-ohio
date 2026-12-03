@@ -33,10 +33,6 @@ location:
       Where this lived. It answers HTTP 404 to every client, as does every path under it; the
       agency's later home at `dew.ohio.gov` does not resolve at all. Every file here was read from
       the Internet Archive, at the timestamps recorded in the nodes' method blocks.
-used-by:
-  - ../corpus/measure/allen-county-layoff-notices-1996-2017.yml
-  - ../corpus/measure/allen-county-layoff-notice-intervals-1996-2017.yml
-  - ../corpus/measure/allen-county-unions-in-layoff-notices-1996-2017.yml
 ---
 
 **What the Act requires and what the register records.** The Worker Adjustment and Retraining

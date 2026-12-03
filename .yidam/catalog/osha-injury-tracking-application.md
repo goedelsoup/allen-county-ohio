@@ -27,8 +27,6 @@ location:
     description: >-
       Calendar 2024, 23.9 MB zipped, 398,620 rows, the last complete year. The 2025 release is a
       bare 84.6 MB CSV covering filings through 15 March 2026 and is therefore partial.
-used-by:
-  - ../corpus/measure/allen-county-workplace-injuries-2016-2024.yml
 ---
 
 **What a row is.** One establishment's Form 300A summary for one calendar year: its name, its

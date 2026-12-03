@@ -26,8 +26,6 @@ location:
     description: >-
       The lookup that says which sequence a table is in, where in that sequence it starts, and how
       many cells it occupies. Without it the data files are unreadable.
-used-by:
-  - ../corpus/measure/allen-county-educational-attainment-2009-2023.yml
 ---
 
 **Three files are needed to read one number.** The data file carries no geography and no variable

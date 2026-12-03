@@ -17,11 +17,6 @@ location:
       of the captions is largely noise; the running prose is legible and is what is read here.
       Part One covers 1670 to 1820 and is regional narrative available elsewhere; the value is the
       unnumbered later sections, from the oil strike to 1951.
-used-by:
-  - ../corpus/event/lima-returns-to-mayor-and-council-1933.yml
-  - ../corpus/event/the-buses-replace-the-streetcars-1938.yml
-  - ../corpus/event/lima-adopts-commission-government-1922.yml
-  - ../corpus/measure/lima-street-railway-1878-1921.yml
 ---
 
 **It is thirty years newer than the newest narrative source this corpus held.** Ninety-seven

@@ -41,9 +41,6 @@ location:
     description: >-
       2010, CPH-1-37. 31 MB, 613 pages, born digital. **Table 3, Race and Hispanic or Latino Origin:
       2010**, whose Allen County row is extracted line 12955.
-used-by:
-  - ../corpus/measure/allen-county-population-by-race-1970-2020.yml
-  - ../corpus/measure/allen-county-households-1970-2023.yml
 ---
 
 **What it is.** The general-characteristics volume is the second book of every decennial census —

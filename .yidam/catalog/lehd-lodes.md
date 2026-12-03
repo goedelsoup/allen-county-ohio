@@ -25,8 +25,6 @@ location:
     description: >-
       The technical document. `LODESTechDoc8.2.pdf` returns 404 and serves a 32 KB error page that
       `curl` will happily write to disk; 8.1 is the one that exists.
-used-by:
-  - ../corpus/measure/allen-county-commuting-2022.yml
 ---
 
 **It is disclosure-protected and says so on its first page:**

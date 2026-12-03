@@ -15,9 +15,6 @@ location:
     description: >-
       Final Report, Division of Surface Water, 6 November 2013. 4.5 MB, text layer present,
       about 5,400 lines under `pdftotext -layout`. The field survey it reports is 2010.
-used-by:
-  - ../corpus/measure/allen-county-dams-2026.yml
-  - ../corpus/natural-feature/hog-creek.yml
 ---
 
 ## The passage the corpus took

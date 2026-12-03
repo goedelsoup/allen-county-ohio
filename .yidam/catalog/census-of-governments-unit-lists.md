@@ -24,9 +24,6 @@ location:
     description: >-
       11.5 MB. Adds `IS_ACTIVE`, which is the field that would have said outright what the 2012
       and 2017 files say only by a name's presence and absence.
-used-by:
-  - ../corpus/place/fort-shawnee.yml
-  - ../corpus/question/what-happened-to-the-village-of-fort-shawnee.yml
 ---
 
 **Why a corpus about ground wants a list of governments.** Everything else this corpus holds about

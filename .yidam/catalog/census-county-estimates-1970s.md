@@ -11,12 +11,6 @@ location:
   - kind: url
     value: https://www2.census.gov/programs-surveys/popest/tables/1900-1980/counties/totals/e7079co.txt
     description: fixed-width text, all US counties
-used-by:
-  - ../corpus/measure/allen-county-population-1940-1990.yml
-  - ../corpus/measure/allen-county-population-1970.yml
-  - ../corpus/period/depopulation.yml
-  - ../corpus/place/allen-county.yml
-  - ../corpus/question/pre-1970-population-series.yml
 ---
 
 Issued April 1982 by the Population Estimates and Population Distribution Branches. The

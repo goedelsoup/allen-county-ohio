@@ -29,18 +29,6 @@ location:
       `href`: the download is `__doPostBack('lbReport','')` against the same URL, which returns
       `application/pdf` with the filename in `Content-Disposition`. This one is the Village of Fort
       Shawnee's fiscal emergency declaration, 11 pages.
-used-by:
-  - ../corpus/measure/allen-county-audits-1999-2026.yml
-  - ../corpus/measure/allen-county-findings-for-recovery-1999-2026.yml
-  - ../corpus/measure/city-of-lima-debt-2022.yml
-  - ../corpus/measure/allen-county-in-the-federal-finance-file-2022.yml
-  - ../corpus/measure/allen-county-local-government-finance-2022.yml
-  - ../corpus/measure/allen-county-local-government-debt-2017-2022.yml
-  - ../corpus/event/fort-shawnee-declared-in-fiscal-emergency-2010.yml
-  - ../corpus/measure/allen-county-governments-and-their-employees-2022.yml
-  - ../corpus/jurisdiction/lima-municipal-court.yml
-  - ../corpus/jurisdiction/village-of-fort-shawnee.yml
-  - ../corpus/question/what-happened-to-the-village-of-fort-shawnee.yml
 ---
 
 **Every report PDF is AES-encrypted, and a naive reader gets nothing rather than an error.** The

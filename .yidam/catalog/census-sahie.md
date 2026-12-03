@@ -27,9 +27,6 @@ location:
     value: https://www.census.gov/programs-surveys/sahie/technical-documentation/model-input-data.html
     description: >-
       The list of what goes into the model. It is the reason this entry exists in the shape it does.
-used-by:
-  - ../corpus/measure/allen-county-health-insurance-2008-2024.yml
-  - ../corpus/measure/allen-county-coverage-types-2023.yml
 ---
 
 **The Bureau publishes what the model was told, and the list decides what the file may be used

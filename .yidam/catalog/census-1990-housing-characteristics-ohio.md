@@ -21,10 +21,6 @@ location:
       *Detailed Housing Characteristics: Ohio*, 11.1 MB, 56,857 lines. Table 1 is the summary by
       county; Allen County is at extracted line 1207 and Lima at 1587. Table 102 is the percent of
       each answer that was allocated rather than reported.
-used-by:
-  - ../corpus/measure/allen-county-housing-1990.yml
-  - ../corpus/measure/allen-county-housing-age-2023.yml
-  - ../corpus/measure/allen-county-tenure-2010-2020.yml
 ---
 
 **The two volumes are one design.** CH-1 is the complete count and CH-2 the sample; both print a

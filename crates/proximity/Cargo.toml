@@ -20,7 +20,7 @@ path = "src/main.rs"
 [dev-dependencies]
 # The corpus test reproduces a hand computation from genesis and must use the same haversine
 # the calculator does, not a second one written for the test.
-yidam-domain-geodesics = { path = "../../.yidam/.vendor/prelude/domains/geodesics/rust" }
+yidam-domain-geodesics = { path = "../../.yidam/.vendor/domains/geodesics/rust" }
 
 [dependencies]
 serde = { workspace = true }
@@ -29,4 +29,4 @@ serde_yaml = { workspace = true }
 # read-only and this is the reason it was vendored at all: the haversine here is pinned
 # across Rust, TypeScript and Python by shared parity fixtures, so reimplementing it would
 # silently unpin this repository from the other two.
-yidam-domain-geodesics = { path = "../../.yidam/.vendor/prelude/domains/geodesics/rust" }
+yidam-domain-geodesics = { path = "../../.yidam/.vendor/domains/geodesics/rust" }

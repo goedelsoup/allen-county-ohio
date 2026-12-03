@@ -22,10 +22,6 @@ location:
       Monthly offenses and clearances for one agency, with Ohio and United States rates alongside.
       Dates are `MM-YYYY` and the service rejects anything else. `violent-crime` and
       `property-crime` are the two summaries read here.
-used-by:
-  - ../corpus/measure/allen-county-law-enforcement-agencies-2026.yml
-  - ../corpus/measure/allen-county-sheriff-offenses-2015-2024.yml
-  - ../corpus/measure/lima-crime-2015-2024.yml
 ---
 
 **Access, and the limit that shaped what this corpus holds.** The API is served through api.data.gov

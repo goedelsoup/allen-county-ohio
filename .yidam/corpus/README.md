@@ -21,732 +21,732 @@ Fields per node: filename, title, kind (concept/relation/artifact/question/hypot
                  outgoing link count, incoming link count, line count, last commit date.
 Sorted by: kind, then alphabetically.
 -->
-| Instance | Class | Label | Links out | Claims | Lines |
-|---|---|---|---|---|---|
-| [census-tract-39003010300.yml](division/census-tract-39003010300.yml) | division | Census Tract 39003010300 | 4 | 3v / 1i / 0o | 43 |
-| [ohio-congressional-district-4-2020.yml](division/ohio-congressional-district-4-2020.yml) | division | Ohio's 4th congressional district (2020 geography) | 2 | 2v / 0i / 0o | 31 |
-| [ohio-congressional-district-4-2025.yml](division/ohio-congressional-district-4-2025.yml) | division | Ohio's 4th congressional district (2025 map) | 2 | 4v / 1i / 0o | 34 |
-| [ohio-house-district-4-2020.yml](division/ohio-house-district-4-2020.yml) | division | Ohio House District 4 (2020 geography) | 3 | 3v / 0i / 1o | 50 |
-| [ohio-house-district-78-2023.yml](division/ohio-house-district-78-2023.yml) | division | Ohio House District 78 (2023 map) | 2 | 2v / 1i / 1o | 32 |
-| [ohio-senate-district-12-2020.yml](division/ohio-senate-district-12-2020.yml) | division | Ohio Senate District 12 (2020 geography) | 2 | 3v / 1i / 1o | 34 |
-| [ohio-senate-district-12-2023.yml](division/ohio-senate-district-12-2023.yml) | division | Ohio Senate District 12 (2023 map) | 2 | 1v / 2i / 1o | 31 |
-| [voting-district-lima-1a-2020.yml](division/voting-district-lima-1a-2020.yml) | division | Lima 1A voting district (2020 geography) | 3 | 5v / 1i / 0o | 55 |
-| [voting-district-sugar-creek-2020.yml](division/voting-district-sugar-creek-2020.yml) | division | Sugar Creek voting district (2020 geography) | 3 | 2v / 0i / 1o | 40 |
-| [allen-county-declared-for-covid-19-2020.yml](event/allen-county-declared-for-covid-19-2020.yml) | event | Allen County is declared for COVID-19, March 2020 | 3 | 7v / 3i / 2o | 69 |
-| [allen-county-declared-for-hurricane-katrina-2005.yml](event/allen-county-declared-for-hurricane-katrina-2005.yml) | event | Allen County is declared for Hurricane Katrina, September 2005 | 3 | 7v / 2i / 1o | 62 |
-| [allen-county-jail-raid-1933.yml](event/allen-county-jail-raid-1933.yml) | event | The raid on the Allen County jail | 6 | 13v / 1i / 3o | 128 |
-| [davis-v-watkins.yml](event/davis-v-watkins.yml) | event | Davis v. Watkins, 1973–1980 | 3 | 10v / 2i / 1o | 100 |
-| [erection-of-allen-county.yml](event/erection-of-allen-county.yml) | event | Erection of Allen County | 2 | 6v / 0i / 2o | 60 |
-| [ford-assembles-the-lima-plant-ground-1955.yml](event/ford-assembles-the-lima-plant-ground-1955.yml) | event | The assembly of the Ford Lima engine plant's ground | 3 | 5v / 1i / 3o | 60 |
-| [fort-shawnee-declared-in-fiscal-emergency-2010.yml](event/fort-shawnee-declared-in-fiscal-emergency-2010.yml) | event | Fort Shawnee declared in fiscal emergency, 16 September 2010 | 3 | 8v / 1i / 1o | 86 |
-| [lima-adopts-commission-government-1922.yml](event/lima-adopts-commission-government-1922.yml) | event | Lima abolishes the mayor, January 1, 1922 | 3 | 8v / 3i / 2o | 70 |
-| [lima-oil-strike.yml](event/lima-oil-strike.yml) | event | The 1885 Lima oil strike | 5 | 13v / 11i / 2o | 151 |
-| [lima-returns-to-mayor-and-council-1933.yml](event/lima-returns-to-mayor-and-council-1933.yml) | event | Lima returns to mayor and council, 1933 | 3 | 3v / 1i / 1o | 43 |
-| [organization-of-the-town-of-lima-1842.yml](event/organization-of-the-town-of-lima-1842.yml) | event | The organization of the town of Lima | 3 | 6v / 0i / 1o | 53 |
-| [ottawa-removal.yml](event/ottawa-removal.yml) | event | Removal of the Ottawa from the Auglaize and Ottawa river reserves | 2 | 0v / 1i / 1o | 25 |
-| [renaming-of-german-township-1918.yml](event/renaming-of-german-township-1918.yml) | event | The renaming of German Township | 4 | 5v / 1i / 2o | 57 |
-| [reorganization-of-1848.yml](event/reorganization-of-1848.yml) | event | The reorganization of February 28, 1848 | 3 | 8v / 2i / 1o | 75 |
-| [settlers-occupy-fort-amanda-1817.yml](event/settlers-occupy-fort-amanda-1817.yml) | event | Settlers occupy the blockhouses at Fort Amanda, 1817 | 3 | 7v / 1i / 0o | 53 |
-| [the-army-builds-at-lima-1942.yml](event/the-army-builds-at-lima-1942.yml) | event | The Army begins building south of Lima, May 1942 | 4 | 6v / 1i / 1o | 72 |
-| [the-building-of-fort-amanda-1812.yml](event/the-building-of-fort-amanda-1812.yml) | event | The building of Fort Amanda, September 1812 | 2 | 6v / 1i / 1o | 51 |
-| [the-buses-replace-the-streetcars-1938.yml](event/the-buses-replace-the-streetcars-1938.yml) | event | Motor buses begin replacing Lima's street cars, 1938 | 2 | 3v / 0i / 1o | 34 |
-| [the-cloudburst-of-1-september-1959.yml](event/the-cloudburst-of-1-september-1959.yml) | event | The cloudburst of 1 September 1959 | 6 | 11v / 2i / 1o | 95 |
-| [the-contested-commissioner-election-of-1920.yml](event/the-contested-commissioner-election-of-1920.yml) | event | The contested commissioner election of 1920 | 2 | 4v / 1i / 1o | 40 |
-| [the-execution-of-andrew-brentlinger-1872.yml](event/the-execution-of-andrew-brentlinger-1872.yml) | event | The execution of Andrew Brentlinger, 1872 | 4 | 7v / 2i / 2o | 62 |
-| [the-first-electric-car-in-lima-1886.yml](event/the-first-electric-car-in-lima-1886.yml) | event | The first electric car in Lima, July 4, 1886 | 3 | 6v / 4i / 1o | 66 |
-| [the-first-lima-company-1861.yml](event/the-first-lima-company-1861.yml) | event | The raising of the first Lima company | 3 | 3v / 2i / 2o | 62 |
-| [the-first-railroad-reaches-allen-county.yml](event/the-first-railroad-reaches-allen-county.yml) | event | The first railroad reaches Allen County | 5 | 6v / 4i / 1o | 76 |
-| [the-flash-flood-at-bluffton-1959.yml](event/the-flash-flood-at-bluffton-1959.yml) | event | The flash flood at Bluffton, 21 January 1959 | 7 | 16v / 0i / 1o | 132 |
-| [the-flash-flood-at-cairo-28-may-2014.yml](event/the-flash-flood-at-cairo-28-may-2014.yml) | event | The flash flood at Cairo and Beaverdam, 28 May 2014 | 4 | 14v / 2i / 1o | 92 |
-| [the-flood-at-bluffton-26-april-2019.yml](event/the-flood-at-bluffton-26-april-2019.yml) | event | The flood at Bluffton, 26 April 2019 | 6 | 12v / 3i / 1o | 100 |
-| [the-flood-of-12-march-1939.yml](event/the-flood-of-12-march-1939.yml) | event | The flood of 12 March 1939 | 7 | 10v / 1i / 1o | 108 |
-| [the-flood-of-13-14-june-1981.yml](event/the-flood-of-13-14-june-1981.yml) | event | The flood of 13–14 June 1981 | 4 | 8v / 1i / 1o | 80 |
-| [the-flood-of-13-15-july-1992.yml](event/the-flood-of-13-15-july-1992.yml) | event | The flood of 13–15 July 1992 | 5 | 8v / 0i / 1o | 66 |
-| [the-flood-of-13-february-1950.yml](event/the-flood-of-13-february-1950.yml) | event | The flood of 13–14 February 1950 | 7 | 10v / 1i / 1o | 90 |
-| [the-flood-of-14-april-1979.yml](event/the-flood-of-14-april-1979.yml) | event | The flood of 14 April 1979 | 4 | 5v / 1i / 1o | 52 |
-| [the-flood-of-14-march-1978.yml](event/the-flood-of-14-march-1978.yml) | event | The flood of 14 March 1978 | 4 | 7v / 1i / 1o | 73 |
-| [the-flood-of-16-july-1915.yml](event/the-flood-of-16-july-1915.yml) | event | The flood of 16 July 1915 | 5 | 10v / 1i / 1o | 87 |
-| [the-flood-of-16-june-1946.yml](event/the-flood-of-16-june-1946.yml) | event | The flood of 16–19 June 1946 | 6 | 8v / 1i / 0o | 89 |
-| [the-flood-of-16-june-2015.yml](event/the-flood-of-16-june-2015.yml) | event | The flood of 16 June 2015 | 3 | 11v / 3i / 1o | 86 |
-| [the-flood-of-17-may-2019.yml](event/the-flood-of-17-may-2019.yml) | event | The flood of 17 May 2019 | 5 | 8v / 0i / 0o | 68 |
-| [the-flood-of-21-april-1964.yml](event/the-flood-of-21-april-1964.yml) | event | The flood of 21 April 1964 | 3 | 6v / 1i / 1o | 47 |
-| [the-flood-of-22-august-2007.yml](event/the-flood-of-22-august-2007.yml) | event | The flood of 21–22 August 2007 | 5 | 13v / 2i / 1o | 94 |
-| [the-flood-of-27-february-1997.yml](event/the-flood-of-27-february-1997.yml) | event | The flood of 27 February 1997 | 4 | 7v / 0i / 1o | 66 |
-| [the-flood-of-28-february-2011.yml](event/the-flood-of-28-february-2011.yml) | event | The flood of 28 February 2011 | 4 | 10v / 3i / 1o | 86 |
-| [the-flood-of-29-june-1957.yml](event/the-flood-of-29-june-1957.yml) | event | The flood of 29 June 1957 | 3 | 5v / 1i / 1o | 52 |
-| [the-flood-of-5-7-february-2008.yml](event/the-flood-of-5-7-february-2008.yml) | event | The flood of 5–7 February 2008 | 4 | 8v / 0i / 1o | 66 |
-| [the-flood-of-6-june-1947.yml](event/the-flood-of-6-june-1947.yml) | event | The flood of 6 June 1947 | 6 | 11v / 1i / 0o | 95 |
-| [the-flood-of-8-11-march-2009.yml](event/the-flood-of-8-11-march-2009.yml) | event | The flood of 8–11 March 2009 | 4 | 8v / 0i / 1o | 61 |
-| [the-flood-of-9-february-1959.yml](event/the-flood-of-9-february-1959.yml) | event | The flood of 9–10 February 1959 | 9 | 11v / 1i / 1o | 105 |
-| [the-incorporation-of-delphos-1851.yml](event/the-incorporation-of-delphos-1851.yml) | event | The incorporation of Delphos, 1851 | 4 | 6v / 2i / 1o | 61 |
-| [the-lima-news-strike-of-1957.yml](event/the-lima-news-strike-of-1957.yml) | event | The Lima News strike of 1957 | 4 | 7v / 1i / 1o | 49 |
-| [the-mob-at-the-allen-county-jail-1916.yml](event/the-mob-at-the-allen-county-jail-1916.yml) | event | The mob at the Allen County jail, 1916 | 4 | 6v / 2i / 1o | 65 |
-| [the-naming-and-incorporation-of-bluffton-1861.yml](event/the-naming-and-incorporation-of-bluffton-1861.yml) | event | The naming and incorporation of Bluffton, 1861 | 3 | 5v / 2i / 1o | 52 |
-| [the-organization-of-cairo-1875.yml](event/the-organization-of-cairo-1875.yml) | event | The organization of Cairo, 1875 | 3 | 6v / 1i / 1o | 48 |
-| [the-ottawa-river-flood-of-1959.yml](event/the-ottawa-river-flood-of-1959.yml) | event | The Ottawa River flood of January 22, 1959 | 4 | 9v / 1i / 1o | 88 |
-| [the-storm-at-beaverdam-1950.yml](event/the-storm-at-beaverdam-1950.yml) | event | The storm at Beaverdam and Orange Township, 19 July 1950 | 5 | 7v / 1i / 1o | 79 |
-| [the-storm-of-16-18-may-1943.yml](event/the-storm-of-16-18-may-1943.yml) | event | The storm of 16–18 May 1943 | 7 | 11v / 1i / 1o | 91 |
-| [the-tornado-of-11-april-1965.yml](event/the-tornado-of-11-april-1965.yml) | event | The tornado of 11 April 1965 | 4 | 10v / 2i / 1o | 92 |
-| [the-tornado-of-19-july-1950.yml](event/the-tornado-of-19-july-1950.yml) | event | The tornado of 19 July 1950 | 3 | 7v / 3i / 1o | 80 |
-| [the-tornadoes-of-april-1965.yml](event/the-tornadoes-of-april-1965.yml) | event | The tornado declaration of April 1965 | 3 | 8v / 3i / 1o | 81 |
-| [the-united-states-buys-the-tank-plant-ground-1951.yml](event/the-united-states-buys-the-tank-plant-ground-1951.yml) | event | The United States expands the tank plant, June 1951 | 3 | 7v / 3i / 3o | 79 |
-| [the-windstorm-of-22-june-2006.yml](event/the-windstorm-of-22-june-2006.yml) | event | The windstorm of 22 June 2006 | 3 | 7v / 3i / 1o | 62 |
-| [the-winter-storms-of-2004-2005.yml](event/the-winter-storms-of-2004-2005.yml) | event | The winter storms of December 2004 and January 2005 | 2 | 6v / 1i / 1o | 51 |
-| [the-wood-party-reaches-sugar-creek-1824.yml](event/the-wood-party-reaches-sugar-creek-1824.yml) | event | The Wood party reaches Sugar Creek, April 1824 | 5 | 6v / 6i / 1o | 81 |
-| [treaty-of-st-marys.yml](event/treaty-of-st-marys.yml) | event | Treaty of St. Marys | 2 | 0v / 3i / 1o | 30 |
-| [allen-county-court-of-common-pleas.yml](jurisdiction/allen-county-court-of-common-pleas.yml) | jurisdiction | Allen County Court of Common Pleas | 2 | 5v / 3i / 2o | 48 |
-| [allen-county-educational-service-center.yml](jurisdiction/allen-county-educational-service-center.yml) | jurisdiction | Allen County Educational Service Center | 2 | 6v / 0i / 3o | 46 |
-| [allen-county-government.yml](jurisdiction/allen-county-government.yml) | jurisdiction | Allen County (government) | 3 | 6v / 3i / 2o | 82 |
-| [allen-east-local-school-district.yml](jurisdiction/allen-east-local-school-district.yml) | jurisdiction | Allen East Local School District | 8 | 6v / 0i / 0o | 68 |
-| [amanda-township.yml](jurisdiction/amanda-township.yml) | jurisdiction | Amanda Township (government) | 2 | 7v / 0i / 0o | 48 |
-| [american-township.yml](jurisdiction/american-township.yml) | jurisdiction | American Township (government) | 2 | 8v / 0i / 0o | 49 |
-| [auglaize-township.yml](jurisdiction/auglaize-township.yml) | jurisdiction | Auglaize Township (government) | 2 | 8v / 0i / 1o | 55 |
-| [bath-local-school-district.yml](jurisdiction/bath-local-school-district.yml) | jurisdiction | Bath Local School District | 6 | 6v / 0i / 1o | 67 |
-| [bath-township.yml](jurisdiction/bath-township.yml) | jurisdiction | Bath Township (government) | 2 | 8v / 1i / 1o | 56 |
-| [bluffton-exempted-village-school-district.yml](jurisdiction/bluffton-exempted-village-school-district.yml) | jurisdiction | Bluffton Exempted Village School District | 6 | 5v / 0i / 1o | 61 |
-| [city-of-delphos.yml](jurisdiction/city-of-delphos.yml) | jurisdiction | City of Delphos | 2 | 8v / 2i / 2o | 69 |
-| [city-of-lima.yml](jurisdiction/city-of-lima.yml) | jurisdiction | City of Lima | 2 | 13v / 4i / 3o | 118 |
-| [columbus-grove-local-school-district.yml](jurisdiction/columbus-grove-local-school-district.yml) | jurisdiction | Columbus Grove Local School District | 3 | 5v / 1i / 0o | 48 |
-| [delphos-city-school-district.yml](jurisdiction/delphos-city-school-district.yml) | jurisdiction | Delphos City School District | 5 | 6v / 0i / 0o | 55 |
-| [elida-local-school-district.yml](jurisdiction/elida-local-school-district.yml) | jurisdiction | Elida Local School District | 8 | 4v / 0i / 0o | 67 |
-| [jackson-township.yml](jurisdiction/jackson-township.yml) | jurisdiction | Jackson Township (government) | 2 | 8v / 0i / 1o | 50 |
-| [lima-city-school-district.yml](jurisdiction/lima-city-school-district.yml) | jurisdiction | Lima City School District | 4 | 6v / 2i / 0o | 65 |
-| [lima-municipal-court.yml](jurisdiction/lima-municipal-court.yml) | jurisdiction | Lima Municipal Court | 2 | 7v / 2i / 1o | 57 |
-| [marion-township.yml](jurisdiction/marion-township.yml) | jurisdiction | Marion Township (government) | 2 | 8v / 0i / 0o | 51 |
-| [monroe-township.yml](jurisdiction/monroe-township.yml) | jurisdiction | Monroe Township (government) | 2 | 8v / 1i / 0o | 53 |
-| [pandora-gilboa-local-school-district.yml](jurisdiction/pandora-gilboa-local-school-district.yml) | jurisdiction | Pandora-Gilboa Local School District | 3 | 5v / 1i / 1o | 46 |
-| [perry-local-school-district.yml](jurisdiction/perry-local-school-district.yml) | jurisdiction | Perry Local School District | 4 | 5v / 1i / 0o | 50 |
-| [perry-township.yml](jurisdiction/perry-township.yml) | jurisdiction | Perry Township (government) | 2 | 7v / 0i / 0o | 46 |
-| [richland-township.yml](jurisdiction/richland-township.yml) | jurisdiction | Richland Township (government) | 2 | 8v / 0i / 0o | 51 |
-| [shawnee-local-school-district.yml](jurisdiction/shawnee-local-school-district.yml) | jurisdiction | Shawnee Local School District | 7 | 7v / 0i / 0o | 68 |
-| [shawnee-township.yml](jurisdiction/shawnee-township.yml) | jurisdiction | Shawnee Township (government) | 2 | 8v / 1i / 0o | 59 |
-| [spencer-township.yml](jurisdiction/spencer-township.yml) | jurisdiction | Spencer Township (government) | 3 | 9v / 1i / 0o | 56 |
-| [spencerville-local-school-district.yml](jurisdiction/spencerville-local-school-district.yml) | jurisdiction | Spencerville Local School District | 5 | 5v / 0i / 0o | 54 |
-| [sugar-creek-township.yml](jurisdiction/sugar-creek-township.yml) | jurisdiction | Sugar Creek Township (government) | 2 | 8v / 1i / 0o | 50 |
-| [third-district-court-of-appeals.yml](jurisdiction/third-district-court-of-appeals.yml) | jurisdiction | Ohio Third District Court of Appeals | 2 | 4v / 2i / 1o | 45 |
-| [village-of-beaverdam.yml](jurisdiction/village-of-beaverdam.yml) | jurisdiction | Village of Beaverdam | 2 | 6v / 1i / 1o | 47 |
-| [village-of-bluffton.yml](jurisdiction/village-of-bluffton.yml) | jurisdiction | Village of Bluffton | 2 | 5v / 1i / 0o | 48 |
-| [village-of-cairo.yml](jurisdiction/village-of-cairo.yml) | jurisdiction | Village of Cairo | 2 | 7v / 1i / 1o | 50 |
-| [village-of-elida.yml](jurisdiction/village-of-elida.yml) | jurisdiction | Village of Elida | 2 | 6v / 1i / 2o | 46 |
-| [village-of-fort-shawnee.yml](jurisdiction/village-of-fort-shawnee.yml) | jurisdiction | Village of Fort Shawnee | 2 | 10v / 3i / 1o | 94 |
-| [village-of-harrod.yml](jurisdiction/village-of-harrod.yml) | jurisdiction | Village of Harrod | 2 | 5v / 1i / 2o | 53 |
-| [village-of-lafayette.yml](jurisdiction/village-of-lafayette.yml) | jurisdiction | Village of Lafayette | 2 | 6v / 0i / 1o | 45 |
-| [village-of-spencerville.yml](jurisdiction/village-of-spencerville.yml) | jurisdiction | Village of Spencerville | 2 | 6v / 0i / 2o | 52 |
-| [waynesfield-goshen-local-school-district.yml](jurisdiction/waynesfield-goshen-local-school-district.yml) | jurisdiction | Waynesfield-Goshen Local School District | 3 | 6v / 0i / 0o | 51 |
-| [allen-county-advanced-coursework-2021.yml](measure/allen-county-advanced-coursework-2021.yml) | measure | Who takes the advanced courses in Allen County, 2021 | 7 | 12v / 4i / 1o | 133 |
-| [allen-county-against-ohio-1980-2008.yml](measure/allen-county-against-ohio-1980-2008.yml) | measure | Allen County's Republican share against Ohio's and the nation's, 1980–2008 | 5 | 4v / 5i / 0o | 78 |
-| [allen-county-age-structure-2023.yml](measure/allen-county-age-structure-2023.yml) | measure | Allen County age structure, 2023 | 4 | 6v / 1i / 0o | 79 |
-| [allen-county-air-quality-1980-2024.yml](measure/allen-county-air-quality-1980-2024.yml) | measure | What the monitors measured over Allen County, 1980–2024 | 4 | 9v / 1i / 1o | 121 |
-| [allen-county-annexations-1990-2024.yml](measure/allen-county-annexations-1990-2024.yml) | measure | Allen County annexations, 1990–2024 | 13 | 14v / 7i / 2o | 210 |
-| [allen-county-annexed-area-1960-1970.yml](measure/allen-county-annexed-area-1960-1970.yml) | measure | Population of ground annexed in Allen County, 1960–1970 | 8 | 6v / 3i / 2o | 105 |
-| [allen-county-assessed-valuation-2010-2023.yml](measure/allen-county-assessed-valuation-2010-2023.yml) | measure | Allen County's assessed valuation, reports of 2010–2023 | 6 | 8v / 5i / 1o | 112 |
-| [allen-county-attorney-register-2026.yml](measure/allen-county-attorney-register-2026.yml) | measure | The Allen County roll of Ohio attorneys, 1925–2026 | 2 | 12v / 5i / 1o | 111 |
-| [allen-county-audits-1999-2026.yml](measure/allen-county-audits-1999-2026.yml) | measure | Every audit released on an Allen County public body, 1999–2026 | 5 | 8v / 2i / 1o | 100 |
-| [allen-county-ballot-1956.yml](measure/allen-county-ballot-1956.yml) | measure | The whole Allen County ballot, November 1956 | 4 | 9v / 1i / 1o | 97 |
-| [allen-county-ballot-2006.yml](measure/allen-county-ballot-2006.yml) | measure | Allen County's ballot, 7 November 2006 | 6 | 7v / 3i / 2o | 107 |
-| [allen-county-ballot-questions-2003-2012.yml](measure/allen-county-ballot-questions-2003-2012.yml) | measure | What Allen County was asked on the ballot, 2003–2012 | 5 | 17v / 5i / 1o | 158 |
-| [allen-county-birth-outcomes-2000-2021.yml](measure/allen-county-birth-outcomes-2000-2021.yml) | measure | Birth outcomes in Allen County, 2000–2021 | 5 | 10v / 1i / 1o | 96 |
-| [allen-county-black-community-1916-1921.yml](measure/allen-county-black-community-1916-1921.yml) | measure | Allen County's Black community, 1916–1921 | 3 | 16v / 5i / 3o | 104 |
-| [allen-county-bridge-condition-1992-2025.yml](measure/allen-county-bridge-condition-1992-2025.yml) | measure | Allen County bridge condition by owner, 1992–2025 | 3 | 11v / 5i / 1o | 97 |
-| [allen-county-bridge-crossings-2025.yml](measure/allen-county-bridge-crossings-2025.yml) | measure | What Allen County's bridges cross, 2025 | 2 | 4v / 2i / 1o | 63 |
-| [allen-county-bridges-2025.yml](measure/allen-county-bridges-2025.yml) | measure | Allen County's bridges, 2025 | 3 | 9v / 3i / 1o | 94 |
-| [allen-county-building-permits-1990-2025.yml](measure/allen-county-building-permits-1990-2025.yml) | measure | Allen County's residential building permits, 1990–2025 | 3 | 9v / 5i / 1o | 82 |
-| [allen-county-buildings-2019.yml](measure/allen-county-buildings-2019.yml) | measure | The buildings of Allen County, 2019 | 7 | 12v / 4i / 1o | 133 |
-| [allen-county-buildings-in-the-floodplain-2026.yml](measure/allen-county-buildings-in-the-floodplain-2026.yml) | measure | Allen County's buildings inside the mapped floodplain, 2026 | 6 | 10v / 3i / 1o | 128 |
-| [allen-county-cancer-2018-2023.yml](measure/allen-county-cancer-2018-2023.yml) | measure | What cancer does in Allen County, 2018–2023 | 5 | 10v / 4i / 1o | 120 |
-| [allen-county-children-2010-2024.yml](measure/allen-county-children-2010-2024.yml) | measure | Allen County's children, 2010–2024 | 5 | 6v / 3i / 1o | 106 |
-| [allen-county-chronic-absenteeism-2013-2022.yml](measure/allen-county-chronic-absenteeism-2013-2022.yml) | measure | Chronic absenteeism in Allen County, 2013–2022 | 3 | 9v / 3i / 1o | 96 |
-| [allen-county-churches-1906-1921.yml](measure/allen-county-churches-1906-1921.yml) | measure | Allen County's churches, 1906 and 1921 | 3 | 7v / 3i / 1o | 87 |
-| [allen-county-civil-war-dead.yml](measure/allen-county-civil-war-dead.yml) | measure | Allen County's Civil War dead, counted from the roster | 2 | 2v / 8i / 2o | 90 |
-| [allen-county-civil-war-service.yml](measure/allen-county-civil-war-service.yml) | measure | Allen County in United States service, 1861-1865 | 2 | 8v / 8i / 2o | 114 |
-| [allen-county-college-enrollment-2010-2023.yml](measure/allen-county-college-enrollment-2010-2023.yml) | measure | Allen County college enrolment, 2010-2023 | 2 | 3v / 6i / 2o | 75 |
-| [allen-county-commissioners-1831-1920.yml](measure/allen-county-commissioners-1831-1920.yml) | measure | The Allen County board of commissioners, 1831–1920 | 3 | 14v / 2i / 2o | 112 |
-| [allen-county-common-pleas-bench-1833-1920.yml](measure/allen-county-common-pleas-bench-1833-1920.yml) | measure | The Allen County common pleas bench, 1833–1920 | 3 | 13v / 2i / 2o | 109 |
-| [allen-county-commuting-2022.yml](measure/allen-county-commuting-2022.yml) | measure | Who comes and goes to work in Allen County, 2022 | 4 | 7v / 9i / 0o | 131 |
-| [allen-county-conduit-debt-2010-2023.yml](measure/allen-county-conduit-debt-2010-2023.yml) | measure | Conduit debt issued in Allen County's name, 2010–2023 | 6 | 12v / 1i / 1o | 111 |
-| [allen-county-congregations-2020.yml](measure/allen-county-congregations-2020.yml) | measure | Allen County's congregations, 2020 | 2 | 6v / 4i / 1o | 79 |
-| [allen-county-course-offerings-2013-2021.yml](measure/allen-county-course-offerings-2013-2021.yml) | measure | What Allen County's high schools offer, 2013–2021 | 6 | 14v / 3i / 1o | 134 |
-| [allen-county-court-caseloads-2007-2017.yml](measure/allen-county-court-caseloads-2007-2017.yml) | measure | Allen County court caseloads, 2007–2017 | 5 | 8v / 4i / 1o | 92 |
-| [allen-county-coverage-types-2023.yml](measure/allen-county-coverage-types-2023.yml) | measure | What Allen County's health insurance is made of, 2019–2023 | 6 | 12v / 2i / 1o | 96 |
-| [allen-county-covid-by-zip-2020-2023.yml](measure/allen-county-covid-by-zip-2020-2023.yml) | measure | COVID-19 cases by ZIP code in and around Allen County, 2020–2023 | 6 | 8v / 1i / 1o | 92 |
-| [allen-county-covid-cases-2020-2023.yml](measure/allen-county-covid-cases-2020-2023.yml) | measure | COVID-19 cases and hospitalisations in Allen County, 2020–2023 | 5 | 9v / 1i / 1o | 84 |
-| [allen-county-covid-deaths-2020-2023.yml](measure/allen-county-covid-deaths-2020-2023.yml) | measure | COVID-19 deaths of Allen County residents, 2020–2023 | 6 | 12v / 1i / 1o | 109 |
-| [allen-county-covid-place-of-death-2020-2023.yml](measure/allen-county-covid-place-of-death-2020-2023.yml) | measure | Where Allen County's COVID-19 deaths happened, 2020–2023 | 6 | 8v / 1i / 1o | 91 |
-| [allen-county-covid-vaccination-2020-2023.yml](measure/allen-county-covid-vaccination-2020-2023.yml) | measure | COVID-19 vaccination in Allen County, 2020–2023 | 4 | 8v / 2i / 1o | 72 |
-| [allen-county-crops-2022.yml](measure/allen-county-crops-2022.yml) | measure | Allen County crops, 2022, against 1909 | 2 | 7v / 3i / 1o | 71 |
-| [allen-county-dams-2026.yml](measure/allen-county-dams-2026.yml) | measure | Allen County's dams, 2026 | 4 | 11v / 3i / 0o | 113 |
-| [allen-county-developed-land-2001-2021.yml](measure/allen-county-developed-land-2001-2021.yml) | measure | Allen County developed land and impervious surface, 2001–2021 | 6 | 8v / 2i / 0o | 90 |
-| [allen-county-disaster-aid-applicants-2005-2025.yml](measure/allen-county-disaster-aid-applicants-2005-2025.yml) | measure | Who was paid federal disaster aid in Allen County, 2005–2025 | 2 | 4v / 3i / 2o | 86 |
-| [allen-county-disaster-assistance-2005-2025.yml](measure/allen-county-disaster-assistance-2005-2025.yml) | measure | Federal disaster assistance to Allen County, 2005–2025 | 2 | 5v / 4i / 1o | 67 |
-| [allen-county-disaster-declarations-1965-2020.yml](measure/allen-county-disaster-declarations-1965-2020.yml) | measure | Allen County's federal disaster declarations, 1965–2020 | 3 | 11v / 5i / 1o | 122 |
-| [allen-county-distance-to-the-sea-2026.yml](measure/allen-county-distance-to-the-sea-2026.yml) | measure | How far Allen County's water is from the sea, 2026 | 4 | 11v / 2i / 0o | 81 |
-| [allen-county-domestic-animals-1910.yml](measure/allen-county-domestic-animals-1910.yml) | measure | Allen County domestic animals, on farms and off, 1910 | 2 | 3v / 3i / 1o | 62 |
-| [allen-county-drug-overdose-deaths-2020-2025.yml](measure/allen-county-drug-overdose-deaths-2020-2025.yml) | measure | Drug overdose deaths in Allen County, 2020–2025 | 2 | 6v / 3i / 1o | 71 |
-| [allen-county-dual-enrollment-2017-2021.yml](measure/allen-county-dual-enrollment-2017-2021.yml) | measure | College Credit Plus in Allen County, 2017 and 2021 | 6 | 11v / 3i / 1o | 108 |
-| [allen-county-early-deaths-by-cause-2020-2022.yml](measure/allen-county-early-deaths-by-cause-2020-2022.yml) | measure | What Allen County dies of early, 2016–2022 | 3 | 10v / 6i / 1o | 100 |
-| [allen-county-educational-attainment-2009-2023.yml](measure/allen-county-educational-attainment-2009-2023.yml) | measure | Educational attainment in Allen County, 2005–2009 and 2019–2023 | 5 | 14v / 1i / 1o | 150 |
-| [allen-county-elected-seats-2026.yml](measure/allen-county-elected-seats-2026.yml) | measure | Allen County elective seats and how their holders arrived, 2026 | 3 | 11v / 1i / 0o | 84 |
-| [allen-county-elevation-2026.yml](measure/allen-county-elevation-2026.yml) | measure | How high Allen County is, 2026 | 6 | 12v / 2i / 1o | 108 |
-| [allen-county-employment-by-sector-1986-2022.yml](measure/allen-county-employment-by-sector-1986-2022.yml) | measure | Allen County employment by sector, 1986 and 2022 | 2 | 6v / 2i / 1o | 68 |
-| [allen-county-evictions-2001-2018.yml](measure/allen-county-evictions-2001-2018.yml) | measure | Eviction filings in Allen County, 2002–2018 | 6 | 8v / 5i / 0o | 109 |
-| [allen-county-farm-output-1909.yml](measure/allen-county-farm-output-1909.yml) | measure | Allen County farm output and farm expenses, 1909 | 2 | 6v / 1i / 1o | 61 |
-| [allen-county-farmland-1910-2022.yml](measure/allen-county-farmland-1910-2022.yml) | measure | Land in farms, Allen County, 1910–2022 | 3 | 10v / 4i / 0o | 105 |
-| [allen-county-farms-1900-1910.yml](measure/allen-county-farms-1900-1910.yml) | measure | Allen County farms and farm property, 1900–1910 | 2 | 9v / 2i / 2o | 77 |
-| [allen-county-farms-1949-1987.yml](measure/allen-county-farms-1949-1987.yml) | measure | Allen County farms, 1949–1987 | 2 | 12v / 7i / 2o | 113 |
-| [allen-county-farms-2002-2022.yml](measure/allen-county-farms-2002-2022.yml) | measure | Allen County farms, farmland and farm income, 2002–2022 | 3 | 8v / 3i / 0o | 92 |
-| [allen-county-federal-aid-highways-2018.yml](measure/allen-county-federal-aid-highways-2018.yml) | measure | The federal-aid highways of Allen County, 2018 | 4 | 11v / 0i / 1o | 105 |
-| [allen-county-federal-contributions-1980-2024.yml](measure/allen-county-federal-contributions-1980-2024.yml) | measure | Federal campaign contributions from Allen County, 1980–2024 | 5 | 20v / 2i / 1o | 179 |
-| [allen-county-findings-for-recovery-1999-2026.yml](measure/allen-county-findings-for-recovery-1999-2026.yml) | measure | Findings for recovery against Allen County public bodies, 1999–2026 | 4 | 9v / 1i / 1o | 82 |
-| [allen-county-flood-hazard-2026.yml](measure/allen-county-flood-hazard-2026.yml) | measure | The mapped floodplain of Allen County, 2026 | 7 | 10v / 4i / 0o | 129 |
-| [allen-county-flood-insurance-1978-2023.yml](measure/allen-county-flood-insurance-1978-2023.yml) | measure | Flood insurance claims in Allen County, 1978–2023 | 7 | 13v / 6i / 0o | 117 |
-| [allen-county-flood-map-currency-2026.yml](measure/allen-county-flood-map-currency-2026.yml) | measure | The age of the engineering under Allen County's flood map, 2026 | 5 | 13v / 1i / 1o | 124 |
-| [allen-county-foreclosures-and-evictions-2007-2017.yml](measure/allen-county-foreclosures-and-evictions-2007-2017.yml) | measure | Allen County foreclosures and evictions, 2007–2017 | 5 | 8v / 2i / 1o | 84 |
-| [allen-county-foreign-born-1920.yml](measure/allen-county-foreign-born-1920.yml) | measure | Allen County's foreign-born, 1920 | 2 | 7v / 4i / 1o | 77 |
-| [allen-county-foreign-born-1930-1950.yml](measure/allen-county-foreign-born-1930-1950.yml) | measure | Allen County's foreign-born, 1930–1950 | 4 | 9v / 4i / 1o | 103 |
-| [allen-county-frost-free-season-1902-2025.yml](measure/allen-county-frost-free-season-1902-2025.yml) | measure | Allen County frost-free season, 1902–2025 | 3 | 9v / 6i / 1o | 82 |
-| [allen-county-funds-2025.yml](measure/allen-county-funds-2025.yml) | measure | What passes through Allen County's books, 2025 | 2 | 8v / 3i / 2o | 82 |
-| [allen-county-general-assembly-1833-1906.yml](measure/allen-county-general-assembly-1833-1906.yml) | measure | Allen County in the Ohio General Assembly, 1833–1906 | 4 | 10v / 2i / 2o | 90 |
-| [allen-county-general-fund-2025.yml](measure/allen-county-general-fund-2025.yml) | measure | Allen County's General Fund, 2025 | 2 | 9v / 4i / 2o | 102 |
-| [allen-county-government-employment-2014-2024.yml](measure/allen-county-government-employment-2014-2024.yml) | measure | Who works for a government in Allen County, 2014–2024 | 6 | 14v / 6i / 1o | 112 |
-| [allen-county-governments-and-their-employees-2022.yml](measure/allen-county-governments-and-their-employees-2022.yml) | measure | Allen County's forty-five governments and who works for them, 2022 | 6 | 13v / 4i / 1o | 133 |
-| [allen-county-governor-vote-2002-2018.yml](measure/allen-county-governor-vote-2002-2018.yml) | measure | Allen County vote for governor, 2002–2018 | 5 | 4v / 3i / 0o | 72 |
-| [allen-county-governor-vote-2018.yml](measure/allen-county-governor-vote-2018.yml) | measure | Allen County vote for governor, 2018 | 2 | 5v / 1i / 1o | 47 |
-| [allen-county-graduation-rates-2010-2019.yml](measure/allen-county-graduation-rates-2010-2019.yml) | measure | Graduation rates in Allen County's twelve school districts, 2010–2019 | 7 | 10v / 4i / 0o | 119 |
-| [allen-county-groundwater-1962-2026.yml](measure/allen-county-groundwater-1962-2026.yml) | measure | Water levels in Allen County's wells, 1962–2026 | 6 | 17v / 2i / 2o | 130 |
-| [allen-county-group-quarters-2020.yml](measure/allen-county-group-quarters-2020.yml) | measure | Allen County group quarters, 2020 | 4 | 10v / 7i / 2o | 164 |
-| [allen-county-hazard-mitigation-2003-2026.yml](measure/allen-county-hazard-mitigation-2003-2026.yml) | measure | Allen County's federal hazard mitigation, 2003–2026 | 3 | 12v / 6i / 1o | 114 |
-| [allen-county-health-2023.yml](measure/allen-county-health-2023.yml) | measure | CDC's health estimates for Allen County and Lima, 2022–2023 | 5 | 10v / 2i / 1o | 114 |
-| [allen-county-health-care-employment-2010-2022.yml](measure/allen-county-health-care-employment-2010-2022.yml) | measure | Allen County health care employment by subsector, 2010–2023 | 6 | 8v / 3i / 1o | 95 |
-| [allen-county-health-insurance-2008-2024.yml](measure/allen-county-health-insurance-2008-2024.yml) | measure | Who in Allen County has no health insurance, 2008–2024 | 5 | 12v / 1i / 1o | 103 |
-| [allen-county-health-workforce-2023.yml](measure/allen-county-health-workforce-2023.yml) | measure | Who practises medicine in Allen County, 2022–2024 | 6 | 12v / 1i / 1o | 106 |
-| [allen-county-heart-disease-and-stroke-1999-2024.yml](measure/allen-county-heart-disease-and-stroke-1999-2024.yml) | measure | Allen County heart disease and stroke mortality, 1999–2024 | 4 | 12v / 4i / 2o | 105 |
-| [allen-county-higher-education-2023.yml](measure/allen-county-higher-education-2023.yml) | measure | Higher education in Allen County, 2023 | 3 | 9v / 6i / 2o | 122 |
-| [allen-county-home-lending-2018-2024.yml](measure/allen-county-home-lending-2018-2024.yml) | measure | Allen County mortgage lending, 2018-2024 | 3 | 8v / 1i / 0o | 79 |
-| [allen-county-home-lending-2023.yml](measure/allen-county-home-lending-2023.yml) | measure | Allen County mortgage applications and denials, 2023 | 3 | 11v / 0i / 0o | 73 |
-| [allen-county-hospital-activity-2011-2023.yml](measure/allen-county-hospital-activity-2011-2023.yml) | measure | What Allen County's hospitals did, 2011–2023 | 6 | 11v / 1i / 1o | 95 |
-| [allen-county-hospital-beds-2011-2023.yml](measure/allen-county-hospital-beds-2011-2023.yml) | measure | Allen County hospital beds, 2011–2023 | 3 | 5v / 1i / 1o | 59 |
-| [allen-county-hospital-employment-2011-2023.yml](measure/allen-county-hospital-employment-2011-2023.yml) | measure | Allen County hospital employment, 2011–2023 | 7 | 4v / 1i / 0o | 61 |
-| [allen-county-house-prices-1975-2025.yml](measure/allen-county-house-prices-1975-2025.yml) | measure | House prices in Allen County, 1975–2025 | 7 | 14v / 4i / 1o | 128 |
-| [allen-county-house-prices-by-tract-1986-2025.yml](measure/allen-county-house-prices-by-tract-1986-2025.yml) | measure | House prices in Allen County's census tracts, 1986–2025 | 6 | 10v / 4i / 1o | 117 |
-| [allen-county-household-composition-2023.yml](measure/allen-county-household-composition-2023.yml) | measure | Who lives with whom in Allen County, 2019–2023 | 6 | 13v / 2i / 1o | 117 |
-| [allen-county-household-disaster-aid-2007-2020.yml](measure/allen-county-household-disaster-aid-2007-2020.yml) | measure | Federal aid to Allen County households, 2007 and 2020 | 3 | 6v / 4i / 1o | 80 |
-| [allen-county-household-income-1989-2024.yml](measure/allen-county-household-income-1989-2024.yml) | measure | Allen County's median household income, 1989–2024 | 5 | 9v / 0i / 1o | 112 |
-| [allen-county-households-1970-2023.yml](measure/allen-county-households-1970-2023.yml) | measure | Allen County households and household type, 1970–2023 | 6 | 13v / 4i / 1o | 144 |
-| [allen-county-households-by-place-2020.yml](measure/allen-county-households-by-place-2020.yml) | measure | Allen County households by township and city, 2020 | 6 | 11v / 1i / 1o | 110 |
-| [allen-county-housing-1990.yml](measure/allen-county-housing-1990.yml) | measure | Allen County's housing in 1990 | 4 | 9v / 5i / 0o | 92 |
-| [allen-county-housing-age-2023.yml](measure/allen-county-housing-age-2023.yml) | measure | When Allen County's housing was built, 2023 | 3 | 9v / 2i / 0o | 73 |
-| [allen-county-housing-cost-burden-2006-2022.yml](measure/allen-county-housing-cost-burden-2006-2022.yml) | measure | Housing cost burden in Allen County, 2006–2022 | 8 | 11v / 4i / 0o | 153 |
-| [allen-county-housing-facilities-2023.yml](measure/allen-county-housing-facilities-2023.yml) | measure | What is in Allen County's houses, 2023 | 4 | 10v / 4i / 0o | 83 |
-| [allen-county-housing-stock-2023.yml](measure/allen-county-housing-stock-2023.yml) | measure | Allen County housing units, occupancy, tenure and value, 2023 | 5 | 12v / 1i / 0o | 103 |
-| [allen-county-housing-structure-2023.yml](measure/allen-county-housing-structure-2023.yml) | measure | What Allen County's houses are, 2023 | 4 | 10v / 4i / 0o | 86 |
-| [allen-county-housing-units-2020.yml](measure/allen-county-housing-units-2020.yml) | measure | Allen County housing units, 2020 census | 2 | 4v / 1i / 0o | 46 |
-| [allen-county-in-congress-1831-1933.yml](measure/allen-county-in-congress-1831-1933.yml) | measure | Allen County in Congress, 1831–1933 | 3 | 10v / 2i / 2o | 104 |
-| [allen-county-in-congress-2000-2020.yml](measure/allen-county-in-congress-2000-2020.yml) | measure | Allen County's vote for Congress, 2000–2020 | 4 | 8v / 1i / 1o | 83 |
-| [allen-county-in-state-prison-1983-2019.yml](measure/allen-county-in-state-prison-1983-2019.yml) | measure | People sent to state prison from Allen County, 1983–2019 | 5 | 9v / 6i / 1o | 90 |
-| [allen-county-in-the-federal-finance-file-2022.yml](measure/allen-county-in-the-federal-finance-file-2022.yml) | measure | What the federal finance survey knows about Allen County, 2022 | 6 | 12v / 6i / 1o | 138 |
-| [allen-county-in-the-general-assembly-2000-2020.yml](measure/allen-county-in-the-general-assembly-2000-2020.yml) | measure | Allen County in the Ohio General Assembly, 2000–2020 | 3 | 8v / 1i / 1o | 79 |
-| [allen-county-income-and-poverty-2023.yml](measure/allen-county-income-and-poverty-2023.yml) | measure | Allen County household income and poverty, 2023 | 4 | 9v / 1i / 0o | 82 |
-| [allen-county-institutional-population-2023.yml](measure/allen-county-institutional-population-2023.yml) | measure | Allen County's institutional population, 2019–2023 | 6 | 18v / 4i / 1o | 141 |
-| [allen-county-interurban-1901-1921.yml](measure/allen-county-interurban-1901-1921.yml) | measure | Allen County's interurban railways, 1901–1921 | 2 | 7v / 2i / 1o | 67 |
-| [allen-county-jail-1970-2023.yml](measure/allen-county-jail-1970-2023.yml) | measure | Allen County's jail, 1970–2023 | 5 | 11v / 3i / 1o | 93 |
-| [allen-county-jewish-community-1850-1921.yml](measure/allen-county-jewish-community-1850-1921.yml) | measure | Allen County's Jewish community, 1850–1921 | 3 | 8v / 2i / 1o | 63 |
-| [allen-county-land-area-2000-2024.yml](measure/allen-county-land-area-2000-2024.yml) | measure | Allen County land area by subdivision, 2000–2024 | 3 | 10v / 3i / 0o | 108 |
-| [allen-county-land-area-2020.yml](measure/allen-county-land-area-2020.yml) | measure | Allen County land area, 2020 | 2 | 3v / 1i / 0o | 24 |
-| [allen-county-land-cover-2001-2021.yml](measure/allen-county-land-cover-2001-2021.yml) | measure | Allen County land cover, 2001–2021 | 7 | 8v / 4i / 0o | 116 |
-| [allen-county-land-cover-2008-2024.yml](measure/allen-county-land-cover-2008-2024.yml) | measure | What Allen County's ground is, 2008–2024 | 6 | 12v / 3i / 2o | 156 |
-| [allen-county-land-cover-change-1985-2023.yml](measure/allen-county-land-cover-change-1985-2023.yml) | measure | How often Allen County's land changed class, 1985–2023 | 4 | 9v / 0i / 1o | 85 |
-| [allen-county-land-cover-change-dates-2001-2021.yml](measure/allen-county-land-cover-change-dates-2001-2021.yml) | measure | When Allen County's land cover first changed, 2001–2021 | 4 | 8v / 2i / 1o | 86 |
-| [allen-county-law-enforcement-agencies-2026.yml](measure/allen-county-law-enforcement-agencies-2026.yml) | measure | Allen County's reporting police agencies, 2026 | 2 | 5v / 2i / 1o | 58 |
-| [allen-county-layoff-notice-intervals-1996-2017.yml](measure/allen-county-layoff-notice-intervals-1996-2017.yml) | measure | How long before the layoff Ohio received the notice, Allen County, 1996–2017 | 3 | 3v / 4i / 0o | 66 |
-| [allen-county-layoff-notices-1996-2017.yml](measure/allen-county-layoff-notices-1996-2017.yml) | measure | Allen County layoff and closing notices, 1996–2017 | 6 | 4v / 7i / 0o | 109 |
-| [allen-county-lending-denial-gap-2018-2024.yml](measure/allen-county-lending-denial-gap-2018-2024.yml) | measure | Allen County mortgage denial rates by applicant race, 2018-2024 | 2 | 6v / 1i / 0o | 70 |
-| [allen-county-libraries-2024.yml](measure/allen-county-libraries-2024.yml) | measure | Allen County's public libraries, 2024 | 5 | 7v / 3i / 1o | 88 |
-| [allen-county-life-expectancy-2010-2015.yml](measure/allen-county-life-expectancy-2010-2015.yml) | measure | Life expectancy at birth in Allen County's census tracts, 2010–2015 | 3 | 6v / 5i / 1o | 77 |
-| [allen-county-lives-in-the-county-histories.yml](measure/allen-county-lives-in-the-county-histories.yml) | measure | What the county histories record of the people in them | 4 | 14v / 4i / 2o | 133 |
-| [allen-county-livestock-2002-2022.yml](measure/allen-county-livestock-2002-2022.yml) | measure | Allen County livestock, 2002–2022 | 2 | 7v / 3i / 1o | 82 |
-| [allen-county-local-government-debt-2017-2022.yml](measure/allen-county-local-government-debt-2017-2022.yml) | measure | What Allen County's governments owe, 2017 and 2022 | 7 | 9v / 2i / 1o | 104 |
-| [allen-county-local-government-finance-2022.yml](measure/allen-county-local-government-finance-2022.yml) | measure | What Allen County's forty-six governments raise and spend, 2022 | 8 | 13v / 1i / 1o | 142 |
-| [allen-county-local-option-elections-2003-2012.yml](measure/allen-county-local-option-elections-2003-2012.yml) | measure | Local option liquor elections in Allen County, 2003–2012 | 4 | 13v / 3i / 1o | 107 |
-| [allen-county-manufactured-home-lending-2018-2024.yml](measure/allen-county-manufactured-home-lending-2018-2024.yml) | measure | Lending on Allen County's manufactured homes, 2018-2024 | 4 | 12v / 0i / 1o | 77 |
-| [allen-county-manufactures-1929.yml](measure/allen-county-manufactures-1929.yml) | measure | Allen County manufactures, 1929 | 3 | 8v / 7i / 1o | 96 |
-| [allen-county-manufactures-1939-1967.yml](measure/allen-county-manufactures-1939-1967.yml) | measure | Allen County manufactures, 1939–1967 | 2 | 12v / 8i / 1o | 121 |
-| [allen-county-manufacturing-employment-1969-2022.yml](measure/allen-county-manufacturing-employment-1969-2022.yml) | measure | Allen County manufacturing employment, 1969–2022 | 2 | 6v / 2i / 1o | 69 |
-| [allen-county-manufacturing-employment-1986-2022.yml](measure/allen-county-manufacturing-employment-1986-2022.yml) | measure | Allen County manufacturing employment, 1986–2023 | 4 | 6v / 6i / 0o | 101 |
-| [allen-county-manufacturing-outside-lima-1929-1967.yml](measure/allen-county-manufacturing-outside-lima-1929-1967.yml) | measure | Allen County manufacturing outside Lima, 1929–1967 | 3 | 4v / 8i / 1o | 85 |
-| [allen-county-marital-status-2023.yml](measure/allen-county-marital-status-2023.yml) | measure | Marital status in Allen County, 2019–2023 | 5 | 8v / 1i / 1o | 82 |
-| [allen-county-migration-by-county-2004-2023.yml](measure/allen-county-migration-by-county-2004-2023.yml) | measure | Where Allen County's movers went and came from, 2004–2023 | 5 | 10v / 4i / 1o | 93 |
-| [allen-county-migration-flows-2004-2023.yml](measure/allen-county-migration-flows-2004-2023.yml) | measure | Who moved into and out of Allen County, 2004–2023 | 5 | 14v / 1i / 1o | 98 |
-| [allen-county-mortgage-access-by-tract-2018-2024.yml](measure/allen-county-mortgage-access-by-tract-2018-2024.yml) | measure | Where Allen County's mortgages went, and what they cost there, 2018-2024 | 5 | 12v / 0i / 1o | 133 |
-| [allen-county-mortgage-prices-2018-2024.yml](measure/allen-county-mortgage-prices-2018-2024.yml) | measure | What a mortgage costs in Allen County, 2018-2024 | 3 | 16v / 0i / 1o | 99 |
-| [allen-county-municipal-incorporations-1842-1904.yml](measure/allen-county-municipal-incorporations-1842-1904.yml) | measure | When Allen County's municipalities were incorporated, 1842–1904 | 2 | 5v / 4i / 1o | 73 |
-| [allen-county-named-features-2026.yml](measure/allen-county-named-features-2026.yml) | measure | Allen County's named features, counted two ways | 2 | 11v / 4i / 1o | 93 |
-| [allen-county-national-register.yml](measure/allen-county-national-register.yml) | measure | Allen County on the National Register, 1966–2004 | 4 | 12v / 4i / 1o | 138 |
-| [allen-county-natural-change-2021-2024.yml](measure/allen-county-natural-change-2021-2024.yml) | measure | Allen County natural change, 2021–2024 | 4 | 5v / 2i / 0o | 55 |
-| [allen-county-net-migration-2021-2024.yml](measure/allen-county-net-migration-2021-2024.yml) | measure | Allen County net migration, 2021–2024 | 3 | 5v / 1i / 0o | 49 |
-| [allen-county-net-position-2023.yml](measure/allen-county-net-position-2023.yml) | measure | Allen County's audited net position, 2023 | 2 | 8v / 3i / 1o | 71 |
-| [allen-county-new-houses-by-place-1990-2025.yml](measure/allen-county-new-houses-by-place-1990-2025.yml) | measure | Where Allen County's new houses went, 1990–2025 | 6 | 6v / 5i / 1o | 90 |
-| [allen-county-newspapers-1843-2026.yml](measure/allen-county-newspapers-1843-2026.yml) | measure | Allen County's newspapers, 1843–2026 | 3 | 12v / 2i / 1o | 108 |
-| [allen-county-nursing-home-days-2011-2023.yml](measure/allen-county-nursing-home-days-2011-2023.yml) | measure | Allen County nursing home resident days, 2011–2023 | 4 | 8v / 1i / 1o | 88 |
-| [allen-county-nursing-homes-2026.yml](measure/allen-county-nursing-homes-2026.yml) | measure | Allen County nursing homes, 2026 | 5 | 8v / 0i / 1o | 95 |
-| [allen-county-occupancy-2020.yml](measure/allen-county-occupancy-2020.yml) | measure | Allen County housing occupancy and household size, 2020 | 3 | 6v / 5i / 0o | 95 |
-| [allen-county-occupations-2014-2024.yml](measure/allen-county-occupations-2014-2024.yml) | measure | Allen County occupations and wages, 2014 and 2024 | 5 | 12v / 6i / 2o | 116 |
-| [allen-county-officers-1831-1906.yml](measure/allen-county-officers-1831-1906.yml) | measure | Allen County's officers, 1831–1906 | 10 | 17v / 5i / 2o | 155 |
-| [allen-county-oil-and-gas-wells-2026.yml](measure/allen-county-oil-and-gas-wells-2026.yml) | measure | Oil and gas wells in Allen County | 5 | 7v / 2i / 0o | 102 |
-| [allen-county-original-vegetation.yml](measure/allen-county-original-vegetation.yml) | measure | What grew in Allen County before the surveys, mapped | 6 | 9v / 4i / 1o | 111 |
-| [allen-county-outside-lima-1890-2020.yml](measure/allen-county-outside-lima-1890-2020.yml) | measure | Allen County outside Lima, 1890–2020 | 2 | 6v / 13i / 0o | 132 |
-| [allen-county-personal-income-1969-2024.yml](measure/allen-county-personal-income-1969-2024.yml) | measure | Personal income in Allen County, 1969–2024 | 7 | 13v / 4i / 0o | 124 |
-| [allen-county-petitioned-ditches-2026.yml](measure/allen-county-petitioned-ditches-2026.yml) | measure | Allen County's petitioned ditches, 2026 | 5 | 15v / 5i / 1o | 150 |
-| [allen-county-polling-places-2004-2024.yml](measure/allen-county-polling-places-2004-2024.yml) | measure | Allen County polling places and poll workers, 2004–2024 | 5 | 8v / 1i / 0o | 92 |
-| [allen-county-population-1830-1900.yml](measure/allen-county-population-1830-1900.yml) | measure | Allen County population, 1830–1900 | 2 | 4v / 1i / 1o | 51 |
-| [allen-county-population-1940-1990.yml](measure/allen-county-population-1940-1990.yml) | measure | Allen County population, 1940–1990 | 3 | 7v / 2i / 0o | 84 |
-| [allen-county-population-1970.yml](measure/allen-county-population-1970.yml) | measure | Allen County population, 1970 census | 2 | 2v / 1i / 0o | 29 |
-| [allen-county-population-2000.yml](measure/allen-county-population-2000.yml) | measure | Allen County population, 2000 estimates base | 3 | 3v / 0i / 0o | 37 |
-| [allen-county-population-2010.yml](measure/allen-county-population-2010.yml) | measure | Allen County population, 2010 census | 3 | 3v / 0i / 0o | 36 |
-| [allen-county-population-2020-census.yml](measure/allen-county-population-2020-census.yml) | measure | Allen County population, 2020 census | 3 | 4v / 1i / 0o | 51 |
-| [allen-county-population-2020.yml](measure/allen-county-population-2020.yml) | measure | Allen County population, 2020 estimates base | 4 | 3v / 0i / 0o | 46 |
-| [allen-county-population-2024.yml](measure/allen-county-population-2024.yml) | measure | Allen County population, July 2024 estimate | 5 | 3v / 1i / 0o | 54 |
-| [allen-county-population-by-race-1920.yml](measure/allen-county-population-by-race-1920.yml) | measure | Allen County population by race and nativity, 1920 | 3 | 8v / 5i / 1o | 97 |
-| [allen-county-population-by-race-1930-1960.yml](measure/allen-county-population-by-race-1930-1960.yml) | measure | Allen County population by race, 1930–1960 | 5 | 15v / 6i / 0o | 138 |
-| [allen-county-population-by-race-1970-2020.yml](measure/allen-county-population-by-race-1970-2020.yml) | measure | Allen County population by race, 1970–2020 | 5 | 11v / 5i / 1o | 141 |
-| [allen-county-poverty-1989-2024.yml](measure/allen-county-poverty-1989-2024.yml) | measure | Poverty in Allen County, 1989–2024 | 5 | 11v / 0i / 1o | 116 |
-| [allen-county-precipitation-1895-2025.yml](measure/allen-county-precipitation-1895-2025.yml) | measure | Allen County precipitation, 1895–2025 | 2 | 10v / 3i / 1o | 79 |
-| [allen-county-premature-death-1997-2022.yml](measure/allen-county-premature-death-1997-2022.yml) | measure | Premature death in Allen County, 1997–2022 | 2 | 7v / 5i / 1o | 98 |
-| [allen-county-presidential-vote-1856-1884.yml](measure/allen-county-presidential-vote-1856-1884.yml) | measure | Allen County presidential vote, 1856–1884 | 2 | 9v / 4i / 2o | 97 |
-| [allen-county-presidential-vote-1884-by-township.yml](measure/allen-county-presidential-vote-1884-by-township.yml) | measure | Allen County presidential vote by township and ward, 1884 | 3 | 7v / 4i / 1o | 81 |
-| [allen-county-presidential-vote-1888-1908.yml](measure/allen-county-presidential-vote-1888-1908.yml) | measure | Allen County presidential vote, 1888–1908 | 3 | 9v / 4i / 1o | 105 |
-| [allen-county-presidential-vote-1920.yml](measure/allen-county-presidential-vote-1920.yml) | measure | Allen County presidential vote, 1920 | 4 | 8v / 2i / 2o | 103 |
-| [allen-county-presidential-vote-1944-1956.yml](measure/allen-county-presidential-vote-1944-1956.yml) | measure | Allen County presidential vote, 1944–1956 | 6 | 9v / 1i / 1o | 95 |
-| [allen-county-presidential-vote-1960-1964.yml](measure/allen-county-presidential-vote-1960-1964.yml) | measure | Allen County presidential vote, 1960 and 1964 | 6 | 6v / 5i / 0o | 110 |
-| [allen-county-presidential-vote-1980-1996.yml](measure/allen-county-presidential-vote-1980-1996.yml) | measure | Allen County presidential vote, 1980–1996 | 7 | 5v / 5i / 0o | 95 |
-| [allen-county-presidential-vote-2000-2016.yml](measure/allen-county-presidential-vote-2000-2016.yml) | measure | Allen County presidential vote, 2000–2016 | 9 | 10v / 9i / 2o | 179 |
-| [allen-county-presidential-vote-2016.yml](measure/allen-county-presidential-vote-2016.yml) | measure | Allen County presidential vote, 2016 | 2 | 4v / 0i / 0o | 31 |
-| [allen-county-presidential-vote-2020.yml](measure/allen-county-presidential-vote-2020.yml) | measure | Allen County presidential vote, 2020 | 3 | 8v / 0i / 0o | 65 |
-| [allen-county-private-employers-1986-2023.yml](measure/allen-county-private-employers-1986-2023.yml) | measure | Allen County's private employers, 1986–2023 | 9 | 13v / 4i / 0o | 139 |
-| [allen-county-private-schools-2013-2021.yml](measure/allen-county-private-schools-2013-2021.yml) | measure | Allen County's private and community schools, 2013–2021 | 4 | 10v / 5i / 1o | 103 |
-| [allen-county-proficiency-by-school-2018-2020.yml](measure/allen-county-proficiency-by-school-2018-2020.yml) | measure | Reading and mathematics proficiency by school in Allen County, 2018 and 2020 | 5 | 11v / 0i / 1o | 108 |
-| [allen-county-proficiency-by-subgroup-2013-2020.yml](measure/allen-county-proficiency-by-subgroup-2013-2020.yml) | measure | Reading and mathematics proficiency by race and by kind of child, Allen County, 2013–2020 | 7 | 13v / 4i / 1o | 108 |
-| [allen-county-property-tax-rates-2012-2025.yml](measure/allen-county-property-tax-rates-2012-2025.yml) | measure | Property tax rates in Allen County by taxing district, 2012–2025 | 5 | 12v / 2i / 1o | 156 |
-| [allen-county-proprietors-1969-2022.yml](measure/allen-county-proprietors-1969-2022.yml) | measure | Allen County proprietors and payroll employment, 1969–2022 | 5 | 7v / 6i / 2o | 155 |
-| [allen-county-quarries-2000-2025.yml](measure/allen-county-quarries-2000-2025.yml) | measure | Allen County's quarries, 2000–2025 | 4 | 7v / 3i / 1o | 80 |
-| [allen-county-race-2023.yml](measure/allen-county-race-2023.yml) | measure | Allen County population by race, 2023 | 3 | 10v / 3i / 0o | 91 |
-| [allen-county-rail-crossing-deaths-1980-2005.yml](measure/allen-county-rail-crossing-deaths-1980-2005.yml) | measure | Deaths at Allen County railway crossings, 1980–2005 | 5 | 7v / 3i / 0o | 89 |
-| [allen-county-railroads-1883-1921.yml](measure/allen-county-railroads-1883-1921.yml) | measure | Allen County's railroads, 1872–1921 | 2 | 13v / 3i / 1o | 114 |
-| [allen-county-railroads-2026.yml](measure/allen-county-railroads-2026.yml) | measure | Allen County's railroads, 2026 | 2 | 7v / 1i / 1o | 66 |
-| [allen-county-road-deaths-1975-2024.yml](measure/allen-county-road-deaths-1975-2024.yml) | measure | Deaths on Allen County roads, 1975–2024 | 5 | 10v / 4i / 0o | 108 |
-| [allen-county-roads-2010-2024.yml](measure/allen-county-roads-2010-2024.yml) | measure | Roads in Allen County, 2010–2024 | 5 | 13v / 2i / 1o | 155 |
-| [allen-county-school-boards-2026.yml](measure/allen-county-school-boards-2026.yml) | measure | The school boards of Allen County's twelve districts, 2026 | 2 | 6v / 2i / 2o | 82 |
-| [allen-county-school-buildings-1986-2024.yml](measure/allen-county-school-buildings-1986-2024.yml) | measure | School buildings in Allen County's twelve districts, 1986–2024 | 6 | 15v / 2i / 1o | 167 |
-| [allen-county-school-discipline-2011-2021.yml](measure/allen-county-school-discipline-2011-2021.yml) | measure | School discipline in Allen County, 2011–2021 | 4 | 11v / 4i / 1o | 107 |
-| [allen-county-school-district-poverty-2023.yml](measure/allen-county-school-district-poverty-2023.yml) | measure | Children in poverty in Allen County's school districts, 2023 | 2 | 6v / 2i / 0o | 64 |
-| [allen-county-school-enrolment-1988-2024.yml](measure/allen-county-school-enrolment-1988-2024.yml) | measure | Enrolment in Allen County's twelve school districts, 1988–2024 | 9 | 9v / 3i / 1o | 151 |
-| [allen-county-school-enrolment-2010-2023.yml](measure/allen-county-school-enrolment-2010-2023.yml) | measure | Enrolment in Allen County's twelve school districts, 2009-2022 | 4 | 8v / 1i / 1o | 82 |
-| [allen-county-school-enrolment-by-race-1988-2024.yml](measure/allen-county-school-enrolment-by-race-1988-2024.yml) | measure | Who the children in Allen County's schools are, 1988–2024 | 7 | 11v / 4i / 1o | 122 |
-| [allen-county-school-finance-2023.yml](measure/allen-county-school-finance-2023.yml) | measure | What Allen County's school districts spend and where it comes from, 2023 | 4 | 6v / 4i / 0o | 79 |
-| [allen-county-school-staffing-1992-2024.yml](measure/allen-county-school-staffing-1992-2024.yml) | measure | What Allen County's twelve school districts employ, 1992–2024 | 5 | 14v / 1i / 1o | 177 |
-| [allen-county-sheriff-offenses-2015-2024.yml](measure/allen-county-sheriff-offenses-2015-2024.yml) | measure | Offenses reported by the Allen County Sheriff, 2015–2024 | 2 | 5v / 2i / 1o | 56 |
-| [allen-county-shortage-designations-1985-2026.yml](measure/allen-county-shortage-designations-1985-2026.yml) | measure | Allen County's health professional shortage designations, 1985–2026 | 6 | 13v / 3i / 1o | 116 |
-| [allen-county-soils-2026.yml](measure/allen-county-soils-2026.yml) | measure | The soils of Allen County | 6 | 8v / 3i / 0o | 102 |
-| [allen-county-standing-water-2026.yml](measure/allen-county-standing-water-2026.yml) | measure | Allen County's standing water, 2026 | 4 | 11v / 5i / 1o | 95 |
-| [allen-county-storm-events-1950-2026.yml](measure/allen-county-storm-events-1950-2026.yml) | measure | Allen County's severe weather record, 1950–2026 | 2 | 13v / 3i / 1o | 106 |
-| [allen-county-stream-network-2026.yml](measure/allen-county-stream-network-2026.yml) | measure | Allen County's stream network, 2026 | 5 | 12v / 3i / 0o | 104 |
-| [allen-county-subdivisions-1960-1970.yml](measure/allen-county-subdivisions-1960-1970.yml) | measure | Allen County subdivisions, 1960 and 1970 | 5 | 7v / 2i / 1o | 115 |
-| [allen-county-subsidized-housing-2005-2025.yml](measure/allen-county-subsidized-housing-2005-2025.yml) | measure | Federally subsidized housing in Allen County, 2005–2025 | 8 | 12v / 7i / 2o | 192 |
-| [allen-county-survey-sections.yml](measure/allen-county-survey-sections.yml) | measure | Allen County survey sections, 2026 | 2 | 9v / 2i / 3o | 82 |
-| [allen-county-temperature-1895-2025.yml](measure/allen-county-temperature-1895-2025.yml) | measure | Allen County temperature, 1895–2025 | 2 | 14v / 5i / 1o | 106 |
-| [allen-county-temperature-extremes-1901-2026.yml](measure/allen-county-temperature-extremes-1901-2026.yml) | measure | Allen County temperature extremes, 1901–2026 | 3 | 9v / 5i / 1o | 84 |
-| [allen-county-tenure-2010-2020.yml](measure/allen-county-tenure-2010-2020.yml) | measure | Who owns Allen County's houses, 2010 and 2020 | 9 | 18v / 6i / 1o | 179 |
-| [allen-county-test-proficiency-2009-2020.yml](measure/allen-county-test-proficiency-2009-2020.yml) | measure | Reading and mathematics proficiency in Allen County's schools, 2009–2020 | 8 | 11v / 5i / 1o | 129 |
-| [allen-county-tornadoes-1950-2026.yml](measure/allen-county-tornadoes-1950-2026.yml) | measure | Allen County's tornadoes, 1950–2026 | 2 | 6v / 3i / 0o | 104 |
-| [allen-county-total-employment-1969-2022.yml](measure/allen-county-total-employment-1969-2022.yml) | measure | Allen County total employment, 1969–2022 | 2 | 4v / 3i / 1o | 52 |
-| [allen-county-townships-1890-1910.yml](measure/allen-county-townships-1890-1910.yml) | measure | Allen County townships, 1890–1910 | 2 | 6v / 3i / 1o | 73 |
-| [allen-county-townships-1930-1950.yml](measure/allen-county-townships-1930-1950.yml) | measure | Allen County townships, 1930–1950 | 3 | 8v / 4i / 1o | 121 |
-| [allen-county-townships-2022.yml](measure/allen-county-townships-2022.yml) | measure | What Allen County's twelve townships spend it on, 2022 | 15 | 12v / 3i / 1o | 154 |
-| [allen-county-toxic-releases-1987-2024.yml](measure/allen-county-toxic-releases-1987-2024.yml) | measure | Toxic releases reported in Allen County, 1987–2024 | 8 | 12v / 3i / 2o | 166 |
-| [allen-county-transfer-receipts-1969-2024.yml](measure/allen-county-transfer-receipts-1969-2024.yml) | measure | Government transfers to Allen County, 1969–2024 | 6 | 11v / 1i / 1o | 113 |
-| [allen-county-tree-canopy-2011-2021.yml](measure/allen-county-tree-canopy-2011-2021.yml) | measure | Allen County tree canopy, 2011–2021 | 4 | 9v / 0i / 1o | 83 |
-| [allen-county-tri-reporters-1987-2024.yml](measure/allen-county-tri-reporters-1987-2024.yml) | measure | Allen County facilities reporting to the Toxics Release Inventory, 1987–2024 | 2 | 7v / 0i / 0o | 60 |
-| [allen-county-turnout-2004-2024.yml](measure/allen-county-turnout-2004-2024.yml) | measure | Allen County turnout, 2004–2024 | 7 | 8v / 4i / 0o | 116 |
-| [allen-county-turnout-2020.yml](measure/allen-county-turnout-2020.yml) | measure | Allen County turnout, 2020 general election | 4 | 8v / 2i / 0o | 78 |
-| [allen-county-unemployment-1990-2026.yml](measure/allen-county-unemployment-1990-2026.yml) | measure | Allen County unemployment, 1990–2026 | 4 | 7v / 7i / 2o | 130 |
-| [allen-county-unions-in-layoff-notices-1996-2017.yml](measure/allen-county-unions-in-layoff-notices-1996-2017.yml) | measure | Unions named in Allen County layoff notices, 1996–2017 | 3 | 5v / 3i / 0o | 66 |
-| [allen-county-vacancy-status-2010-2020.yml](measure/allen-county-vacancy-status-2010-2020.yml) | measure | Why Allen County's housing was empty, 2010 and 2020 | 8 | 19v / 8i / 1o | 209 |
-| [allen-county-vacancy-status-2023.yml](measure/allen-county-vacancy-status-2023.yml) | measure | Why Allen County's housing was empty, 2019–2023 | 4 | 9v / 3i / 0o | 83 |
-| [allen-county-voter-roll-removals-2006-2022.yml](measure/allen-county-voter-roll-removals-2006-2022.yml) | measure | Removals from the Allen County voter roll, 2006–2022 | 4 | 7v / 2i / 1o | 80 |
-| [allen-county-voting-districts-2020.yml](measure/allen-county-voting-districts-2020.yml) | measure | Allen County voting districts, 2020 | 3 | 5v / 0i / 0o | 53 |
-| [allen-county-wages-2024.yml](measure/allen-county-wages-2024.yml) | measure | What work pays in Allen County, 2024 | 2 | 6v / 3i / 1o | 72 |
-| [allen-county-water-gauges-2026.yml](measure/allen-county-water-gauges-2026.yml) | measure | Allen County's water monitoring sites, 2026 | 3 | 11v / 5i / 0o | 102 |
-| [allen-county-water-systems-2026.yml](measure/allen-county-water-systems-2026.yml) | measure | Allen County's public water systems, 2026 | 3 | 8v / 4i / 1o | 85 |
-| [allen-county-water-violations-1984-2026.yml](measure/allen-county-water-violations-1984-2026.yml) | measure | Drinking water violations in Allen County, 1984–2026 | 2 | 7v / 1i / 1o | 59 |
-| [allen-county-watershed-boundaries-2026.yml](measure/allen-county-watershed-boundaries-2026.yml) | measure | Allen County's watershed boundaries, 2026 | 5 | 9v / 4i / 0o | 161 |
-| [allen-county-wetlands-2026.yml](measure/allen-county-wetlands-2026.yml) | measure | What the wetland map draws in Allen County | 5 | 12v / 2i / 1o | 109 |
-| [allen-county-workplace-injuries-2016-2024.yml](measure/allen-county-workplace-injuries-2016-2024.yml) | measure | Allen County workplace injuries and illnesses, 2016–2024 | 7 | 10v / 1i / 1o | 104 |
-| [allen-county-world-war-dead.yml](measure/allen-county-world-war-dead.yml) | measure | Allen County's World War dead | 2 | 3v / 5i / 1o | 73 |
-| [allen-county-world-war-ii-dead-1941-1946.yml](measure/allen-county-world-war-ii-dead-1941-1946.yml) | measure | Allen County's Army dead and missing, 1941–1946 | 2 | 9v / 5i / 1o | 87 |
-| [allen-county-world-war-service.yml](measure/allen-county-world-war-service.yml) | measure | Allen County in the World War — how many served | 2 | 5v / 5i / 1o | 77 |
-| [allen-county-zip-codes-2020.yml](measure/allen-county-zip-codes-2020.yml) | measure | Allen County's ZIP codes, 2020 | 6 | 12v / 0i / 1o | 119 |
-| [bluffton-and-beaverdam-elections-1939-1959.yml](measure/bluffton-and-beaverdam-elections-1939-1959.yml) | measure | Municipal elections in Bluffton and Beaverdam as their paper reported them, 1939–1959 | 3 | 13v / 4i / 2o | 110 |
-| [bluffton-annexations-1994-2024.yml](measure/bluffton-annexations-1994-2024.yml) | measure | Bluffton annexations, 1994–2024 | 4 | 6v / 1i / 0o | 67 |
-| [city-of-lima-debt-2022.yml](measure/city-of-lima-debt-2022.yml) | measure | What the City of Lima owes, and what it built, 2022 | 5 | 11v / 2i / 1o | 122 |
-| [delphos-annexations-1990-2018.yml](measure/delphos-annexations-1990-2018.yml) | measure | Delphos annexations, 1990–2018 | 4 | 6v / 1i / 1o | 89 |
-| [elida-annexations-1990-2021.yml](measure/elida-annexations-1990-2021.yml) | measure | Elida annexations, 1990–2021 | 4 | 5v / 1i / 1o | 62 |
-| [federal-contracts-in-allen-county-2008-2025.yml](measure/federal-contracts-in-allen-county-2008-2025.yml) | measure | Federal contracts performed in Allen County, 2008–2025 | 5 | 10v / 5i / 1o | 101 |
-| [federal-money-in-allen-county-2008-2025.yml](measure/federal-money-in-allen-county-2008-2025.yml) | measure | Federal money in Allen County, 2008–2025 | 6 | 11v / 5i / 1o | 127 |
-| [fort-amanda-graves-and-boats.yml](measure/fort-amanda-graves-and-boats.yml) | measure | Fort Amanda's two seventy-fives | 2 | 7v / 2i / 1o | 69 |
-| [how-this-county-floods.yml](measure/how-this-county-floods.yml) | measure | How this county floods — twenty floods by mechanism | 5 | 5v / 0i / 1o | 110 |
-| [lima-annexations-1990-2017.yml](measure/lima-annexations-1990-2017.yml) | measure | Lima annexations, 1990–2017 | 4 | 5v / 2i / 0o | 88 |
-| [lima-city-government-2026.yml](measure/lima-city-government-2026.yml) | measure | The elective government of Lima, 2026 | 2 | 8v / 1i / 1o | 68 |
-| [lima-crime-2015-2024.yml](measure/lima-crime-2015-2024.yml) | measure | Crime reported in Lima, 2015–2024 | 2 | 6v / 4i / 1o | 55 |
-| [lima-land-area-2020.yml](measure/lima-land-area-2020.yml) | measure | Lima land area, 2020 | 3 | 3v / 1i / 0o | 44 |
-| [lima-manufactures-1899-1909.yml](measure/lima-manufactures-1899-1909.yml) | measure | Lima manufactures, 1899–1909 | 3 | 12v / 4i / 2o | 98 |
-| [lima-manufactures-1914-1929.yml](measure/lima-manufactures-1914-1929.yml) | measure | Lima manufactures, 1914–1929 | 3 | 11v / 4i / 0o | 98 |
-| [lima-manufactures-1939-1967.yml](measure/lima-manufactures-1939-1967.yml) | measure | Lima manufactures, 1939–1967 | 3 | 9v / 3i / 1o | 79 |
-| [lima-mayors-1842-1886.yml](measure/lima-mayors-1842-1886.yml) | measure | The mayors of Lima, 1842-1886 | 2 | 8v / 9i / 2o | 136 |
-| [lima-mayors-1886-1922.yml](measure/lima-mayors-1886-1922.yml) | measure | The mayors of Lima, 1886–1922 | 2 | 7v / 3i / 2o | 84 |
-| [lima-mayors-1939-1956.yml](measure/lima-mayors-1939-1956.yml) | measure | Mayors of Lima named inside the gap, 1939–1956 | 2 | 8v / 2i / 1o | 91 |
-| [lima-population-1850-1960.yml](measure/lima-population-1850-1960.yml) | measure | Lima population, 1850–1960 | 3 | 6v / 2i / 1o | 93 |
-| [lima-population-1880-1920.yml](measure/lima-population-1880-1920.yml) | measure | Lima population, 1880–1920 | 3 | 7v / 3i / 0o | 77 |
-| [lima-population-1970-1990.yml](measure/lima-population-1970-1990.yml) | measure | Lima population, 1970–1990 | 5 | 7v / 6i / 1o | 128 |
-| [lima-population-2000.yml](measure/lima-population-2000.yml) | measure | Lima population, 2000 estimates base | 3 | 5v / 3i / 0o | 53 |
-| [lima-population-2010.yml](measure/lima-population-2010.yml) | measure | Lima population, 2010 census | 4 | 3v / 1i / 0o | 46 |
-| [lima-population-2020-census.yml](measure/lima-population-2020-census.yml) | measure | Lima population, 2020 census | 4 | 2v / 1i / 0o | 45 |
-| [lima-population-2020.yml](measure/lima-population-2020.yml) | measure | Lima population, 2020 estimates base | 5 | 4v / 2i / 0o | 63 |
-| [lima-population-2024.yml](measure/lima-population-2024.yml) | measure | Lima population, July 2024 estimate | 5 | 2v / 3i / 0o | 55 |
-| [lima-railroad-traffic-1905.yml](measure/lima-railroad-traffic-1905.yml) | measure | Lima's railroad traffic, 1905 | 2 | 8v / 6i / 0o | 66 |
-| [lima-refinery-capacity-1994-2026.yml](measure/lima-refinery-capacity-1994-2026.yml) | measure | Lima refinery operator and crude capacity, 1994–2026 | 3 | 6v / 0i / 0o | 60 |
-| [lima-snowfall-1901-2025.yml](measure/lima-snowfall-1901-2025.yml) | measure | Lima snowfall, 1901–2025 | 2 | 10v / 4i / 1o | 78 |
-| [lima-state-hospital-in-the-reports-1920-2021.yml](measure/lima-state-hospital-in-the-reports-1920-2021.yml) | measure | Lima State Hospital in the published reports, 1920–2021 | 4 | 6v / 4i / 1o | 86 |
-| [lima-street-railway-1878-1921.yml](measure/lima-street-railway-1878-1921.yml) | measure | Lima's street railway under four names, 1878–1921 | 2 | 9v / 4i / 1o | 76 |
-| [miami-and-erie-canal-deep-cut-2026.yml](measure/miami-and-erie-canal-deep-cut-2026.yml) | measure | The Deep Cut, measured, 2026 | 5 | 12v / 4i / 1o | 111 |
-| [miami-and-erie-canal-in-allen-county-2026.yml](measure/miami-and-erie-canal-in-allen-county-2026.yml) | measure | The Miami and Erie Canal in Allen County, 2026 | 5 | 16v / 3i / 1o | 113 |
-| [ohio-counties-of-1820-and-their-names.yml](measure/ohio-counties-of-1820-and-their-names.yml) | measure | The Ohio counties of 1820 and the names Howe gives them | 2 | 9v / 4i / 1o | 83 |
-| [ohio-house-district-4-land-area-2020.yml](measure/ohio-house-district-4-land-area-2020.yml) | measure | Ohio House District 4 land area, 2020 geography | 2 | 2v / 0i / 0o | 31 |
-| [ohio-tornadoes-of-11-april-1965.yml](measure/ohio-tornadoes-of-11-april-1965.yml) | measure | The Ohio tornadoes of 11 April 1965 | 3 | 6v / 3i / 0o | 101 |
-| [ottawa-river-peak-flows-1924-2025.yml](measure/ottawa-river-peak-flows-1924-2025.yml) | measure | Peak flows on the Ottawa River, 1924–2025 | 2 | 15v / 7i / 1o | 135 |
-| [spencerville-annexations-1997-2023.yml](measure/spencerville-annexations-1997-2023.yml) | measure | Spencerville annexations, 1997–2023 | 4 | 3v / 2i / 0o | 54 |
-| [the-flood-studys-flood-history.yml](measure/the-flood-studys-flood-history.yml) | measure | The flood study's flood history, read against the instruments | 5 | 7v / 3i / 0o | 119 |
-| [the-four-files-that-can-see-a-flood.yml](measure/the-four-files-that-can-see-a-flood.yml) | measure | The four files that can see a flood here, and what each alone would report | 9 | 8v / 0i / 3o | 144 |
-| [the-gauges-that-drain-this-county.yml](measure/the-gauges-that-drain-this-county.yml) | measure | Every stream gauge whose basin holds Allen County ground, and how much of the county each sees | 4 | 6v / 0i / 0o | 98 |
-| [the-largest-river-days-in-a-hundred-years.yml](measure/the-largest-river-days-in-a-hundred-years.yml) | measure | The forty largest river days in a hundred and eleven years, and which the corpus had written | 5 | 5v / 0i / 2o | 130 |
-| [the-twenty-wettest-days-against-the-river.yml](measure/the-twenty-wettest-days-against-the-river.yml) | measure | The twenty wettest days, read against the county's own rivers | 5 | 8v / 1i / 0o | 111 |
-| [who-stood-for-the-village-seats-2023-2025.yml](measure/who-stood-for-the-village-seats-2023-2025.yml) | measure | Who stood for the county's village and township seats, 2023 and 2025 | 4 | 7v / 0i / 0o | 154 |
-| [who-won-and-who-sits.yml](measure/who-won-and-who-sits.yml) | measure | Every village and township seat in the county, and how the person in it arrived | 5 | 9v / 0i / 2o | 206 |
-| [auglaize-river.yml](natural-feature/auglaize-river.yml) | natural-feature | Auglaize River | 3 | 13v / 7i / 0o | 97 |
-| [blanchard-river.yml](natural-feature/blanchard-river.yml) | natural-feature | Blanchard River | 3 | 5v / 2i / 0o | 49 |
-| [great-black-swamp.yml](natural-feature/great-black-swamp.yml) | natural-feature | Great Black Swamp | 5 | 9v / 6i / 1o | 117 |
-| [hog-creek.yml](natural-feature/hog-creek.yml) | natural-feature | Hog Creek | 3 | 8v / 1i / 1o | 75 |
-| [little-hog-creek.yml](natural-feature/little-hog-creek.yml) | natural-feature | Little Hog Creek | 3 | 5v / 0i / 0o | 51 |
-| [little-ottawa-river.yml](natural-feature/little-ottawa-river.yml) | natural-feature | Little Ottawa River | 3 | 7v / 3i / 0o | 66 |
-| [maumee-river-basin.yml](natural-feature/maumee-river-basin.yml) | natural-feature | Maumee River Basin | 2 | 6v / 0i / 0o | 66 |
-| [maumee-river.yml](natural-feature/maumee-river.yml) | natural-feature | Maumee River | 2 | 4v / 1i / 0o | 47 |
-| [ottawa-river.yml](natural-feature/ottawa-river.yml) | natural-feature | Ottawa River | 3 | 17v / 5i / 0o | 115 |
-| [riley-creek.yml](natural-feature/riley-creek.yml) | natural-feature | Riley Creek | 4 | 7v / 1i / 0o | 53 |
-| [scioto-river-basin.yml](natural-feature/scioto-river-basin.yml) | natural-feature | Scioto River Basin | 3 | 9v / 1i / 0o | 78 |
-| [sugar-creek.yml](natural-feature/sugar-creek.yml) | natural-feature | Sugar Creek | 3 | 4v / 2i / 1o | 50 |
-| [allen-county-auditor.yml](office/allen-county-auditor.yml) | office | Auditor of Allen County | 2 | 4v / 1i / 1o | 40 |
-| [allen-county-board-of-commissioners.yml](office/allen-county-board-of-commissioners.yml) | office | Board of Allen County Commissioners | 2 | 9v / 0i / 2o | 67 |
-| [allen-county-clerk-of-courts.yml](office/allen-county-clerk-of-courts.yml) | office | Clerk of Courts of Allen County | 2 | 7v / 2i / 1o | 51 |
-| [allen-county-coroner.yml](office/allen-county-coroner.yml) | office | Coroner of Allen County | 2 | 5v / 1i / 2o | 43 |
-| [allen-county-engineer.yml](office/allen-county-engineer.yml) | office | Engineer of Allen County | 2 | 10v / 5i / 1o | 72 |
-| [allen-county-prosecuting-attorney.yml](office/allen-county-prosecuting-attorney.yml) | office | Prosecuting Attorney of Allen County | 2 | 4v / 1i / 1o | 43 |
-| [allen-county-recorder.yml](office/allen-county-recorder.yml) | office | Recorder of Allen County | 2 | 4v / 1i / 1o | 39 |
-| [allen-county-sheriff.yml](office/allen-county-sheriff.yml) | office | Sheriff of Allen County | 2 | 8v / 4i / 1o | 79 |
-| [allen-county-treasurer.yml](office/allen-county-treasurer.yml) | office | Treasurer of Allen County | 2 | 6v / 2i / 2o | 48 |
-| [clerk-of-the-lima-municipal-court.yml](office/clerk-of-the-lima-municipal-court.yml) | office | Clerk of the Lima Municipal Court | 2 | 2v / 0i / 1o | 28 |
-| [judge-of-the-common-pleas-domestic-relations-division.yml](office/judge-of-the-common-pleas-domestic-relations-division.yml) | office | Judge of the Court of Common Pleas, Domestic Relations Division | 2 | 2v / 2i / 1o | 30 |
-| [judge-of-the-common-pleas-general-division.yml](office/judge-of-the-common-pleas-general-division.yml) | office | Judge of the Court of Common Pleas, General Division | 2 | 4v / 3i / 1o | 46 |
-| [judge-of-the-common-pleas-probate-division.yml](office/judge-of-the-common-pleas-probate-division.yml) | office | Judge of the Court of Common Pleas, Probate Division | 2 | 3v / 2i / 0o | 31 |
-| [judge-of-the-lima-municipal-court.yml](office/judge-of-the-lima-municipal-court.yml) | office | Judge of the Lima Municipal Court | 2 | 2v / 2i / 1o | 38 |
-| [judge-of-the-third-district-court-of-appeals.yml](office/judge-of-the-third-district-court-of-appeals.yml) | office | Judge of the Third District Court of Appeals | 2 | 3v / 3i / 1o | 42 |
-| [lima-city-auditor.yml](office/lima-city-auditor.yml) | office | Auditor of the City of Lima | 2 | 2v / 1i / 0o | 23 |
-| [lima-director-of-law.yml](office/lima-director-of-law.yml) | office | Director of Law of the City of Lima | 2 | 2v / 1i / 1o | 27 |
-| [mayor-of-lima.yml](office/mayor-of-lima.yml) | office | Mayor of Lima | 2 | 14v / 3i / 2o | 123 |
-| [member-of-lima-city-council.yml](office/member-of-lima-city-council.yml) | office | Member of Lima City Council | 2 | 3v / 0i / 1o | 33 |
-| [member-of-the-ohio-house-for-district-78.yml](office/member-of-the-ohio-house-for-district-78.yml) | office | Member of the Ohio House of Representatives, 78th District | 2 | 3v / 2i / 1o | 38 |
-| [member-of-the-ohio-senate-for-district-12.yml](office/member-of-the-ohio-senate-for-district-12.yml) | office | Member of the Ohio Senate, 12th District | 2 | 3v / 3i / 1o | 38 |
-| [president-of-lima-city-council.yml](office/president-of-lima-city-council.yml) | office | President of Lima City Council | 2 | 2v / 0i / 1o | 27 |
-| [representative-in-congress-for-ohios-4th-district.yml](office/representative-in-congress-for-ohios-4th-district.yml) | office | Representative in Congress, Ohio's 4th District | 2 | 5v / 1i / 2o | 49 |
-| [allen-metropolitan-housing-authority.yml](organization/allen-metropolitan-housing-authority.yml) | organization | Allen Metropolitan Housing Authority | 2 | 6v / 3i / 1o | 64 |
-| [apollo-career-center.yml](organization/apollo-career-center.yml) | organization | Apollo Career Center | 2 | 4v / 3i / 1o | 44 |
-| [bluffton-hospital.yml](organization/bluffton-hospital.yml) | organization | Bluffton Hospital | 2 | 6v / 0i / 2o | 56 |
-| [bluffton-public-library.yml](organization/bluffton-public-library.yml) | organization | Bluffton Public Library | 2 | 5v / 2i / 1o | 42 |
-| [bluffton-university.yml](organization/bluffton-university.yml) | organization | Bluffton University | 2 | 6v / 3i / 1o | 64 |
-| [delphos-public-library.yml](organization/delphos-public-library.yml) | organization | Delphos Public Library | 2 | 5v / 1i / 1o | 42 |
-| [der-lima-courier.yml](organization/der-lima-courier.yml) | organization | Der Lima Courier | 2 | 4v / 1i / 1o | 35 |
-| [first-national-bank-of-lima.yml](organization/first-national-bank-of-lima.yml) | organization | First National Bank of Lima | 2 | 7v / 1i / 1o | 53 |
-| [ford-motor-company.yml](organization/ford-motor-company.yml) | organization | Ford Motor Company | 1 | 1v / 2i / 1o | 29 |
-| [fort-wayne-van-wert-and-lima-traction-company.yml](organization/fort-wayne-van-wert-and-lima-traction-company.yml) | organization | The Fort Wayne, Van Wert & Lima Traction Company | 3 | 4v / 1i / 1o | 60 |
-| [gramm-bernstein-motor-truck-company.yml](organization/gramm-bernstein-motor-truck-company.yml) | organization | Gramm-Bernstein Motor Truck Company | 2 | 7v / 0i / 2o | 50 |
-| [institute-for-orthopaedic-surgery.yml](organization/institute-for-orthopaedic-surgery.yml) | organization | Institute for Orthopaedic Surgery | 2 | 6v / 1i / 0o | 55 |
-| [james-a-rhodes-state-college.yml](organization/james-a-rhodes-state-college.yml) | organization | James A. Rhodes State College | 2 | 6v / 1i / 2o | 50 |
-| [kindred-hospital-lima.yml](organization/kindred-hospital-lima.yml) | organization | Kindred Hospital Lima | 2 | 6v / 1i / 1o | 52 |
-| [lima-locomotive-works.yml](organization/lima-locomotive-works.yml) | organization | Lima Locomotive Works | 2 | 3v / 3i / 1o | 48 |
-| [lima-memorial-health-system.yml](organization/lima-memorial-health-system.yml) | organization | Lima Memorial Health System | 2 | 8v / 2i / 1o | 68 |
-| [lima-public-library.yml](organization/lima-public-library.yml) | organization | Lima Public Library | 2 | 7v / 1i / 1o | 50 |
-| [lima-refining-company.yml](organization/lima-refining-company.yml) | organization | Lima Refining Company | 2 | 6v / 0i / 1o | 39 |
-| [market-street-presbyterian-church.yml](organization/market-street-presbyterian-church.yml) | organization | Market Street Presbyterian Church | 2 | 6v / 0i / 1o | 47 |
-| [mercy-health-st-ritas-medical-center.yml](organization/mercy-health-st-ritas-medical-center.yml) | organization | Mercy Health–St. Rita's Medical Center | 2 | 7v / 0i / 1o | 53 |
-| [ohio-electric-railway.yml](organization/ohio-electric-railway.yml) | organization | The Ohio Electric Railway Company | 1 | 5v / 3i / 1o | 61 |
-| [ohio-state-beauty-academy.yml](organization/ohio-state-beauty-academy.yml) | organization | Ohio State Beauty Academy | 2 | 3v / 3i / 1o | 42 |
-| [ohio-state-university-at-lima.yml](organization/ohio-state-university-at-lima.yml) | organization | Ohio State University-Lima Campus | 2 | 6v / 1i / 1o | 45 |
-| [solar-refining-company.yml](organization/solar-refining-company.yml) | organization | Solar Refining Company | 2 | 7v / 0i / 1o | 55 |
-| [standard-oil.yml](organization/standard-oil.yml) | organization | Standard Oil | 2 | 6v / 3i / 1o | 58 |
-| [superior-credit-union.yml](organization/superior-credit-union.yml) | organization | Superior Credit Union, Inc. | 2 | 7v / 1i / 3o | 61 |
-| [temple-beth-israel.yml](organization/temple-beth-israel.yml) | organization | Temple Beth Israel | 2 | 4v / 1i / 2o | 44 |
-| [the-bluffton-news.yml](organization/the-bluffton-news.yml) | organization | The Bluffton News | 2 | 4v / 1i / 1o | 44 |
-| [the-lima-argus.yml](organization/the-lima-argus.yml) | organization | The Lima Argus | 2 | 2v / 1i / 1o | 40 |
-| [the-lima-citizen.yml](organization/the-lima-citizen.yml) | organization | The Lima Citizen | 2 | 5v / 1i / 1o | 40 |
-| [the-lima-news.yml](organization/the-lima-news.yml) | organization | The Lima News | 2 | 6v / 1i / 1o | 56 |
-| [the-porcupine.yml](organization/the-porcupine.yml) | organization | The Porcupine | 2 | 3v / 1i / 1o | 36 |
-| [trinity-methodist-episcopal-church.yml](organization/trinity-methodist-episcopal-church.yml) | organization | Trinity Methodist Episcopal Church | 2 | 4v / 2i / 1o | 48 |
-| [university-of-northwestern-ohio.yml](organization/university-of-northwestern-ohio.yml) | organization | University of Northwestern Ohio | 2 | 8v / 1i / 1o | 64 |
-| [western-ohio-railway.yml](organization/western-ohio-railway.yml) | organization | The Western Ohio Railway Company | 2 | 5v / 3i / 1o | 59 |
-| [canal-era.yml](period/canal-era.yml) | period | The canal era | 2 | 6v / 5i / 2o | 61 |
-| [deindustrialization.yml](period/deindustrialization.yml) | period | Deindustrialization in Allen County | 8 | 13v / 12i / 2o | 144 |
-| [depopulation.yml](period/depopulation.yml) | period | The depopulation of Lima and Allen County | 15 | 21v / 16i / 2o | 262 |
-| [lima-oil-boom.yml](period/lima-oil-boom.yml) | period | The Lima oil boom | 5 | 9v / 9i / 2o | 103 |
-| [the-civil-war-in-allen-county.yml](period/the-civil-war-in-allen-county.yml) | period | The Civil War in Allen County | 4 | 3v / 5i / 3o | 82 |
-| [the-second-world-war-in-allen-county.yml](period/the-second-world-war-in-allen-county.yml) | period | The Second World War in Allen County | 2 | 9v / 4i / 3o | 78 |
-| [the-world-war-in-allen-county.yml](period/the-world-war-in-allen-county.yml) | period | The World War in Allen County | 4 | 8v / 2i / 2o | 71 |
-| [aaron-fisher.yml](person/aaron-fisher.yml) | person | Aaron Fisher | 2 | 1v / 1i / 0o | 18 |
-| [alexander-beatty.yml](person/alexander-beatty.yml) | person | Alexander Beatty | 2 | 1v / 1i / 0o | 18 |
-| [alexander-shenk.yml](person/alexander-shenk.yml) | person | Alexander Shenk | 3 | 6v / 3i / 1o | 61 |
-| [allen-l-metheany.yml](person/allen-l-metheany.yml) | person | Allen L. Metheany | 2 | 3v / 1i / 2o | 34 |
-| [anthony-c-wilkerson.yml](person/anthony-c-wilkerson.yml) | person | Anthony C. Wilkerson | 2 | 2v / 1i / 1o | 21 |
-| [anthony-layton-geiger.yml](person/anthony-layton-geiger.yml) | person | Anthony Layton Geiger | 2 | 2v / 2i / 1o | 27 |
-| [benjamin-f-welty.yml](person/benjamin-f-welty.yml) | person | Benjamin F. Welty | 2 | 7v / 1i / 1o | 58 |
-| [benjamin-faurot.yml](person/benjamin-faurot.yml) | person | Benjamin C. Faurot | 2 | 14v / 6i / 2o | 120 |
-| [benjamin-s-miller.yml](person/benjamin-s-miller.yml) | person | Benjamin S. Miller | 2 | 2v / 1i / 0o | 29 |
-| [beth-a-seibert.yml](person/beth-a-seibert.yml) | person | Beth A. Seibert | 2 | 1v / 1i / 0o | 21 |
-| [brian-winegardner.yml](person/brian-winegardner.yml) | person | Brian Winegardner | 2 | 1v / 1i / 0o | 18 |
-| [brion-e-rhodes.yml](person/brion-e-rhodes.yml) | person | Brion E. Rhodes | 2 | 3v / 1i / 0o | 23 |
-| [calvin-s-brice.yml](person/calvin-s-brice.yml) | person | Calvin S. Brice | 3 | 12v / 1i / 1o | 85 |
-| [charles-h-williams.yml](person/charles-h-williams.yml) | person | Charles H. Williams | 2 | 1v / 1i / 0o | 18 |
-| [charles-n-lamison.yml](person/charles-n-lamison.yml) | person | Charles N. Lamison | 2 | 13v / 3i / 1o | 79 |
-| [charles-w-baxter.yml](person/charles-w-baxter.yml) | person | Charles W. Baxter | 2 | 1v / 1i / 0o | 18 |
-| [charles-w-harrod.yml](person/charles-w-harrod.yml) | person | Charles W. Harrod | 2 | 1v / 1i / 0o | 18 |
-| [christopher-wood.yml](person/christopher-wood.yml) | person | Christopher Wood | 2 | 8v / 0i / 1o | 64 |
-| [clay-t-cotterman.yml](person/clay-t-cotterman.yml) | person | Clay T. Cotterman | 2 | 1v / 1i / 0o | 18 |
-| [cory-alan-noonan.yml](person/cory-alan-noonan.yml) | person | Cory Alan Noonan | 2 | 2v / 1i / 0o | 21 |
-| [daniel-w-beck.yml](person/daniel-w-beck.yml) | person | Daniel W. Beck | 2 | 1v / 1i / 0o | 18 |
-| [derry-l-glenn.yml](person/derry-l-glenn.yml) | person | Derry L. Glenn | 2 | 2v / 1i / 1o | 21 |
-| [destiny-rae-caldwell.yml](person/destiny-rae-caldwell.yml) | person | Destiny Rae Caldwell | 2 | 2v / 2i / 0o | 28 |
-| [donald-f-sarber.yml](person/donald-f-sarber.yml) | person | Donald F. Sarber | 2 | 2v / 1i / 1o | 26 |
-| [dr-samuel-a-baxter.yml](person/dr-samuel-a-baxter.yml) | person | Dr. Samuel A. Baxter | 4 | 6v / 4i / 2o | 72 |
-| [edward-l-fair.yml](person/edward-l-fair.yml) | person | Edward L. Fair | 2 | 1v / 1i / 0o | 18 |
-| [elias-a-bogart.yml](person/elias-a-bogart.yml) | person | Elias A. Bogart | 2 | 1v / 1i / 0o | 18 |
-| [ephraim-shay.yml](person/ephraim-shay.yml) | person | Ephraim Shay | 2 | 0v / 2i / 1o | 22 |
-| [eugene-barr.yml](person/eugene-barr.yml) | person | Eugene Barr | 2 | 6v / 2i / 0o | 41 |
-| [f-m-watt.yml](person/f-m-watt.yml) | person | F. M. Watt | 2 | 1v / 1i / 0o | 18 |
-| [frank-a-burkhardt.yml](person/frank-a-burkhardt.yml) | person | Frank A. Burkhardt | 2 | 2v / 1i / 1o | 35 |
-| [frank-e-mcclain.yml](person/frank-e-mcclain.yml) | person | Frank E. McClain | 2 | 6v / 0i / 2o | 42 |
-| [george-w-overmyer.yml](person/george-w-overmyer.yml) | person | George W. Overmyer | 2 | 5v / 1i / 1o | 40 |
-| [h-s-prophet.yml](person/h-s-prophet.yml) | person | H. S. Prophet | 2 | 10v / 2i / 1o | 75 |
-| [harvey-b-crosson.yml](person/harvey-b-crosson.yml) | person | Harvey B. Crosson | 2 | 1v / 1i / 0o | 18 |
-| [henry-d-v-williams.yml](person/henry-d-v-williams.yml) | person | Henry D. V. Williams | 2 | 8v / 2i / 1o | 60 |
-| [henry-lippencott.yml](person/henry-lippencott.yml) | person | Henry Lippencott | 2 | 2v / 2i / 0o | 20 |
-| [henry-van-gunter.yml](person/henry-van-gunter.yml) | person | Henry Van Gunter | 4 | 9v / 0i / 0o | 68 |
-| [hiram-stotts.yml](person/hiram-stotts.yml) | person | Hiram Stotts | 2 | 1v / 1i / 0o | 18 |
-| [isaac-bailey.yml](person/isaac-bailey.yml) | person | Isaac Bailey | 2 | 1v / 1i / 0o | 18 |
-| [isaiah-pillars.yml](person/isaiah-pillars.yml) | person | Isaiah S. Pillars | 2 | 11v / 3i / 2o | 82 |
-| [james-a-colbath.yml](person/james-a-colbath.yml) | person | James A. Colbath | 2 | 1v / 1i / 0o | 18 |
-| [james-a-hover.yml](person/james-a-hover.yml) | person | James A. Hover | 3 | 5v / 2i / 1o | 69 |
-| [james-b-townsend.yml](person/james-b-townsend.yml) | person | James B. Townsend | 2 | 9v / 2i / 1o | 73 |
-| [james-d-jordan.yml](person/james-d-jordan.yml) | person | James D. Jordan | 2 | 5v / 2i / 1o | 46 |
-| [james-g-link.yml](person/james-g-link.yml) | person | James G. Link | 2 | 2v / 1i / 1o | 22 |
-| [james-k-everett.yml](person/james-k-everett.yml) | person | James K. Everett | 2 | 2v / 1i / 1o | 20 |
-| [jamie-lamar-dixon-jr.yml](person/jamie-lamar-dixon-jr.yml) | person | Jamie Lamar Dixon Jr. | 2 | 2v / 1i / 1o | 21 |
-| [jeannine-m-jordan.yml](person/jeannine-m-jordan.yml) | person | Jeannine M. Jordan | 2 | 2v / 1i / 2o | 21 |
-| [jeffrey-l-reed.yml](person/jeffrey-l-reed.yml) | person | Jeffrey L. Reed | 2 | 3v / 2i / 0o | 31 |
-| [jennifer-moree-mcbride.yml](person/jennifer-moree-mcbride.yml) | person | Jennifer Moree McBride | 2 | 1v / 1i / 0o | 21 |
-| [jess-l-sarber.yml](person/jess-l-sarber.yml) | person | Jess L. Sarber | 2 | 4v / 2i / 1o | 43 |
-| [jesse-james-lowe-ii.yml](person/jesse-james-lowe-ii.yml) | person | Jesse James Lowe II | 2 | 2v / 1i / 1o | 21 |
-| [john-allen.yml](person/john-allen.yml) | person | John Allen | 2 | 2v / 3i / 1o | 40 |
-| [john-franks.yml](person/john-franks.yml) | person | John Franks | 2 | 2v / 1i / 0o | 26 |
-| [john-keller.yml](person/john-keller.yml) | person | John Keller | 2 | 2v / 1i / 0o | 20 |
-| [john-r-willamowski.yml](person/john-r-willamowski.yml) | person | John R. Willamowski | 1 | 4v / 3i / 1o | 40 |
-| [john-richard-payne.yml](person/john-richard-payne.yml) | person | John Richard Payne | 2 | 3v / 2i / 0o | 31 |
-| [john-thomas-meyer.yml](person/john-thomas-meyer.yml) | person | John Thomas Meyer | 2 | 3v / 1i / 0o | 23 |
-| [john-w-cook.yml](person/john-w-cook.yml) | person | John W. Cook | 2 | 1v / 1i / 0o | 18 |
-| [jonathan-m-neeper.yml](person/jonathan-m-neeper.yml) | person | Jonathan M. Neeper | 2 | 2v / 1i / 1o | 21 |
-| [juergen-a-waldick.yml](person/juergen-a-waldick.yml) | person | Juergen A. Waldick | 1 | 4v / 3i / 1o | 40 |
-| [krista-n-bohn.yml](person/krista-n-bohn.yml) | person | Krista N. Bohn | 2 | 2v / 1i / 0o | 21 |
-| [lawrence-oneill.yml](person/lawrence-oneill.yml) | person | Lawrence O’Neill | 2 | 2v / 2i / 0o | 33 |
-| [mark-c-miller.yml](person/mark-c-miller.yml) | person | Mark C. Miller | 1 | 4v / 3i / 1o | 40 |
-| [mathias-h-nichols.yml](person/mathias-h-nichols.yml) | person | Mathias H. Nichols | 2 | 9v / 1i / 1o | 57 |
-| [mathias-ridenour.yml](person/mathias-ridenour.yml) | person | Mathias Ridenour | 2 | 2v / 1i / 0o | 28 |
-| [matt-c-staley.yml](person/matt-c-staley.yml) | person | Matt C. Staley | 2 | 3v / 2i / 0o | 31 |
-| [matthew-b-treglia.yml](person/matthew-b-treglia.yml) | person | Matthew B. Treglia | 2 | 1v / 1i / 0o | 18 |
-| [matthew-c-huffman.yml](person/matthew-c-huffman.yml) | person | Matthew C. Huffman | 2 | 5v / 3i / 1o | 44 |
-| [mona-s-losh.yml](person/mona-s-losh.yml) | person | Mona S. Losh | 2 | 3v / 2i / 1o | 36 |
-| [mp-hoagland.yml](person/mp-hoagland.yml) | person | M.P. Hoagland | 2 | 1v / 1i / 0o | 18 |
-| [peter-mccown.yml](person/peter-mccown.yml) | person | Peter McCown | 2 | 4v / 1i / 3o | 35 |
-| [rachael-s-gilroy.yml](person/rachael-s-gilroy.yml) | person | Rachael S. Gilroy | 2 | 1v / 1i / 0o | 18 |
-| [ralph-s-marshall.yml](person/ralph-s-marshall.yml) | person | Ralph S. Marshall | 2 | 1v / 1i / 0o | 18 |
-| [randall-s-bartels.yml](person/randall-s-bartels.yml) | person | Randall S. Bartels | 2 | 2v / 1i / 1o | 21 |
-| [richard-metheany.yml](person/richard-metheany.yml) | person | Richard Metheany | 2 | 7v / 4i / 1o | 68 |
-| [samuel-a-baxter.yml](person/samuel-a-baxter.yml) | person | Samuel A. Baxter | 3 | 10v / 4i / 1o | 84 |
-| [samuel-a-crish.yml](person/samuel-a-crish.yml) | person | Samuel A. Crish | 2 | 1v / 1i / 0o | 18 |
-| [samuel-buckmaster.yml](person/samuel-buckmaster.yml) | person | Samuel Buckmaster | 2 | 1v / 1i / 0o | 18 |
-| [samuel-collins.yml](person/samuel-collins.yml) | person | Samuel Collins | 2 | 5v / 1i / 0o | 41 |
-| [samuel-forrer.yml](person/samuel-forrer.yml) | person | Samuel Forrer | 3 | 4v / 0i / 1o | 40 |
-| [samuel-s-yoder.yml](person/samuel-s-yoder.yml) | person | Samuel S. Yoder | 2 | 11v / 2i / 1o | 78 |
-| [sharetta-t-smith.yml](person/sharetta-t-smith.yml) | person | Sharetta T. Smith | 2 | 2v / 1i / 1o | 22 |
-| [sherman-e-eley.yml](person/sherman-e-eley.yml) | person | Sherman E. Eley | 2 | 2v / 1i / 0o | 26 |
-| [susan-manchester.yml](person/susan-manchester.yml) | person | Susan Manchester | 1 | 4v / 1i / 1o | 34 |
-| [tammie-k-hursh.yml](person/tammie-k-hursh.yml) | person | Tammie K. Hursh | 2 | 3v / 2i / 0o | 31 |
-| [terri-lynn-kohlrieser.yml](person/terri-lynn-kohlrieser.yml) | person | Terri Lynn Kohlrieser | 2 | 3v / 2i / 0o | 31 |
-| [thomas-michael-wa-jones.yml](person/thomas-michael-wa-jones.yml) | person | Thomas Michael Wa Jones | 2 | 1v / 2i / 1o | 22 |
-| [todd-e-kohlrieser.yml](person/todd-e-kohlrieser.yml) | person | Todd E. Kohlrieser | 2 | 3v / 2i / 0o | 31 |
-| [todd-gordon.yml](person/todd-gordon.yml) | person | Todd Gordon | 2 | 2v / 1i / 1o | 21 |
-| [william-akerman.yml](person/william-akerman.yml) | person | William Akerman | 2 | 7v / 4i / 1o | 68 |
-| [william-h-harter.yml](person/william-h-harter.yml) | person | William H. Harter | 2 | 5v / 2i / 0o | 36 |
-| [william-l-ferguson.yml](person/william-l-ferguson.yml) | person | William L. Ferguson | 2 | 4v / 0i / 3o | 39 |
-| [william-miller.yml](person/william-miller.yml) | person | William Miller | 2 | 4v / 2i / 0o | 37 |
-| [william-r-dailey.yml](person/william-r-dailey.yml) | person | William R. Dailey | 2 | 1v / 1i / 1o | 20 |
-| [william-r-zimmerman.yml](person/william-r-zimmerman.yml) | person | William R. Zimmerman | 1 | 4v / 3i / 1o | 40 |
-| [william-tingle.yml](person/william-tingle.yml) | person | William Tingle | 2 | 1v / 1i / 0o | 18 |
-| [william-v-daley.yml](person/william-v-daley.yml) | person | William V. Daley | 2 | 4v / 1i / 1o | 39 |
-| [allen-county.yml](place/allen-county.yml) | place | Allen County | 4 | 17v / 7i / 2o | 170 |
-| [amanda-township.yml](place/amanda-township.yml) | place | Amanda Township | 4 | 10v / 3i / 1o | 82 |
-| [american-township.yml](place/american-township.yml) | place | American Township | 3 | 13v / 4i / 0o | 107 |
-| [auglaize-township.yml](place/auglaize-township.yml) | place | Auglaize Township | 3 | 11v / 2i / 1o | 85 |
-| [bath-township.yml](place/bath-township.yml) | place | Bath Township | 3 | 10v / 3i / 1o | 82 |
-| [beaverdam.yml](place/beaverdam.yml) | place | Beaverdam | 4 | 12v / 1i / 2o | 93 |
-| [bluffton.yml](place/bluffton.yml) | place | Bluffton | 4 | 17v / 4i / 3o | 122 |
-| [cairo.yml](place/cairo.yml) | place | Cairo | 4 | 11v / 1i / 1o | 77 |
-| [delphos.yml](place/delphos.yml) | place | Delphos | 4 | 11v / 5i / 1o | 104 |
-| [elida.yml](place/elida.yml) | place | Elida | 4 | 12v / 3i / 2o | 93 |
-| [fort-shawnee.yml](place/fort-shawnee.yml) | place | Fort Shawnee | 2 | 11v / 2i / 0o | 75 |
-| [gomer.yml](place/gomer.yml) | place | Gomer | 3 | 8v / 1i / 1o | 81 |
-| [harrod.yml](place/harrod.yml) | place | Harrod | 4 | 7v / 0i / 1o | 57 |
-| [jackson-township.yml](place/jackson-township.yml) | place | Jackson Township | 3 | 9v / 0i / 2o | 64 |
-| [lafayette.yml](place/lafayette.yml) | place | Lafayette | 4 | 8v / 1i / 1o | 66 |
-| [lima.yml](place/lima.yml) | place | Lima | 3 | 46v / 11i / 1o | 306 |
-| [marion-township.yml](place/marion-township.yml) | place | Marion Township | 3 | 9v / 1i / 1o | 65 |
-| [monroe-township.yml](place/monroe-township.yml) | place | Monroe Township | 3 | 8v / 2i / 1o | 59 |
-| [perry-township.yml](place/perry-township.yml) | place | Perry Township | 3 | 7v / 2i / 1o | 51 |
-| [richland-township.yml](place/richland-township.yml) | place | Richland Township | 3 | 8v / 2i / 1o | 58 |
-| [shawnee-township.yml](place/shawnee-township.yml) | place | Shawnee Township | 3 | 10v / 2i / 0o | 77 |
-| [spencer-township.yml](place/spencer-township.yml) | place | Spencer Township | 3 | 8v / 2i / 1o | 61 |
-| [spencerville.yml](place/spencerville.yml) | place | Spencerville | 4 | 9v / 0i / 1o | 67 |
-| [sugar-creek-township.yml](place/sugar-creek-township.yml) | place | Sugar Creek Township | 3 | 8v / 2i / 0o | 65 |
-| [westminster.yml](place/westminster.yml) | place | Westminster | 3 | 3v / 0i / 0o | 46 |
-| [allen-county-current-congressional-district.yml](question/allen-county-current-congressional-district.yml) | question | Which congressional district is Allen County in now? | 5 | 7v / 1i / 0o | 98 |
-| [namesake-of-allen-county.yml](question/namesake-of-allen-county.yml) | question | Who is Allen County named for? | 3 | 7v / 5i / 1o | 80 |
-| [pre-1970-population-series.yml](question/pre-1970-population-series.yml) | question | What was Allen County's population before 1970, and when did Lima peak? | 5 | 8v / 5i / 1o | 140 |
-| [the-wettest-days-with-no-event.yml](question/the-wettest-days-with-no-event.yml) | question | ? Fifteen of the twenty wettest days in the county's record have no event | 6 | 9v / 0i / 1o | 111 |
-| [two-irregular-sheriff-transitions.yml](question/two-irregular-sheriff-transitions.yml) | question | What happened at the two irregular sheriff transitions? | 4 | 3v / 0i / 1o | 56 |
-| [what-became-of-german-and-ottawa-townships.yml](question/what-became-of-german-and-ottawa-townships.yml) | question | What became of German and Ottawa townships? | 5 | 11v / 6i / 1o | 118 |
-| [what-happened-to-the-village-of-fort-shawnee.yml](question/what-happened-to-the-village-of-fort-shawnee.yml) | question | What happened to the Village of Fort Shawnee? | 5 | 8v / 7i / 2o | 163 |
-| [when-allen-county-was-organized.yml](question/when-allen-county-was-organized.yml) | question | When was Allen County's government organized? | 3 | 7v / 1i / 0o | 71 |
-| [when-limas-first-congregation-was-organized.yml](question/when-limas-first-congregation-was-organized.yml) | question | When Lima's first congregation was organized | 4 | 3v / 1i / 0o | 49 |
-| [when-the-farmland-went.yml](question/when-the-farmland-went.yml) | question | When did Allen County stop being nine-tenths farmland? | 7 | 8v / 6i / 2o | 136 |
-| [where-the-advanced-placement-went.yml](question/where-the-advanced-placement-went.yml) | question | Why did Allen County's high schools stop offering Advanced Placement? | 5 | 5v / 2i / 2o | 85 |
-| [where-the-auglaize-rises.yml](question/where-the-auglaize-rises.yml) | question | Does the Auglaize River rise in Allen County? | 3 | 2v / 1i / 0o | 38 |
-| [who-lives-in-the-county-without-housing.yml](question/who-lives-in-the-county-without-housing.yml) | question | Who are the 1,360 people in a Lima block with no housing units? | 8 | 9v / 3i / 1o | 118 |
-| [why-allen-countys-lending-outcomes-differ.yml](question/why-allen-countys-lending-outcomes-differ.yml) | question | Why do Allen County's mortgage outcomes differ by race and by purpose? | 4 | 4v / 1i / 2o | 54 |
-| [why-allen-countys-villages-are-staffed-by-appointment.yml](question/why-allen-countys-villages-are-staffed-by-appointment.yml) | question | Why are Allen County's village seats filled by appointment where its township seats are not? | 7 | 12v / 2i / 3o | 150 |
-| [why-hud-and-the-survey-count-different-assisted-renters.yml](question/why-hud-and-the-survey-count-different-assisted-renters.yml) | question | Why do HUD's programme file and HUD's survey tables disagree about the county's assisted renters? | 4 | 1v / 3i / 1o | 77 |
-| [why-one-child-in-five-is-not-in-these-districts.yml](question/why-one-child-in-five-is-not-in-these-districts.yml) | question | Where are the children who live in these districts and are not enrolled in them? | 4 | 2v / 4i / 3o | 83 |
-| [allen-correctional-institution.yml](site/allen-correctional-institution.yml) | site | Allen Correctional Institution | 2 | 8v / 5i / 1o | 75 |
-| [allen-county-courthouse.yml](site/allen-county-courthouse.yml) | site | Allen County Courthouse | 3 | 12v / 4i / 1o | 111 |
-| [allen-county-justice-center.yml](site/allen-county-justice-center.yml) | site | Allen County Justice Center | 3 | 4v / 5i / 2o | 67 |
-| [camp-lima.yml](site/camp-lima.yml) | site | Camp Lima | 2 | 7v / 3i / 3o | 65 |
-| [ford-lima-engine-plant.yml](site/ford-lima-engine-plant.yml) | site | Ford Lima Engine Plant | 5 | 16v / 8i / 1o | 144 |
-| [fort-amanda.yml](site/fort-amanda.yml) | site | Fort Amanda | 2 | 15v / 2i / 0o | 98 |
-| [hay-road-bridge.yml](site/hay-road-bridge.yml) | site | The Hay Road bridge over the Auglaize River | 2 | 7v / 5i / 1o | 65 |
-| [lima-army-tank-plant.yml](site/lima-army-tank-plant.yml) | site | Joint Systems Manufacturing Center (Lima Army Tank Plant) | 3 | 26v / 12i / 1o | 231 |
-| [lima-locomotive-works-plant.yml](site/lima-locomotive-works-plant.yml) | site | Lima Locomotive Works (plant) | 3 | 3v / 4i / 2o | 53 |
-| [lima-memorial-hall.yml](site/lima-memorial-hall.yml) | site | Allen County Memorial Hall | 2 | 6v / 4i / 0o | 57 |
-| [lima-pennsylvania-railroad-depot.yml](site/lima-pennsylvania-railroad-depot.yml) | site | Lima Pennsylvania Railroad Passenger Depot | 2 | 6v / 1i / 1o | 42 |
-| [lima-refinery.yml](site/lima-refinery.yml) | site | Lima Refinery | 7 | 11v / 5i / 2o | 130 |
-| [lima-state-hospital.yml](site/lima-state-hospital.yml) | site | Lima State Hospital | 3 | 14v / 7i / 2o | 108 |
-| [miami-and-erie-canal.yml](site/miami-and-erie-canal.yml) | site | Miami and Erie Canal | 3 | 16v / 4i / 1o | 121 |
-| [national-lime-and-stone-lima-quarry.yml](site/national-lime-and-stone-lima-quarry.yml) | site | National Lime & Stone, Lima Plant | 4 | 6v / 2i / 1o | 60 |
-| [oakwood-correctional-facility.yml](site/oakwood-correctional-facility.yml) | site | Oakwood Correctional Facility | 2 | 4v / 3i / 1o | 48 |
-| [auditor-2023-rachael-s-gilroy.yml](tenure/auditor-2023-rachael-s-gilroy.yml) | tenure | Rachael S. Gilroy, Auditor of Allen County, term of 2023–2027 | 3 | 2v / 2i / 0o | 32 |
-| [clerk-of-courts-2025-jennifer-moree-mcbride.yml](tenure/clerk-of-courts-2025-jennifer-moree-mcbride.yml) | tenure | Jennifer Moree McBride, Clerk of Courts of Allen County, term of 2025–2028 | 3 | 1v / 2i / 0o | 28 |
-| [commissioner-1884-alexander-shenk.yml](tenure/commissioner-1884-alexander-shenk.yml) | tenure | Alexander Shenk, Allen County Commissioner, 1884–1886 | 3 | 1v / 2i / 0o | 33 |
-| [commissioner-2023-brian-winegardner.yml](tenure/commissioner-2023-brian-winegardner.yml) | tenure | Brian Winegardner, Commissioner of Allen County, term of 2023–2026 | 3 | 2v / 2i / 0o | 31 |
-| [commissioner-2025-beth-a-seibert.yml](tenure/commissioner-2025-beth-a-seibert.yml) | tenure | Beth A. Seibert, Commissioner of Allen County, term of 2025–2029 | 3 | 2v / 2i / 0o | 31 |
-| [commissioner-2025-cory-alan-noonan.yml](tenure/commissioner-2025-cory-alan-noonan.yml) | tenure | Cory Alan Noonan, Commissioner of Allen County, term of 2025–2029 | 3 | 2v / 2i / 0o | 31 |
-| [congress-2025-james-d-jordan.yml](tenure/congress-2025-james-d-jordan.yml) | tenure | James D. Jordan, Representative in Congress, Ohio's 4th District, term of 2025–2027 | 3 | 2v / 2i / 1o | 32 |
-| [coroner-2025-john-thomas-meyer.yml](tenure/coroner-2025-john-thomas-meyer.yml) | tenure | John Thomas Meyer, Coroner of Allen County, term of 2025–2028 | 3 | 2v / 2i / 1o | 33 |
-| [domestic-2023-matt-c-staley.yml](tenure/domestic-2023-matt-c-staley.yml) | tenure | Matt C. Staley, Judge of the Court of Common Pleas, Domestic Relations Division, term of 2023–2028 | 3 | 2v / 2i / 0o | 30 |
-| [engineer-2025-brion-e-rhodes.yml](tenure/engineer-2025-brion-e-rhodes.yml) | tenure | Brion E. Rhodes, Engineer of Allen County, term of 2025–2028 | 3 | 2v / 2i / 1o | 34 |
-| [general-2023-jeffrey-l-reed.yml](tenure/general-2023-jeffrey-l-reed.yml) | tenure | Jeffrey L. Reed, Judge of the Court of Common Pleas, General Division, term of 2023–2029 | 3 | 2v / 2i / 0o | 30 |
-| [general-2025-terri-lynn-kohlrieser.yml](tenure/general-2025-terri-lynn-kohlrieser.yml) | tenure | Terri Lynn Kohlrieser, Judge of the Court of Common Pleas, General Division, term of 2025–2030 | 3 | 2v / 2i / 1o | 33 |
-| [lima-auditor-2026-randall-s-bartels.yml](tenure/lima-auditor-2026-randall-s-bartels.yml) | tenure | Randall S. Bartels, Auditor of the City of Lima, term of 2026–2029 | 3 | 2v / 1i / 1o | 29 |
-| [lima-council-1st-ward-2026-todd-gordon.yml](tenure/lima-council-1st-ward-2026-todd-gordon.yml) | tenure | Todd Gordon, Member of Lima City Council for the 1st Ward, term of 2026–2030 | 3 | 2v / 1i / 1o | 27 |
-| [lima-council-2nd-ward-2024-anthony-c-wilkerson.yml](tenure/lima-council-2nd-ward-2024-anthony-c-wilkerson.yml) | tenure | Anthony C. Wilkerson, Member of Lima City Council for the 2nd Ward, term of 2024–2028 | 3 | 2v / 1i / 1o | 27 |
-| [lima-council-3rd-ward-2026-jesse-james-lowe-ii.yml](tenure/lima-council-3rd-ward-2026-jesse-james-lowe-ii.yml) | tenure | Jesse James Lowe II, Member of Lima City Council for the 3rd Ward, term of 2026–2030 | 3 | 2v / 1i / 1o | 27 |
-| [lima-council-4th-ward-2024-jeannine-m-jordan.yml](tenure/lima-council-4th-ward-2024-jeannine-m-jordan.yml) | tenure | Jeannine M. Jordan, Member of Lima City Council for the 4th Ward, term of 2024–2028 | 3 | 2v / 1i / 2o | 31 |
-| [lima-council-5th-ward-2026-thomas-michael-wa-jones.yml](tenure/lima-council-5th-ward-2026-thomas-michael-wa-jones.yml) | tenure | Thomas Michael Wa Jones, Member of Lima City Council for the 5th Ward, term of 2026–2030 | 3 | 2v / 1i / 1o | 27 |
-| [lima-council-6th-ward-2024-derry-l-glenn.yml](tenure/lima-council-6th-ward-2024-derry-l-glenn.yml) | tenure | Derry L. Glenn, Member of Lima City Council for the 6th Ward, term of 2024–2028 | 3 | 2v / 1i / 1o | 26 |
-| [lima-council-7th-ward-2026-jonathan-m-neeper.yml](tenure/lima-council-7th-ward-2026-jonathan-m-neeper.yml) | tenure | Jonathan M. Neeper, Member of Lima City Council for the 7th Ward, term of 2026–2030 | 3 | 2v / 1i / 1o | 26 |
-| [lima-council-president-2024-jamie-lamar-dixon-jr.yml](tenure/lima-council-president-2024-jamie-lamar-dixon-jr.yml) | tenure | Jamie Lamar Dixon Jr., President of Lima City Council, term of 2024–2028 | 3 | 2v / 1i / 1o | 27 |
-| [lima-law-2026-anthony-layton-geiger.yml](tenure/lima-law-2026-anthony-layton-geiger.yml) | tenure | Anthony Layton Geiger, Director of Law of the City of Lima, term of 2026–2029 | 3 | 2v / 1i / 1o | 27 |
-| [lima-municipal-clerk-2022-james-g-link.yml](tenure/lima-municipal-clerk-2022-james-g-link.yml) | tenure | James G. Link, Clerk of the Lima Municipal Court, term of 2022–2027 | 3 | 2v / 1i / 1o | 27 |
-| [mayor-1842-henry-d-v-williams.yml](tenure/mayor-1842-henry-d-v-williams.yml) | tenure | Henry D. V. Williams, Mayor of Lima, from 1842 | 3 | 4v / 1i / 0o | 35 |
-| [mayor-1851-samuel-a-baxter.yml](tenure/mayor-1851-samuel-a-baxter.yml) | tenure | Samuel A. Baxter, Mayor of Lima, 1851-1853 | 3 | 1v / 1i / 0o | 32 |
-| [mayor-1854-samuel-a-baxter.yml](tenure/mayor-1854-samuel-a-baxter.yml) | tenure | Samuel A. Baxter, Mayor of Lima, 1854-1856 | 3 | 2v / 1i / 0o | 30 |
-| [mayor-1869-george-w-overmyer.yml](tenure/mayor-1869-george-w-overmyer.yml) | tenure | George W. Overmyer, Mayor of Lima, 1869-1870 | 3 | 2v / 1i / 0o | 30 |
-| [mayor-1870-richard-metheany.yml](tenure/mayor-1870-richard-metheany.yml) | tenure | Richard Metheany, Mayor of Lima, 1870-1874 | 3 | 2v / 1i / 0o | 30 |
-| [mayor-1882-h-s-prophet.yml](tenure/mayor-1882-h-s-prophet.yml) | tenure | H. S. Prophet, Mayor of Lima, 1882-1884 | 3 | 4v / 0i / 0o | 36 |
-| [mayor-2025-sharetta-t-smith.yml](tenure/mayor-2025-sharetta-t-smith.yml) | tenure | Sharetta T. Smith, Mayor of Lima, term of 2025–2029 | 3 | 5v / 3i / 0o | 50 |
-| [municipal-2022-tammie-k-hursh.yml](tenure/municipal-2022-tammie-k-hursh.yml) | tenure | Tammie K. Hursh, Judge of the Lima Municipal Court, term of 2022–2027 | 3 | 1v / 2i / 0o | 27 |
-| [municipal-2024-john-richard-payne.yml](tenure/municipal-2024-john-richard-payne.yml) | tenure | John Richard Payne, Judge of the Lima Municipal Court, term of 2024–2029 | 3 | 1v / 2i / 0o | 27 |
-| [ohio-house-2025-matthew-c-huffman.yml](tenure/ohio-house-2025-matthew-c-huffman.yml) | tenure | Matthew C. Huffman, Member of the Ohio House of Representatives, 78th District, term of 2025–2026 | 3 | 1v / 2i / 1o | 29 |
-| [ohio-senate-2025-susan-manchester.yml](tenure/ohio-senate-2025-susan-manchester.yml) | tenure | Susan Manchester, Member of the Ohio Senate, 12th District, term of 2025–2028 | 3 | 1v / 2i / 0o | 26 |
-| [probate-2021-todd-e-kohlrieser.yml](tenure/probate-2021-todd-e-kohlrieser.yml) | tenure | Todd E. Kohlrieser, Judge of the Court of Common Pleas, Probate Division, term of 2021–2027 | 3 | 1v / 2i / 1o | 31 |
-| [prosecutor-1851-mathias-h-nichols.yml](tenure/prosecutor-1851-mathias-h-nichols.yml) | tenure | Mathias H. Nichols, Prosecuting Attorney of Allen County, 1851–1852 | 3 | 2v / 0i / 0o | 33 |
-| [prosecutor-1852-charles-n-lamison.yml](tenure/prosecutor-1852-charles-n-lamison.yml) | tenure | Charles N. Lamison, Prosecuting Attorney of Allen County, 1852–1855 | 3 | 2v / 1i / 0o | 38 |
-| [prosecutor-2025-destiny-rae-caldwell.yml](tenure/prosecutor-2025-destiny-rae-caldwell.yml) | tenure | Destiny Rae Caldwell, Prosecuting Attorney of Allen County, term of 2025–2028 | 3 | 1v / 2i / 0o | 28 |
-| [recorder-2025-mona-s-losh.yml](tenure/recorder-2025-mona-s-losh.yml) | tenure | Mona S. Losh, Recorder of Allen County, term of 2025–2028 | 3 | 2v / 3i / 0o | 33 |
-| [sheriff-1831-henry-lippencott.yml](tenure/sheriff-1831-henry-lippencott.yml) | tenure | Henry Lippencott, Sheriff of Allen County, 1831–1835 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1835-john-keller.yml](tenure/sheriff-1835-john-keller.yml) | tenure | John Keller, Sheriff of Allen County, 1835–1839 | 3 | 1v / 0i / 0o | 23 |
-| [sheriff-1839-alexander-beatty.yml](tenure/sheriff-1839-alexander-beatty.yml) | tenure | Alexander Beatty, Sheriff of Allen County, 1839–1843 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1843-john-keller.yml](tenure/sheriff-1843-john-keller.yml) | tenure | John Keller, Sheriff of Allen County, 1843–1845 | 3 | 1v / 0i / 0o | 23 |
-| [sheriff-1845-charles-h-williams.yml](tenure/sheriff-1845-charles-h-williams.yml) | tenure | Charles H. Williams, Sheriff of Allen County, 1845–1849 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1849-hiram-stotts.yml](tenure/sheriff-1849-hiram-stotts.yml) | tenure | Hiram Stotts, Sheriff of Allen County, 1849–1853 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1853-mathias-ridenour.yml](tenure/sheriff-1853-mathias-ridenour.yml) | tenure | Mathias Ridenour, Sheriff of Allen County, 1853–1855 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1855-william-tingle.yml](tenure/sheriff-1855-william-tingle.yml) | tenure | William Tingle, Sheriff of Allen County, 1855–1857 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1857-samuel-buckmaster.yml](tenure/sheriff-1857-samuel-buckmaster.yml) | tenure | Samuel Buckmaster, Sheriff of Allen County, 1857–1861 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1861-samuel-collins.yml](tenure/sheriff-1861-samuel-collins.yml) | tenure | Samuel Collins, Sheriff of Allen County, 1861–1865 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1865-isaac-bailey.yml](tenure/sheriff-1865-isaac-bailey.yml) | tenure | Isaac Bailey, Sheriff of Allen County, 1865–1869 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1869-james-a-colbath.yml](tenure/sheriff-1869-james-a-colbath.yml) | tenure | James A. Colbath, Sheriff of Allen County, 1869–1873 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1873-william-miller.yml](tenure/sheriff-1873-william-miller.yml) | tenure | William Miller, Sheriff of Allen County, 1873–1877 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1877-john-franks.yml](tenure/sheriff-1877-john-franks.yml) | tenure | John Franks, Sheriff of Allen County, 1877–1881 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1881-william-h-harter.yml](tenure/sheriff-1881-william-h-harter.yml) | tenure | William H. Harter, Sheriff of Allen County, 1881–1885 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1885-mp-hoagland.yml](tenure/sheriff-1885-mp-hoagland.yml) | tenure | M.P. Hoagland, Sheriff of Allen County, 1885–1889 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1889-lawrence-oneill.yml](tenure/sheriff-1889-lawrence-oneill.yml) | tenure | Lawrence O’Neill, Sheriff of Allen County, 1889–1893 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1893-aaron-fisher.yml](tenure/sheriff-1893-aaron-fisher.yml) | tenure | Aaron Fisher, Sheriff of Allen County, 1893–1898 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1898-elias-a-bogart.yml](tenure/sheriff-1898-elias-a-bogart.yml) | tenure | Elias A. Bogart, Sheriff of Allen County, 1898–1902 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1902-eugene-barr.yml](tenure/sheriff-1902-eugene-barr.yml) | tenure | Eugene Barr, Sheriff of Allen County, 1902–1906 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1906-henry-van-gunter.yml](tenure/sheriff-1906-henry-van-gunter.yml) | tenure | Henry Van Gunter, Sheriff of Allen County, 1906–1910 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1910-f-m-watt.yml](tenure/sheriff-1910-f-m-watt.yml) | tenure | F. M. Watt, Sheriff of Allen County, 1910–1914 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1914-sherman-e-eley.yml](tenure/sheriff-1914-sherman-e-eley.yml) | tenure | Sherman E. Eley, Sheriff of Allen County, 1914–1918 | 3 | 2v / 0i / 0o | 30 |
-| [sheriff-1918-charles-w-baxter.yml](tenure/sheriff-1918-charles-w-baxter.yml) | tenure | Charles W. Baxter, Sheriff of Allen County, 1918–1923 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1923-harvey-b-crosson.yml](tenure/sheriff-1923-harvey-b-crosson.yml) | tenure | Harvey B. Crosson, Sheriff of Allen County, 1923–1927 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1927-john-w-cook.yml](tenure/sheriff-1927-john-w-cook.yml) | tenure | John W. Cook, Sheriff of Allen County, 1927–1929 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1929-benjamin-s-miller.yml](tenure/sheriff-1929-benjamin-s-miller.yml) | tenure | Benjamin S. Miller, Sheriff of Allen County, 1929–1931 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1931-jess-l-sarber.yml](tenure/sheriff-1931-jess-l-sarber.yml) | tenure | Jess L. Sarber, Sheriff of Allen County, 1931–1933 | 3 | 1v / 0i / 0o | 27 |
-| [sheriff-1933-donald-f-sarber.yml](tenure/sheriff-1933-donald-f-sarber.yml) | tenure | Donald F. Sarber, Sheriff of Allen County, 1933–1935 | 3 | 1v / 1i / 0o | 28 |
-| [sheriff-1935-ralph-s-marshall.yml](tenure/sheriff-1935-ralph-s-marshall.yml) | tenure | Ralph S. Marshall, Sheriff of Allen County, 1935–1937 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1937-william-v-daley.yml](tenure/sheriff-1937-william-v-daley.yml) | tenure | William V. Daley, Sheriff of Allen County, 1937–1945 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1945-william-r-dailey.yml](tenure/sheriff-1945-william-r-dailey.yml) | tenure | William R. Dailey, Sheriff of Allen County, 1945–1953 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1953-clay-t-cotterman.yml](tenure/sheriff-1953-clay-t-cotterman.yml) | tenure | Clay T. Cotterman, Sheriff of Allen County, 1953–1965 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1965-edward-l-fair.yml](tenure/sheriff-1965-edward-l-fair.yml) | tenure | Edward L. Fair, Sheriff of Allen County, 1965–1977 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1977-charles-w-harrod.yml](tenure/sheriff-1977-charles-w-harrod.yml) | tenure | Charles W. Harrod, Sheriff of Allen County, 1977–1992 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-1992-daniel-w-beck.yml](tenure/sheriff-1992-daniel-w-beck.yml) | tenure | Daniel W. Beck, Sheriff of Allen County, 1992–2009 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-2009-samuel-a-crish.yml](tenure/sheriff-2009-samuel-a-crish.yml) | tenure | Samuel A. Crish, Sheriff of Allen County, 2009–2017 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-2017-james-k-everett.yml](tenure/sheriff-2017-james-k-everett.yml) | tenure | James K. Everett, Sheriff of Allen County, 2017–2017 | 3 | 1v / 0i / 0o | 22 |
-| [sheriff-2017-matthew-b-treglia.yml](tenure/sheriff-2017-matthew-b-treglia.yml) | tenure | Matthew B. Treglia, Sheriff of Allen County, 2017–present | 3 | 3v / 1i / 0o | 33 |
-| [third-district-2021-mark-c-miller.yml](tenure/third-district-2021-mark-c-miller.yml) | tenure | Mark C. Miller, Judge of the Third District Court of Appeals, term of 2021–2027 | 3 | 2v / 2i / 0o | 29 |
-| [third-district-2023-juergen-a-waldick.yml](tenure/third-district-2023-juergen-a-waldick.yml) | tenure | Juergen A. Waldick, Judge of the Third District Court of Appeals, term of 2023–2029 | 3 | 2v / 2i / 1o | 31 |
-| [third-district-2023-william-r-zimmerman.yml](tenure/third-district-2023-william-r-zimmerman.yml) | tenure | William R. Zimmerman, Judge of the Third District Court of Appeals, term of 2023–2029 | 3 | 2v / 2i / 0o | 29 |
-| [third-district-2025-john-r-willamowski.yml](tenure/third-district-2025-john-r-willamowski.yml) | tenure | John R. Willamowski, Judge of the Third District Court of Appeals, term of 2025–2031 | 3 | 2v / 2i / 0o | 30 |
-| [treasurer-2025-krista-n-bohn.yml](tenure/treasurer-2025-krista-n-bohn.yml) | tenure | Krista N. Bohn, Treasurer of Allen County, term of 2025–2029 | 3 | 1v / 1i / 1o | 29 |
+| Instance | Class | Label | Links out | Claims | Edges | Lines |
+|---|---|---|---|---|---|---|
+| [census-tract-39003010300.yml](division/census-tract-39003010300.yml) | division | Census Tract 39003010300 | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 43 |
+| [ohio-congressional-district-4-2020.yml](division/ohio-congressional-district-4-2020.yml) | division | Ohio's 4th congressional district (2020 geography) | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 31 |
+| [ohio-congressional-district-4-2025.yml](division/ohio-congressional-district-4-2025.yml) | division | Ohio's 4th congressional district (2025 map) | 2 | 4v / 1i / 0o | 1v / 0i / 0o | 34 |
+| [ohio-house-district-4-2020.yml](division/ohio-house-district-4-2020.yml) | division | Ohio House District 4 (2020 geography) | 3 | 3v / 0i / 1o | 2v / 0i / 0o | 50 |
+| [ohio-house-district-78-2023.yml](division/ohio-house-district-78-2023.yml) | division | Ohio House District 78 (2023 map) | 2 | 2v / 1i / 1o | 1v / 0i / 0o | 32 |
+| [ohio-senate-district-12-2020.yml](division/ohio-senate-district-12-2020.yml) | division | Ohio Senate District 12 (2020 geography) | 2 | 3v / 1i / 1o | 1v / 0i / 0o | 34 |
+| [ohio-senate-district-12-2023.yml](division/ohio-senate-district-12-2023.yml) | division | Ohio Senate District 12 (2023 map) | 2 | 1v / 2i / 1o | 1v / 0i / 0o | 31 |
+| [voting-district-lima-1a-2020.yml](division/voting-district-lima-1a-2020.yml) | division | Lima 1A voting district (2020 geography) | 3 | 5v / 1i / 0o | 2v / 0i / 0o | 55 |
+| [voting-district-sugar-creek-2020.yml](division/voting-district-sugar-creek-2020.yml) | division | Sugar Creek voting district (2020 geography) | 3 | 2v / 0i / 1o | 2v / 0i / 0o | 40 |
+| [allen-county-declared-for-covid-19-2020.yml](event/allen-county-declared-for-covid-19-2020.yml) | event | Allen County is declared for COVID-19, March 2020 | 3 | 7v / 3i / 2o | 2v / 0i / 0o | 69 |
+| [allen-county-declared-for-hurricane-katrina-2005.yml](event/allen-county-declared-for-hurricane-katrina-2005.yml) | event | Allen County is declared for Hurricane Katrina, September 2005 | 3 | 7v / 2i / 1o | 2v / 0i / 0o | 62 |
+| [allen-county-jail-raid-1933.yml](event/allen-county-jail-raid-1933.yml) | event | The raid on the Allen County jail | 6 | 13v / 1i / 3o | 5v / 0i / 0o | 128 |
+| [davis-v-watkins.yml](event/davis-v-watkins.yml) | event | Davis v. Watkins, 1973–1980 | 3 | 10v / 2i / 1o | 1v / 1i / 0o | 100 |
+| [erection-of-allen-county.yml](event/erection-of-allen-county.yml) | event | Erection of Allen County | 2 | 6v / 0i / 2o | 1v / 0i / 0o | 60 |
+| [ford-assembles-the-lima-plant-ground-1955.yml](event/ford-assembles-the-lima-plant-ground-1955.yml) | event | The assembly of the Ford Lima engine plant's ground | 3 | 5v / 1i / 3o | 2v / 0i / 0o | 60 |
+| [fort-shawnee-declared-in-fiscal-emergency-2010.yml](event/fort-shawnee-declared-in-fiscal-emergency-2010.yml) | event | Fort Shawnee declared in fiscal emergency, 16 September 2010 | 3 | 8v / 1i / 1o | 2v / 0i / 0o | 86 |
+| [lima-adopts-commission-government-1922.yml](event/lima-adopts-commission-government-1922.yml) | event | Lima abolishes the mayor, January 1, 1922 | 3 | 8v / 3i / 2o | 2v / 0i / 0o | 70 |
+| [lima-oil-strike.yml](event/lima-oil-strike.yml) | event | The 1885 Lima oil strike | 5 | 13v / 11i / 2o | 1v / 3i / 0o | 151 |
+| [lima-returns-to-mayor-and-council-1933.yml](event/lima-returns-to-mayor-and-council-1933.yml) | event | Lima returns to mayor and council, 1933 | 3 | 3v / 1i / 1o | 2v / 0i / 0o | 43 |
+| [organization-of-the-town-of-lima-1842.yml](event/organization-of-the-town-of-lima-1842.yml) | event | The organization of the town of Lima | 3 | 6v / 0i / 1o | 2v / 0i / 0o | 53 |
+| [ottawa-removal.yml](event/ottawa-removal.yml) | event | Removal of the Ottawa from the Auglaize and Ottawa river reserves | 2 | 0v / 1i / 1o | 0v / 1i / 0o | 25 |
+| [renaming-of-german-township-1918.yml](event/renaming-of-german-township-1918.yml) | event | The renaming of German Township | 4 | 5v / 1i / 2o | 3v / 0i / 0o | 57 |
+| [reorganization-of-1848.yml](event/reorganization-of-1848.yml) | event | The reorganization of February 28, 1848 | 3 | 8v / 2i / 1o | 2v / 0i / 0o | 75 |
+| [settlers-occupy-fort-amanda-1817.yml](event/settlers-occupy-fort-amanda-1817.yml) | event | Settlers occupy the blockhouses at Fort Amanda, 1817 | 3 | 7v / 1i / 0o | 2v / 0i / 0o | 53 |
+| [the-army-builds-at-lima-1942.yml](event/the-army-builds-at-lima-1942.yml) | event | The Army begins building south of Lima, May 1942 | 4 | 6v / 1i / 1o | 3v / 0i / 0o | 72 |
+| [the-building-of-fort-amanda-1812.yml](event/the-building-of-fort-amanda-1812.yml) | event | The building of Fort Amanda, September 1812 | 2 | 6v / 1i / 1o | 1v / 0i / 0o | 51 |
+| [the-buses-replace-the-streetcars-1938.yml](event/the-buses-replace-the-streetcars-1938.yml) | event | Motor buses begin replacing Lima's street cars, 1938 | 2 | 3v / 0i / 1o | 1v / 0i / 0o | 34 |
+| [the-cloudburst-of-1-september-1959.yml](event/the-cloudburst-of-1-september-1959.yml) | event | The cloudburst of 1 September 1959 | 6 | 11v / 2i / 1o | 5v / 0i / 0o | 95 |
+| [the-contested-commissioner-election-of-1920.yml](event/the-contested-commissioner-election-of-1920.yml) | event | The contested commissioner election of 1920 | 2 | 4v / 1i / 1o | 1v / 0i / 0o | 40 |
+| [the-execution-of-andrew-brentlinger-1872.yml](event/the-execution-of-andrew-brentlinger-1872.yml) | event | The execution of Andrew Brentlinger, 1872 | 4 | 7v / 2i / 2o | 2v / 1i / 0o | 62 |
+| [the-first-electric-car-in-lima-1886.yml](event/the-first-electric-car-in-lima-1886.yml) | event | The first electric car in Lima, July 4, 1886 | 3 | 6v / 4i / 1o | 1v / 1i / 0o | 66 |
+| [the-first-lima-company-1861.yml](event/the-first-lima-company-1861.yml) | event | The raising of the first Lima company | 3 | 3v / 2i / 2o | 2v / 0i / 0o | 62 |
+| [the-first-railroad-reaches-allen-county.yml](event/the-first-railroad-reaches-allen-county.yml) | event | The first railroad reaches Allen County | 5 | 6v / 4i / 1o | 2v / 2i / 0o | 76 |
+| [the-flash-flood-at-bluffton-1959.yml](event/the-flash-flood-at-bluffton-1959.yml) | event | The flash flood at Bluffton, 21 January 1959 | 7 | 16v / 0i / 1o | 6v / 0i / 0o | 132 |
+| [the-flash-flood-at-cairo-28-may-2014.yml](event/the-flash-flood-at-cairo-28-may-2014.yml) | event | The flash flood at Cairo and Beaverdam, 28 May 2014 | 4 | 14v / 2i / 1o | 3v / 0i / 0o | 92 |
+| [the-flood-at-bluffton-26-april-2019.yml](event/the-flood-at-bluffton-26-april-2019.yml) | event | The flood at Bluffton, 26 April 2019 | 6 | 12v / 3i / 1o | 3v / 2i / 0o | 100 |
+| [the-flood-of-12-march-1939.yml](event/the-flood-of-12-march-1939.yml) | event | The flood of 12 March 1939 | 7 | 10v / 1i / 1o | 4v / 2i / 0o | 108 |
+| [the-flood-of-13-14-june-1981.yml](event/the-flood-of-13-14-june-1981.yml) | event | The flood of 13–14 June 1981 | 4 | 8v / 1i / 1o | 3v / 0i / 0o | 80 |
+| [the-flood-of-13-15-july-1992.yml](event/the-flood-of-13-15-july-1992.yml) | event | The flood of 13–15 July 1992 | 5 | 8v / 0i / 1o | 4v / 0i / 0o | 66 |
+| [the-flood-of-13-february-1950.yml](event/the-flood-of-13-february-1950.yml) | event | The flood of 13–14 February 1950 | 7 | 10v / 1i / 1o | 5v / 1i / 0o | 90 |
+| [the-flood-of-14-april-1979.yml](event/the-flood-of-14-april-1979.yml) | event | The flood of 14 April 1979 | 4 | 5v / 1i / 1o | 3v / 0i / 0o | 52 |
+| [the-flood-of-14-march-1978.yml](event/the-flood-of-14-march-1978.yml) | event | The flood of 14 March 1978 | 4 | 7v / 1i / 1o | 3v / 0i / 0o | 73 |
+| [the-flood-of-16-july-1915.yml](event/the-flood-of-16-july-1915.yml) | event | The flood of 16 July 1915 | 5 | 10v / 1i / 1o | 4v / 0i / 0o | 87 |
+| [the-flood-of-16-june-1946.yml](event/the-flood-of-16-june-1946.yml) | event | The flood of 16–19 June 1946 | 6 | 8v / 1i / 0o | 4v / 1i / 0o | 89 |
+| [the-flood-of-16-june-2015.yml](event/the-flood-of-16-june-2015.yml) | event | The flood of 16 June 2015 | 3 | 11v / 3i / 1o | 2v / 0i / 0o | 86 |
+| [the-flood-of-17-may-2019.yml](event/the-flood-of-17-may-2019.yml) | event | The flood of 17 May 2019 | 5 | 8v / 0i / 0o | 4v / 0i / 0o | 68 |
+| [the-flood-of-21-april-1964.yml](event/the-flood-of-21-april-1964.yml) | event | The flood of 21 April 1964 | 3 | 6v / 1i / 1o | 2v / 0i / 0o | 47 |
+| [the-flood-of-22-august-2007.yml](event/the-flood-of-22-august-2007.yml) | event | The flood of 21–22 August 2007 | 5 | 13v / 2i / 1o | 4v / 0i / 0o | 94 |
+| [the-flood-of-27-february-1997.yml](event/the-flood-of-27-february-1997.yml) | event | The flood of 27 February 1997 | 4 | 7v / 0i / 1o | 3v / 0i / 0o | 66 |
+| [the-flood-of-28-february-2011.yml](event/the-flood-of-28-february-2011.yml) | event | The flood of 28 February 2011 | 4 | 10v / 3i / 1o | 2v / 1i / 0o | 86 |
+| [the-flood-of-29-june-1957.yml](event/the-flood-of-29-june-1957.yml) | event | The flood of 29 June 1957 | 3 | 5v / 1i / 1o | 2v / 0i / 0o | 52 |
+| [the-flood-of-5-7-february-2008.yml](event/the-flood-of-5-7-february-2008.yml) | event | The flood of 5–7 February 2008 | 4 | 8v / 0i / 1o | 3v / 0i / 0o | 66 |
+| [the-flood-of-6-june-1947.yml](event/the-flood-of-6-june-1947.yml) | event | The flood of 6 June 1947 | 6 | 11v / 1i / 0o | 4v / 1i / 0o | 95 |
+| [the-flood-of-8-11-march-2009.yml](event/the-flood-of-8-11-march-2009.yml) | event | The flood of 8–11 March 2009 | 4 | 8v / 0i / 1o | 3v / 0i / 0o | 61 |
+| [the-flood-of-9-february-1959.yml](event/the-flood-of-9-february-1959.yml) | event | The flood of 9–10 February 1959 | 9 | 11v / 1i / 1o | 6v / 2i / 0o | 105 |
+| [the-incorporation-of-delphos-1851.yml](event/the-incorporation-of-delphos-1851.yml) | event | The incorporation of Delphos, 1851 | 4 | 6v / 2i / 1o | 2v / 1i / 0o | 61 |
+| [the-lima-news-strike-of-1957.yml](event/the-lima-news-strike-of-1957.yml) | event | The Lima News strike of 1957 | 4 | 7v / 1i / 1o | 2v / 1i / 0o | 49 |
+| [the-mob-at-the-allen-county-jail-1916.yml](event/the-mob-at-the-allen-county-jail-1916.yml) | event | The mob at the Allen County jail, 1916 | 4 | 6v / 2i / 1o | 3v / 0i / 0o | 65 |
+| [the-naming-and-incorporation-of-bluffton-1861.yml](event/the-naming-and-incorporation-of-bluffton-1861.yml) | event | The naming and incorporation of Bluffton, 1861 | 3 | 5v / 2i / 1o | 2v / 0i / 0o | 52 |
+| [the-organization-of-cairo-1875.yml](event/the-organization-of-cairo-1875.yml) | event | The organization of Cairo, 1875 | 3 | 6v / 1i / 1o | 2v / 0i / 0o | 48 |
+| [the-ottawa-river-flood-of-1959.yml](event/the-ottawa-river-flood-of-1959.yml) | event | The Ottawa River flood of January 22, 1959 | 4 | 9v / 1i / 1o | 3v / 0i / 0o | 88 |
+| [the-storm-at-beaverdam-1950.yml](event/the-storm-at-beaverdam-1950.yml) | event | The storm at Beaverdam and Orange Township, 19 July 1950 | 5 | 7v / 1i / 1o | 3v / 1i / 0o | 79 |
+| [the-storm-of-16-18-may-1943.yml](event/the-storm-of-16-18-may-1943.yml) | event | The storm of 16–18 May 1943 | 7 | 11v / 1i / 1o | 5v / 1i / 0o | 91 |
+| [the-tornado-of-11-april-1965.yml](event/the-tornado-of-11-april-1965.yml) | event | The tornado of 11 April 1965 | 4 | 10v / 2i / 1o | 3v / 0i / 0o | 92 |
+| [the-tornado-of-19-july-1950.yml](event/the-tornado-of-19-july-1950.yml) | event | The tornado of 19 July 1950 | 3 | 7v / 3i / 1o | 1v / 1i / 0o | 80 |
+| [the-tornadoes-of-april-1965.yml](event/the-tornadoes-of-april-1965.yml) | event | The tornado declaration of April 1965 | 3 | 8v / 3i / 1o | 2v / 0i / 0o | 81 |
+| [the-united-states-buys-the-tank-plant-ground-1951.yml](event/the-united-states-buys-the-tank-plant-ground-1951.yml) | event | The United States expands the tank plant, June 1951 | 3 | 7v / 3i / 3o | 2v / 0i / 0o | 79 |
+| [the-windstorm-of-22-june-2006.yml](event/the-windstorm-of-22-june-2006.yml) | event | The windstorm of 22 June 2006 | 3 | 7v / 3i / 1o | 2v / 0i / 0o | 62 |
+| [the-winter-storms-of-2004-2005.yml](event/the-winter-storms-of-2004-2005.yml) | event | The winter storms of December 2004 and January 2005 | 2 | 6v / 1i / 1o | 1v / 0i / 0o | 51 |
+| [the-wood-party-reaches-sugar-creek-1824.yml](event/the-wood-party-reaches-sugar-creek-1824.yml) | event | The Wood party reaches Sugar Creek, April 1824 | 5 | 6v / 6i / 1o | 4v / 0i / 0o | 81 |
+| [treaty-of-st-marys.yml](event/treaty-of-st-marys.yml) | event | Treaty of St. Marys | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 30 |
+| [allen-county-court-of-common-pleas.yml](jurisdiction/allen-county-court-of-common-pleas.yml) | jurisdiction | Allen County Court of Common Pleas | 2 | 5v / 3i / 2o | 1v / 0i / 0o | 48 |
+| [allen-county-educational-service-center.yml](jurisdiction/allen-county-educational-service-center.yml) | jurisdiction | Allen County Educational Service Center | 2 | 6v / 0i / 3o | 0v / 1i / 0o | 46 |
+| [allen-county-government.yml](jurisdiction/allen-county-government.yml) | jurisdiction | Allen County (government) | 3 | 6v / 3i / 2o | 1v / 1i / 0o | 82 |
+| [allen-east-local-school-district.yml](jurisdiction/allen-east-local-school-district.yml) | jurisdiction | Allen East Local School District | 8 | 6v / 0i / 0o | 7v / 0i / 0o | 68 |
+| [amanda-township.yml](jurisdiction/amanda-township.yml) | jurisdiction | Amanda Township (government) | 2 | 7v / 0i / 0o | 1v / 0i / 0o | 48 |
+| [american-township.yml](jurisdiction/american-township.yml) | jurisdiction | American Township (government) | 2 | 8v / 0i / 0o | 1v / 0i / 0o | 49 |
+| [auglaize-township.yml](jurisdiction/auglaize-township.yml) | jurisdiction | Auglaize Township (government) | 2 | 8v / 0i / 1o | 1v / 0i / 0o | 55 |
+| [bath-local-school-district.yml](jurisdiction/bath-local-school-district.yml) | jurisdiction | Bath Local School District | 6 | 6v / 0i / 1o | 5v / 0i / 0o | 67 |
+| [bath-township.yml](jurisdiction/bath-township.yml) | jurisdiction | Bath Township (government) | 2 | 8v / 1i / 1o | 1v / 0i / 0o | 56 |
+| [bluffton-exempted-village-school-district.yml](jurisdiction/bluffton-exempted-village-school-district.yml) | jurisdiction | Bluffton Exempted Village School District | 6 | 5v / 0i / 1o | 5v / 0i / 0o | 61 |
+| [city-of-delphos.yml](jurisdiction/city-of-delphos.yml) | jurisdiction | City of Delphos | 2 | 8v / 2i / 2o | 1v / 0i / 0o | 69 |
+| [city-of-lima.yml](jurisdiction/city-of-lima.yml) | jurisdiction | City of Lima | 2 | 13v / 4i / 3o | 0v / 1i / 0o | 118 |
+| [columbus-grove-local-school-district.yml](jurisdiction/columbus-grove-local-school-district.yml) | jurisdiction | Columbus Grove Local School District | 3 | 5v / 1i / 0o | 2v / 0i / 0o | 48 |
+| [delphos-city-school-district.yml](jurisdiction/delphos-city-school-district.yml) | jurisdiction | Delphos City School District | 5 | 6v / 0i / 0o | 4v / 0i / 0o | 55 |
+| [elida-local-school-district.yml](jurisdiction/elida-local-school-district.yml) | jurisdiction | Elida Local School District | 8 | 4v / 0i / 0o | 7v / 0i / 0o | 67 |
+| [jackson-township.yml](jurisdiction/jackson-township.yml) | jurisdiction | Jackson Township (government) | 2 | 8v / 0i / 1o | 1v / 0i / 0o | 50 |
+| [lima-city-school-district.yml](jurisdiction/lima-city-school-district.yml) | jurisdiction | Lima City School District | 4 | 6v / 2i / 0o | 3v / 0i / 0o | 65 |
+| [lima-municipal-court.yml](jurisdiction/lima-municipal-court.yml) | jurisdiction | Lima Municipal Court | 2 | 7v / 2i / 1o | 1v / 0i / 0o | 57 |
+| [marion-township.yml](jurisdiction/marion-township.yml) | jurisdiction | Marion Township (government) | 2 | 8v / 0i / 0o | 1v / 0i / 0o | 51 |
+| [monroe-township.yml](jurisdiction/monroe-township.yml) | jurisdiction | Monroe Township (government) | 2 | 8v / 1i / 0o | 1v / 0i / 0o | 53 |
+| [pandora-gilboa-local-school-district.yml](jurisdiction/pandora-gilboa-local-school-district.yml) | jurisdiction | Pandora-Gilboa Local School District | 3 | 5v / 1i / 1o | 2v / 0i / 0o | 46 |
+| [perry-local-school-district.yml](jurisdiction/perry-local-school-district.yml) | jurisdiction | Perry Local School District | 4 | 5v / 1i / 0o | 3v / 0i / 0o | 50 |
+| [perry-township.yml](jurisdiction/perry-township.yml) | jurisdiction | Perry Township (government) | 2 | 7v / 0i / 0o | 1v / 0i / 0o | 46 |
+| [richland-township.yml](jurisdiction/richland-township.yml) | jurisdiction | Richland Township (government) | 2 | 8v / 0i / 0o | 1v / 0i / 0o | 51 |
+| [shawnee-local-school-district.yml](jurisdiction/shawnee-local-school-district.yml) | jurisdiction | Shawnee Local School District | 7 | 7v / 0i / 0o | 6v / 0i / 0o | 68 |
+| [shawnee-township.yml](jurisdiction/shawnee-township.yml) | jurisdiction | Shawnee Township (government) | 2 | 8v / 1i / 0o | 1v / 0i / 0o | 59 |
+| [spencer-township.yml](jurisdiction/spencer-township.yml) | jurisdiction | Spencer Township (government) | 3 | 9v / 1i / 0o | 2v / 0i / 0o | 56 |
+| [spencerville-local-school-district.yml](jurisdiction/spencerville-local-school-district.yml) | jurisdiction | Spencerville Local School District | 5 | 5v / 0i / 0o | 4v / 0i / 0o | 54 |
+| [sugar-creek-township.yml](jurisdiction/sugar-creek-township.yml) | jurisdiction | Sugar Creek Township (government) | 2 | 8v / 1i / 0o | 1v / 0i / 0o | 50 |
+| [third-district-court-of-appeals.yml](jurisdiction/third-district-court-of-appeals.yml) | jurisdiction | Ohio Third District Court of Appeals | 2 | 4v / 2i / 1o | 1v / 0i / 0o | 45 |
+| [village-of-beaverdam.yml](jurisdiction/village-of-beaverdam.yml) | jurisdiction | Village of Beaverdam | 2 | 6v / 1i / 1o | 1v / 0i / 0o | 47 |
+| [village-of-bluffton.yml](jurisdiction/village-of-bluffton.yml) | jurisdiction | Village of Bluffton | 2 | 5v / 1i / 0o | 1v / 0i / 0o | 48 |
+| [village-of-cairo.yml](jurisdiction/village-of-cairo.yml) | jurisdiction | Village of Cairo | 2 | 7v / 1i / 1o | 1v / 0i / 0o | 50 |
+| [village-of-elida.yml](jurisdiction/village-of-elida.yml) | jurisdiction | Village of Elida | 2 | 6v / 1i / 2o | 1v / 0i / 0o | 46 |
+| [village-of-fort-shawnee.yml](jurisdiction/village-of-fort-shawnee.yml) | jurisdiction | Village of Fort Shawnee | 2 | 10v / 3i / 1o | 1v / 0i / 0o | 94 |
+| [village-of-harrod.yml](jurisdiction/village-of-harrod.yml) | jurisdiction | Village of Harrod | 2 | 5v / 1i / 2o | 1v / 0i / 0o | 53 |
+| [village-of-lafayette.yml](jurisdiction/village-of-lafayette.yml) | jurisdiction | Village of Lafayette | 2 | 6v / 0i / 1o | 1v / 0i / 0o | 45 |
+| [village-of-spencerville.yml](jurisdiction/village-of-spencerville.yml) | jurisdiction | Village of Spencerville | 2 | 6v / 0i / 2o | 1v / 0i / 0o | 52 |
+| [waynesfield-goshen-local-school-district.yml](jurisdiction/waynesfield-goshen-local-school-district.yml) | jurisdiction | Waynesfield-Goshen Local School District | 3 | 6v / 0i / 0o | 2v / 0i / 0o | 51 |
+| [allen-county-advanced-coursework-2021.yml](measure/allen-county-advanced-coursework-2021.yml) | measure | Who takes the advanced courses in Allen County, 2021 | 7 | 12v / 4i / 1o | 4v / 2i / 0o | 133 |
+| [allen-county-against-ohio-1980-2008.yml](measure/allen-county-against-ohio-1980-2008.yml) | measure | Allen County's Republican share against Ohio's and the nation's, 1980–2008 | 5 | 4v / 5i / 0o | 1v / 0i / 0o | 78 |
+| [allen-county-age-structure-2023.yml](measure/allen-county-age-structure-2023.yml) | measure | Allen County age structure, 2023 | 4 | 6v / 1i / 0o | 3v / 0i / 0o | 79 |
+| [allen-county-air-quality-1980-2024.yml](measure/allen-county-air-quality-1980-2024.yml) | measure | What the monitors measured over Allen County, 1980–2024 | 4 | 9v / 1i / 1o | 1v / 2i / 0o | 121 |
+| [allen-county-annexations-1990-2024.yml](measure/allen-county-annexations-1990-2024.yml) | measure | Allen County annexations, 1990–2024 | 13 | 14v / 7i / 2o | 12v / 0i / 0o | 210 |
+| [allen-county-annexed-area-1960-1970.yml](measure/allen-county-annexed-area-1960-1970.yml) | measure | Population of ground annexed in Allen County, 1960–1970 | 8 | 6v / 3i / 2o | 7v / 0i / 0o | 105 |
+| [allen-county-assessed-valuation-2010-2023.yml](measure/allen-county-assessed-valuation-2010-2023.yml) | measure | Allen County's assessed valuation, reports of 2010–2023 | 6 | 8v / 5i / 1o | 2v / 2i / 0o | 112 |
+| [allen-county-attorney-register-2026.yml](measure/allen-county-attorney-register-2026.yml) | measure | The Allen County roll of Ohio attorneys, 1925–2026 | 2 | 12v / 5i / 1o | 1v / 0i / 0o | 111 |
+| [allen-county-audits-1999-2026.yml](measure/allen-county-audits-1999-2026.yml) | measure | Every audit released on an Allen County public body, 1999–2026 | 5 | 8v / 2i / 1o | 4v / 0i / 0o | 100 |
+| [allen-county-ballot-1956.yml](measure/allen-county-ballot-1956.yml) | measure | The whole Allen County ballot, November 1956 | 4 | 9v / 1i / 1o | 3v / 0i / 0o | 97 |
+| [allen-county-ballot-2006.yml](measure/allen-county-ballot-2006.yml) | measure | Allen County's ballot, 7 November 2006 | 6 | 7v / 3i / 2o | 5v / 0i / 0o | 107 |
+| [allen-county-ballot-questions-2003-2012.yml](measure/allen-county-ballot-questions-2003-2012.yml) | measure | What Allen County was asked on the ballot, 2003–2012 | 5 | 17v / 5i / 1o | 2v / 2i / 0o | 158 |
+| [allen-county-birth-outcomes-2000-2021.yml](measure/allen-county-birth-outcomes-2000-2021.yml) | measure | Birth outcomes in Allen County, 2000–2021 | 5 | 10v / 1i / 1o | 2v / 2i / 0o | 96 |
+| [allen-county-black-community-1916-1921.yml](measure/allen-county-black-community-1916-1921.yml) | measure | Allen County's Black community, 1916–1921 | 3 | 16v / 5i / 3o | 2v / 0i / 0o | 104 |
+| [allen-county-bridge-condition-1992-2025.yml](measure/allen-county-bridge-condition-1992-2025.yml) | measure | Allen County bridge condition by owner, 1992–2025 | 3 | 11v / 5i / 1o | 2v / 0i / 0o | 97 |
+| [allen-county-bridge-crossings-2025.yml](measure/allen-county-bridge-crossings-2025.yml) | measure | What Allen County's bridges cross, 2025 | 2 | 4v / 2i / 1o | 1v / 0i / 0o | 63 |
+| [allen-county-bridges-2025.yml](measure/allen-county-bridges-2025.yml) | measure | Allen County's bridges, 2025 | 3 | 9v / 3i / 1o | 2v / 0i / 0o | 94 |
+| [allen-county-building-permits-1990-2025.yml](measure/allen-county-building-permits-1990-2025.yml) | measure | Allen County's residential building permits, 1990–2025 | 3 | 9v / 5i / 1o | 2v / 0i / 0o | 82 |
+| [allen-county-buildings-2019.yml](measure/allen-county-buildings-2019.yml) | measure | The buildings of Allen County, 2019 | 7 | 12v / 4i / 1o | 3v / 3i / 0o | 133 |
+| [allen-county-buildings-in-the-floodplain-2026.yml](measure/allen-county-buildings-in-the-floodplain-2026.yml) | measure | Allen County's buildings inside the mapped floodplain, 2026 | 6 | 10v / 3i / 1o | 4v / 1i / 0o | 128 |
+| [allen-county-cancer-2018-2023.yml](measure/allen-county-cancer-2018-2023.yml) | measure | What cancer does in Allen County, 2018–2023 | 5 | 10v / 4i / 1o | 2v / 2i / 0o | 120 |
+| [allen-county-children-2010-2024.yml](measure/allen-county-children-2010-2024.yml) | measure | Allen County's children, 2010–2024 | 5 | 6v / 3i / 1o | 2v / 2i / 0o | 106 |
+| [allen-county-chronic-absenteeism-2013-2022.yml](measure/allen-county-chronic-absenteeism-2013-2022.yml) | measure | Chronic absenteeism in Allen County, 2013–2022 | 3 | 9v / 3i / 1o | 2v / 0i / 0o | 96 |
+| [allen-county-churches-1906-1921.yml](measure/allen-county-churches-1906-1921.yml) | measure | Allen County's churches, 1906 and 1921 | 3 | 7v / 3i / 1o | 2v / 0i / 0o | 87 |
+| [allen-county-civil-war-dead.yml](measure/allen-county-civil-war-dead.yml) | measure | Allen County's Civil War dead, counted from the roster | 2 | 2v / 8i / 2o | 0v / 1i / 0o | 90 |
+| [allen-county-civil-war-service.yml](measure/allen-county-civil-war-service.yml) | measure | Allen County in United States service, 1861-1865 | 2 | 8v / 8i / 2o | 1v / 0i / 0o | 114 |
+| [allen-county-college-enrollment-2010-2023.yml](measure/allen-county-college-enrollment-2010-2023.yml) | measure | Allen County college enrolment, 2010-2023 | 2 | 3v / 6i / 2o | 1v / 0i / 0o | 75 |
+| [allen-county-commissioners-1831-1920.yml](measure/allen-county-commissioners-1831-1920.yml) | measure | The Allen County board of commissioners, 1831–1920 | 3 | 14v / 2i / 2o | 2v / 0i / 0o | 112 |
+| [allen-county-common-pleas-bench-1833-1920.yml](measure/allen-county-common-pleas-bench-1833-1920.yml) | measure | The Allen County common pleas bench, 1833–1920 | 3 | 13v / 2i / 2o | 2v / 0i / 0o | 109 |
+| [allen-county-commuting-2022.yml](measure/allen-county-commuting-2022.yml) | measure | Who comes and goes to work in Allen County, 2022 | 4 | 7v / 9i / 0o | 2v / 1i / 0o | 131 |
+| [allen-county-conduit-debt-2010-2023.yml](measure/allen-county-conduit-debt-2010-2023.yml) | measure | Conduit debt issued in Allen County's name, 2010–2023 | 6 | 12v / 1i / 1o | 5v / 0i / 0o | 111 |
+| [allen-county-congregations-2020.yml](measure/allen-county-congregations-2020.yml) | measure | Allen County's congregations, 2020 | 2 | 6v / 4i / 1o | 1v / 0i / 0o | 79 |
+| [allen-county-course-offerings-2013-2021.yml](measure/allen-county-course-offerings-2013-2021.yml) | measure | What Allen County's high schools offer, 2013–2021 | 6 | 14v / 3i / 1o | 3v / 2i / 0o | 134 |
+| [allen-county-court-caseloads-2007-2017.yml](measure/allen-county-court-caseloads-2007-2017.yml) | measure | Allen County court caseloads, 2007–2017 | 5 | 8v / 4i / 1o | 4v / 0i / 0o | 92 |
+| [allen-county-coverage-types-2023.yml](measure/allen-county-coverage-types-2023.yml) | measure | What Allen County's health insurance is made of, 2019–2023 | 6 | 12v / 2i / 1o | 4v / 1i / 0o | 96 |
+| [allen-county-covid-by-zip-2020-2023.yml](measure/allen-county-covid-by-zip-2020-2023.yml) | measure | COVID-19 cases by ZIP code in and around Allen County, 2020–2023 | 6 | 8v / 1i / 1o | 5v / 0i / 0o | 92 |
+| [allen-county-covid-cases-2020-2023.yml](measure/allen-county-covid-cases-2020-2023.yml) | measure | COVID-19 cases and hospitalisations in Allen County, 2020–2023 | 5 | 9v / 1i / 1o | 3v / 1i / 0o | 84 |
+| [allen-county-covid-deaths-2020-2023.yml](measure/allen-county-covid-deaths-2020-2023.yml) | measure | COVID-19 deaths of Allen County residents, 2020–2023 | 6 | 12v / 1i / 1o | 3v / 2i / 0o | 109 |
+| [allen-county-covid-place-of-death-2020-2023.yml](measure/allen-county-covid-place-of-death-2020-2023.yml) | measure | Where Allen County's COVID-19 deaths happened, 2020–2023 | 6 | 8v / 1i / 1o | 2v / 3i / 0o | 91 |
+| [allen-county-covid-vaccination-2020-2023.yml](measure/allen-county-covid-vaccination-2020-2023.yml) | measure | COVID-19 vaccination in Allen County, 2020–2023 | 4 | 8v / 2i / 1o | 1v / 2i / 0o | 72 |
+| [allen-county-crops-2022.yml](measure/allen-county-crops-2022.yml) | measure | Allen County crops, 2022, against 1909 | 2 | 7v / 3i / 1o | 1v / 0i / 0o | 71 |
+| [allen-county-dams-2026.yml](measure/allen-county-dams-2026.yml) | measure | Allen County's dams, 2026 | 4 | 11v / 3i / 0o | 3v / 0i / 0o | 113 |
+| [allen-county-developed-land-2001-2021.yml](measure/allen-county-developed-land-2001-2021.yml) | measure | Allen County developed land and impervious surface, 2001–2021 | 6 | 8v / 2i / 0o | 2v / 2i / 0o | 90 |
+| [allen-county-disaster-aid-applicants-2005-2025.yml](measure/allen-county-disaster-aid-applicants-2005-2025.yml) | measure | Who was paid federal disaster aid in Allen County, 2005–2025 | 2 | 4v / 3i / 2o | 1v / 0i / 0o | 86 |
+| [allen-county-disaster-assistance-2005-2025.yml](measure/allen-county-disaster-assistance-2005-2025.yml) | measure | Federal disaster assistance to Allen County, 2005–2025 | 2 | 5v / 4i / 1o | 1v / 0i / 0o | 67 |
+| [allen-county-disaster-declarations-1965-2020.yml](measure/allen-county-disaster-declarations-1965-2020.yml) | measure | Allen County's federal disaster declarations, 1965–2020 | 3 | 11v / 5i / 1o | 2v / 0i / 0o | 122 |
+| [allen-county-distance-to-the-sea-2026.yml](measure/allen-county-distance-to-the-sea-2026.yml) | measure | How far Allen County's water is from the sea, 2026 | 4 | 11v / 2i / 0o | 3v / 0i / 0o | 81 |
+| [allen-county-domestic-animals-1910.yml](measure/allen-county-domestic-animals-1910.yml) | measure | Allen County domestic animals, on farms and off, 1910 | 2 | 3v / 3i / 1o | 1v / 0i / 0o | 62 |
+| [allen-county-drug-overdose-deaths-2020-2025.yml](measure/allen-county-drug-overdose-deaths-2020-2025.yml) | measure | Drug overdose deaths in Allen County, 2020–2025 | 2 | 6v / 3i / 1o | 1v / 0i / 0o | 71 |
+| [allen-county-dual-enrollment-2017-2021.yml](measure/allen-county-dual-enrollment-2017-2021.yml) | measure | College Credit Plus in Allen County, 2017 and 2021 | 6 | 11v / 3i / 1o | 3v / 2i / 0o | 108 |
+| [allen-county-early-deaths-by-cause-2020-2022.yml](measure/allen-county-early-deaths-by-cause-2020-2022.yml) | measure | What Allen County dies of early, 2016–2022 | 3 | 10v / 6i / 1o | 2v / 0i / 0o | 100 |
+| [allen-county-educational-attainment-2009-2023.yml](measure/allen-county-educational-attainment-2009-2023.yml) | measure | Educational attainment in Allen County, 2005–2009 and 2019–2023 | 5 | 14v / 1i / 1o | 3v / 1i / 0o | 150 |
+| [allen-county-elected-seats-2026.yml](measure/allen-county-elected-seats-2026.yml) | measure | Allen County elective seats and how their holders arrived, 2026 | 3 | 11v / 1i / 0o | 2v / 0i / 0o | 84 |
+| [allen-county-elevation-2026.yml](measure/allen-county-elevation-2026.yml) | measure | How high Allen County is, 2026 | 6 | 12v / 2i / 1o | 4v / 1i / 0o | 108 |
+| [allen-county-employment-by-sector-1986-2022.yml](measure/allen-county-employment-by-sector-1986-2022.yml) | measure | Allen County employment by sector, 1986 and 2022 | 2 | 6v / 2i / 1o | 1v / 0i / 0o | 68 |
+| [allen-county-evictions-2001-2018.yml](measure/allen-county-evictions-2001-2018.yml) | measure | Eviction filings in Allen County, 2002–2018 | 6 | 8v / 5i / 0o | 2v / 3i / 0o | 109 |
+| [allen-county-farm-output-1909.yml](measure/allen-county-farm-output-1909.yml) | measure | Allen County farm output and farm expenses, 1909 | 2 | 6v / 1i / 1o | 1v / 0i / 0o | 61 |
+| [allen-county-farmland-1910-2022.yml](measure/allen-county-farmland-1910-2022.yml) | measure | Land in farms, Allen County, 1910–2022 | 3 | 10v / 4i / 0o | 1v / 1i / 0o | 105 |
+| [allen-county-farms-1900-1910.yml](measure/allen-county-farms-1900-1910.yml) | measure | Allen County farms and farm property, 1900–1910 | 2 | 9v / 2i / 2o | 1v / 0i / 0o | 77 |
+| [allen-county-farms-1949-1987.yml](measure/allen-county-farms-1949-1987.yml) | measure | Allen County farms, 1949–1987 | 2 | 12v / 7i / 2o | 1v / 0i / 0o | 113 |
+| [allen-county-farms-2002-2022.yml](measure/allen-county-farms-2002-2022.yml) | measure | Allen County farms, farmland and farm income, 2002–2022 | 3 | 8v / 3i / 0o | 1v / 1i / 0o | 92 |
+| [allen-county-federal-aid-highways-2018.yml](measure/allen-county-federal-aid-highways-2018.yml) | measure | The federal-aid highways of Allen County, 2018 | 4 | 11v / 0i / 1o | 2v / 1i / 0o | 105 |
+| [allen-county-federal-contributions-1980-2024.yml](measure/allen-county-federal-contributions-1980-2024.yml) | measure | Federal campaign contributions from Allen County, 1980–2024 | 5 | 20v / 2i / 1o | 4v / 0i / 0o | 179 |
+| [allen-county-findings-for-recovery-1999-2026.yml](measure/allen-county-findings-for-recovery-1999-2026.yml) | measure | Findings for recovery against Allen County public bodies, 1999–2026 | 4 | 9v / 1i / 1o | 3v / 0i / 0o | 82 |
+| [allen-county-flood-hazard-2026.yml](measure/allen-county-flood-hazard-2026.yml) | measure | The mapped floodplain of Allen County, 2026 | 7 | 10v / 4i / 0o | 5v / 1i / 0o | 129 |
+| [allen-county-flood-insurance-1978-2023.yml](measure/allen-county-flood-insurance-1978-2023.yml) | measure | Flood insurance claims in Allen County, 1978–2023 | 7 | 13v / 6i / 0o | 6v / 0i / 0o | 117 |
+| [allen-county-flood-map-currency-2026.yml](measure/allen-county-flood-map-currency-2026.yml) | measure | The age of the engineering under Allen County's flood map, 2026 | 5 | 13v / 1i / 1o | 4v / 0i / 0o | 124 |
+| [allen-county-foreclosures-and-evictions-2007-2017.yml](measure/allen-county-foreclosures-and-evictions-2007-2017.yml) | measure | Allen County foreclosures and evictions, 2007–2017 | 5 | 8v / 2i / 1o | 3v / 1i / 0o | 84 |
+| [allen-county-foreign-born-1920.yml](measure/allen-county-foreign-born-1920.yml) | measure | Allen County's foreign-born, 1920 | 2 | 7v / 4i / 1o | 1v / 0i / 0o | 77 |
+| [allen-county-foreign-born-1930-1950.yml](measure/allen-county-foreign-born-1930-1950.yml) | measure | Allen County's foreign-born, 1930–1950 | 4 | 9v / 4i / 1o | 3v / 0i / 0o | 103 |
+| [allen-county-frost-free-season-1902-2025.yml](measure/allen-county-frost-free-season-1902-2025.yml) | measure | Allen County frost-free season, 1902–2025 | 3 | 9v / 6i / 1o | 1v / 1i / 0o | 82 |
+| [allen-county-funds-2025.yml](measure/allen-county-funds-2025.yml) | measure | What passes through Allen County's books, 2025 | 2 | 8v / 3i / 2o | 1v / 0i / 0o | 82 |
+| [allen-county-general-assembly-1833-1906.yml](measure/allen-county-general-assembly-1833-1906.yml) | measure | Allen County in the Ohio General Assembly, 1833–1906 | 4 | 10v / 2i / 2o | 3v / 0i / 0o | 90 |
+| [allen-county-general-fund-2025.yml](measure/allen-county-general-fund-2025.yml) | measure | Allen County's General Fund, 2025 | 2 | 9v / 4i / 2o | 1v / 0i / 0o | 102 |
+| [allen-county-government-employment-2014-2024.yml](measure/allen-county-government-employment-2014-2024.yml) | measure | Who works for a government in Allen County, 2014–2024 | 6 | 14v / 6i / 1o | 3v / 2i / 0o | 112 |
+| [allen-county-governments-and-their-employees-2022.yml](measure/allen-county-governments-and-their-employees-2022.yml) | measure | Allen County's forty-five governments and who works for them, 2022 | 6 | 13v / 4i / 1o | 3v / 2i / 0o | 133 |
+| [allen-county-governor-vote-2002-2018.yml](measure/allen-county-governor-vote-2002-2018.yml) | measure | Allen County vote for governor, 2002–2018 | 5 | 4v / 3i / 0o | 3v / 1i / 0o | 72 |
+| [allen-county-governor-vote-2018.yml](measure/allen-county-governor-vote-2018.yml) | measure | Allen County vote for governor, 2018 | 2 | 5v / 1i / 1o | 1v / 0i / 0o | 47 |
+| [allen-county-graduation-rates-2010-2019.yml](measure/allen-county-graduation-rates-2010-2019.yml) | measure | Graduation rates in Allen County's twelve school districts, 2010–2019 | 7 | 10v / 4i / 0o | 5v / 1i / 0o | 119 |
+| [allen-county-groundwater-1962-2026.yml](measure/allen-county-groundwater-1962-2026.yml) | measure | Water levels in Allen County's wells, 1962–2026 | 6 | 17v / 2i / 2o | 4v / 1i / 0o | 130 |
+| [allen-county-group-quarters-2020.yml](measure/allen-county-group-quarters-2020.yml) | measure | Allen County group quarters, 2020 | 4 | 10v / 7i / 2o | 3v / 0i / 0o | 164 |
+| [allen-county-hazard-mitigation-2003-2026.yml](measure/allen-county-hazard-mitigation-2003-2026.yml) | measure | Allen County's federal hazard mitigation, 2003–2026 | 3 | 12v / 6i / 1o | 2v / 0i / 0o | 114 |
+| [allen-county-health-2023.yml](measure/allen-county-health-2023.yml) | measure | CDC's health estimates for Allen County and Lima, 2022–2023 | 5 | 10v / 2i / 1o | 4v / 0i / 0o | 114 |
+| [allen-county-health-care-employment-2010-2022.yml](measure/allen-county-health-care-employment-2010-2022.yml) | measure | Allen County health care employment by subsector, 2010–2023 | 6 | 8v / 3i / 1o | 5v / 0i / 0o | 95 |
+| [allen-county-health-insurance-2008-2024.yml](measure/allen-county-health-insurance-2008-2024.yml) | measure | Who in Allen County has no health insurance, 2008–2024 | 5 | 12v / 1i / 1o | 2v / 2i / 0o | 103 |
+| [allen-county-health-workforce-2023.yml](measure/allen-county-health-workforce-2023.yml) | measure | Who practises medicine in Allen County, 2022–2024 | 6 | 12v / 1i / 1o | 3v / 2i / 0o | 106 |
+| [allen-county-heart-disease-and-stroke-1999-2024.yml](measure/allen-county-heart-disease-and-stroke-1999-2024.yml) | measure | Allen County heart disease and stroke mortality, 1999–2024 | 4 | 12v / 4i / 2o | 1v / 0i / 0o | 105 |
+| [allen-county-higher-education-2023.yml](measure/allen-county-higher-education-2023.yml) | measure | Higher education in Allen County, 2023 | 3 | 9v / 6i / 2o | 1v / 1i / 0o | 122 |
+| [allen-county-home-lending-2018-2024.yml](measure/allen-county-home-lending-2018-2024.yml) | measure | Allen County mortgage lending, 2018-2024 | 3 | 8v / 1i / 0o | 2v / 0i / 0o | 79 |
+| [allen-county-home-lending-2023.yml](measure/allen-county-home-lending-2023.yml) | measure | Allen County mortgage applications and denials, 2023 | 3 | 11v / 0i / 0o | 2v / 0i / 0o | 73 |
+| [allen-county-hospital-activity-2011-2023.yml](measure/allen-county-hospital-activity-2011-2023.yml) | measure | What Allen County's hospitals did, 2011–2023 | 6 | 11v / 1i / 1o | 5v / 0i / 0o | 95 |
+| [allen-county-hospital-beds-2011-2023.yml](measure/allen-county-hospital-beds-2011-2023.yml) | measure | Allen County hospital beds, 2011–2023 | 3 | 5v / 1i / 1o | 2v / 0i / 0o | 59 |
+| [allen-county-hospital-employment-2011-2023.yml](measure/allen-county-hospital-employment-2011-2023.yml) | measure | Allen County hospital employment, 2011–2023 | 7 | 4v / 1i / 0o | 6v / 0i / 0o | 61 |
+| [allen-county-house-prices-1975-2025.yml](measure/allen-county-house-prices-1975-2025.yml) | measure | House prices in Allen County, 1975–2025 | 7 | 14v / 4i / 1o | 3v / 3i / 0o | 128 |
+| [allen-county-house-prices-by-tract-1986-2025.yml](measure/allen-county-house-prices-by-tract-1986-2025.yml) | measure | House prices in Allen County's census tracts, 1986–2025 | 6 | 10v / 4i / 1o | 3v / 2i / 0o | 117 |
+| [allen-county-household-composition-2023.yml](measure/allen-county-household-composition-2023.yml) | measure | Who lives with whom in Allen County, 2019–2023 | 6 | 13v / 2i / 1o | 4v / 1i / 0o | 117 |
+| [allen-county-household-disaster-aid-2007-2020.yml](measure/allen-county-household-disaster-aid-2007-2020.yml) | measure | Federal aid to Allen County households, 2007 and 2020 | 3 | 6v / 4i / 1o | 2v / 0i / 0o | 80 |
+| [allen-county-household-income-1989-2024.yml](measure/allen-county-household-income-1989-2024.yml) | measure | Allen County's median household income, 1989–2024 | 5 | 9v / 0i / 1o | 3v / 1i / 0o | 112 |
+| [allen-county-households-1970-2023.yml](measure/allen-county-households-1970-2023.yml) | measure | Allen County households and household type, 1970–2023 | 6 | 13v / 4i / 1o | 4v / 0i / 0o | 144 |
+| [allen-county-households-by-place-2020.yml](measure/allen-county-households-by-place-2020.yml) | measure | Allen County households by township and city, 2020 | 6 | 11v / 1i / 1o | 4v / 1i / 0o | 110 |
+| [allen-county-housing-1990.yml](measure/allen-county-housing-1990.yml) | measure | Allen County's housing in 1990 | 4 | 9v / 5i / 0o | 3v / 0i / 0o | 92 |
+| [allen-county-housing-age-2023.yml](measure/allen-county-housing-age-2023.yml) | measure | When Allen County's housing was built, 2023 | 3 | 9v / 2i / 0o | 2v / 0i / 0o | 73 |
+| [allen-county-housing-cost-burden-2006-2022.yml](measure/allen-county-housing-cost-burden-2006-2022.yml) | measure | Housing cost burden in Allen County, 2006–2022 | 8 | 11v / 4i / 0o | 4v / 3i / 0o | 153 |
+| [allen-county-housing-facilities-2023.yml](measure/allen-county-housing-facilities-2023.yml) | measure | What is in Allen County's houses, 2023 | 4 | 10v / 4i / 0o | 2v / 1i / 0o | 83 |
+| [allen-county-housing-stock-2023.yml](measure/allen-county-housing-stock-2023.yml) | measure | Allen County housing units, occupancy, tenure and value, 2023 | 5 | 12v / 1i / 0o | 4v / 0i / 0o | 103 |
+| [allen-county-housing-structure-2023.yml](measure/allen-county-housing-structure-2023.yml) | measure | What Allen County's houses are, 2023 | 4 | 10v / 4i / 0o | 2v / 1i / 0o | 86 |
+| [allen-county-housing-units-2020.yml](measure/allen-county-housing-units-2020.yml) | measure | Allen County housing units, 2020 census | 2 | 4v / 1i / 0o | 1v / 0i / 0o | 46 |
+| [allen-county-in-congress-1831-1933.yml](measure/allen-county-in-congress-1831-1933.yml) | measure | Allen County in Congress, 1831–1933 | 3 | 10v / 2i / 2o | 2v / 0i / 0o | 104 |
+| [allen-county-in-congress-2000-2020.yml](measure/allen-county-in-congress-2000-2020.yml) | measure | Allen County's vote for Congress, 2000–2020 | 4 | 8v / 1i / 1o | 3v / 0i / 0o | 83 |
+| [allen-county-in-state-prison-1983-2019.yml](measure/allen-county-in-state-prison-1983-2019.yml) | measure | People sent to state prison from Allen County, 1983–2019 | 5 | 9v / 6i / 1o | 3v / 1i / 0o | 90 |
+| [allen-county-in-the-federal-finance-file-2022.yml](measure/allen-county-in-the-federal-finance-file-2022.yml) | measure | What the federal finance survey knows about Allen County, 2022 | 6 | 12v / 6i / 1o | 5v / 0i / 0o | 138 |
+| [allen-county-in-the-general-assembly-2000-2020.yml](measure/allen-county-in-the-general-assembly-2000-2020.yml) | measure | Allen County in the Ohio General Assembly, 2000–2020 | 3 | 8v / 1i / 1o | 2v / 0i / 0o | 79 |
+| [allen-county-income-and-poverty-2023.yml](measure/allen-county-income-and-poverty-2023.yml) | measure | Allen County household income and poverty, 2023 | 4 | 9v / 1i / 0o | 3v / 0i / 0o | 82 |
+| [allen-county-institutional-population-2023.yml](measure/allen-county-institutional-population-2023.yml) | measure | Allen County's institutional population, 2019–2023 | 6 | 18v / 4i / 1o | 4v / 1i / 0o | 141 |
+| [allen-county-interurban-1901-1921.yml](measure/allen-county-interurban-1901-1921.yml) | measure | Allen County's interurban railways, 1901–1921 | 2 | 7v / 2i / 1o | 1v / 0i / 0o | 67 |
+| [allen-county-jail-1970-2023.yml](measure/allen-county-jail-1970-2023.yml) | measure | Allen County's jail, 1970–2023 | 5 | 11v / 3i / 1o | 4v / 0i / 0o | 93 |
+| [allen-county-jewish-community-1850-1921.yml](measure/allen-county-jewish-community-1850-1921.yml) | measure | Allen County's Jewish community, 1850–1921 | 3 | 8v / 2i / 1o | 2v / 0i / 0o | 63 |
+| [allen-county-land-area-2000-2024.yml](measure/allen-county-land-area-2000-2024.yml) | measure | Allen County land area by subdivision, 2000–2024 | 3 | 10v / 3i / 0o | 2v / 0i / 0o | 108 |
+| [allen-county-land-area-2020.yml](measure/allen-county-land-area-2020.yml) | measure | Allen County land area, 2020 | 2 | 3v / 1i / 0o | 1v / 0i / 0o | 24 |
+| [allen-county-land-cover-2001-2021.yml](measure/allen-county-land-cover-2001-2021.yml) | measure | Allen County land cover, 2001–2021 | 7 | 8v / 4i / 0o | 2v / 3i / 0o | 116 |
+| [allen-county-land-cover-2008-2024.yml](measure/allen-county-land-cover-2008-2024.yml) | measure | What Allen County's ground is, 2008–2024 | 6 | 12v / 3i / 2o | 3v / 2i / 0o | 156 |
+| [allen-county-land-cover-change-1985-2023.yml](measure/allen-county-land-cover-change-1985-2023.yml) | measure | How often Allen County's land changed class, 1985–2023 | 4 | 9v / 0i / 1o | 3v / 0i / 0o | 85 |
+| [allen-county-land-cover-change-dates-2001-2021.yml](measure/allen-county-land-cover-change-dates-2001-2021.yml) | measure | When Allen County's land cover first changed, 2001–2021 | 4 | 8v / 2i / 1o | 3v / 0i / 0o | 86 |
+| [allen-county-law-enforcement-agencies-2026.yml](measure/allen-county-law-enforcement-agencies-2026.yml) | measure | Allen County's reporting police agencies, 2026 | 2 | 5v / 2i / 1o | 1v / 0i / 0o | 58 |
+| [allen-county-layoff-notice-intervals-1996-2017.yml](measure/allen-county-layoff-notice-intervals-1996-2017.yml) | measure | How long before the layoff Ohio received the notice, Allen County, 1996–2017 | 3 | 3v / 4i / 0o | 1v / 0i / 0o | 66 |
+| [allen-county-layoff-notices-1996-2017.yml](measure/allen-county-layoff-notices-1996-2017.yml) | measure | Allen County layoff and closing notices, 1996–2017 | 6 | 4v / 7i / 0o | 2v / 1i / 0o | 109 |
+| [allen-county-lending-denial-gap-2018-2024.yml](measure/allen-county-lending-denial-gap-2018-2024.yml) | measure | Allen County mortgage denial rates by applicant race, 2018-2024 | 2 | 6v / 1i / 0o | 1v / 0i / 0o | 70 |
+| [allen-county-libraries-2024.yml](measure/allen-county-libraries-2024.yml) | measure | Allen County's public libraries, 2024 | 5 | 7v / 3i / 1o | 4v / 0i / 0o | 88 |
+| [allen-county-life-expectancy-2010-2015.yml](measure/allen-county-life-expectancy-2010-2015.yml) | measure | Life expectancy at birth in Allen County's census tracts, 2010–2015 | 3 | 6v / 5i / 1o | 1v / 1i / 0o | 77 |
+| [allen-county-lives-in-the-county-histories.yml](measure/allen-county-lives-in-the-county-histories.yml) | measure | What the county histories record of the people in them | 4 | 14v / 4i / 2o | 2v / 0i / 0o | 133 |
+| [allen-county-livestock-2002-2022.yml](measure/allen-county-livestock-2002-2022.yml) | measure | Allen County livestock, 2002–2022 | 2 | 7v / 3i / 1o | 1v / 0i / 0o | 82 |
+| [allen-county-local-government-debt-2017-2022.yml](measure/allen-county-local-government-debt-2017-2022.yml) | measure | What Allen County's governments owe, 2017 and 2022 | 7 | 9v / 2i / 1o | 6v / 0i / 0o | 104 |
+| [allen-county-local-government-finance-2022.yml](measure/allen-county-local-government-finance-2022.yml) | measure | What Allen County's forty-six governments raise and spend, 2022 | 8 | 13v / 1i / 1o | 6v / 1i / 0o | 142 |
+| [allen-county-local-option-elections-2003-2012.yml](measure/allen-county-local-option-elections-2003-2012.yml) | measure | Local option liquor elections in Allen County, 2003–2012 | 4 | 13v / 3i / 1o | 3v / 0i / 0o | 107 |
+| [allen-county-manufactured-home-lending-2018-2024.yml](measure/allen-county-manufactured-home-lending-2018-2024.yml) | measure | Lending on Allen County's manufactured homes, 2018-2024 | 4 | 12v / 0i / 1o | 3v / 0i / 0o | 77 |
+| [allen-county-manufactures-1929.yml](measure/allen-county-manufactures-1929.yml) | measure | Allen County manufactures, 1929 | 3 | 8v / 7i / 1o | 2v / 0i / 0o | 96 |
+| [allen-county-manufactures-1939-1967.yml](measure/allen-county-manufactures-1939-1967.yml) | measure | Allen County manufactures, 1939–1967 | 2 | 12v / 8i / 1o | 1v / 0i / 0o | 121 |
+| [allen-county-manufacturing-employment-1969-2022.yml](measure/allen-county-manufacturing-employment-1969-2022.yml) | measure | Allen County manufacturing employment, 1969–2022 | 2 | 6v / 2i / 1o | 1v / 0i / 0o | 69 |
+| [allen-county-manufacturing-employment-1986-2022.yml](measure/allen-county-manufacturing-employment-1986-2022.yml) | measure | Allen County manufacturing employment, 1986–2023 | 4 | 6v / 6i / 0o | 2v / 1i / 0o | 101 |
+| [allen-county-manufacturing-outside-lima-1929-1967.yml](measure/allen-county-manufacturing-outside-lima-1929-1967.yml) | measure | Allen County manufacturing outside Lima, 1929–1967 | 3 | 4v / 8i / 1o | 0v / 2i / 0o | 85 |
+| [allen-county-marital-status-2023.yml](measure/allen-county-marital-status-2023.yml) | measure | Marital status in Allen County, 2019–2023 | 5 | 8v / 1i / 1o | 2v / 2i / 0o | 82 |
+| [allen-county-migration-by-county-2004-2023.yml](measure/allen-county-migration-by-county-2004-2023.yml) | measure | Where Allen County's movers went and came from, 2004–2023 | 5 | 10v / 4i / 1o | 2v / 2i / 0o | 93 |
+| [allen-county-migration-flows-2004-2023.yml](measure/allen-county-migration-flows-2004-2023.yml) | measure | Who moved into and out of Allen County, 2004–2023 | 5 | 14v / 1i / 1o | 3v / 1i / 0o | 98 |
+| [allen-county-mortgage-access-by-tract-2018-2024.yml](measure/allen-county-mortgage-access-by-tract-2018-2024.yml) | measure | Where Allen County's mortgages went, and what they cost there, 2018-2024 | 5 | 12v / 0i / 1o | 4v / 0i / 0o | 133 |
+| [allen-county-mortgage-prices-2018-2024.yml](measure/allen-county-mortgage-prices-2018-2024.yml) | measure | What a mortgage costs in Allen County, 2018-2024 | 3 | 16v / 0i / 1o | 2v / 0i / 0o | 99 |
+| [allen-county-municipal-incorporations-1842-1904.yml](measure/allen-county-municipal-incorporations-1842-1904.yml) | measure | When Allen County's municipalities were incorporated, 1842–1904 | 2 | 5v / 4i / 1o | 1v / 0i / 0o | 73 |
+| [allen-county-named-features-2026.yml](measure/allen-county-named-features-2026.yml) | measure | Allen County's named features, counted two ways | 2 | 11v / 4i / 1o | 1v / 0i / 0o | 93 |
+| [allen-county-national-register.yml](measure/allen-county-national-register.yml) | measure | Allen County on the National Register, 1966–2004 | 4 | 12v / 4i / 1o | 3v / 0i / 0o | 138 |
+| [allen-county-natural-change-2021-2024.yml](measure/allen-county-natural-change-2021-2024.yml) | measure | Allen County natural change, 2021–2024 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 55 |
+| [allen-county-net-migration-2021-2024.yml](measure/allen-county-net-migration-2021-2024.yml) | measure | Allen County net migration, 2021–2024 | 3 | 5v / 1i / 0o | 2v / 0i / 0o | 49 |
+| [allen-county-net-position-2023.yml](measure/allen-county-net-position-2023.yml) | measure | Allen County's audited net position, 2023 | 2 | 8v / 3i / 1o | 1v / 0i / 0o | 71 |
+| [allen-county-new-houses-by-place-1990-2025.yml](measure/allen-county-new-houses-by-place-1990-2025.yml) | measure | Where Allen County's new houses went, 1990–2025 | 6 | 6v / 5i / 1o | 5v / 0i / 0o | 90 |
+| [allen-county-newspapers-1843-2026.yml](measure/allen-county-newspapers-1843-2026.yml) | measure | Allen County's newspapers, 1843–2026 | 3 | 12v / 2i / 1o | 2v / 0i / 0o | 108 |
+| [allen-county-nursing-home-days-2011-2023.yml](measure/allen-county-nursing-home-days-2011-2023.yml) | measure | Allen County nursing home resident days, 2011–2023 | 4 | 8v / 1i / 1o | 3v / 0i / 0o | 88 |
+| [allen-county-nursing-homes-2026.yml](measure/allen-county-nursing-homes-2026.yml) | measure | Allen County nursing homes, 2026 | 5 | 8v / 0i / 1o | 4v / 0i / 0o | 95 |
+| [allen-county-occupancy-2020.yml](measure/allen-county-occupancy-2020.yml) | measure | Allen County housing occupancy and household size, 2020 | 3 | 6v / 5i / 0o | 2v / 0i / 0o | 95 |
+| [allen-county-occupations-2014-2024.yml](measure/allen-county-occupations-2014-2024.yml) | measure | Allen County occupations and wages, 2014 and 2024 | 5 | 12v / 6i / 2o | 1v / 1i / 0o | 116 |
+| [allen-county-officers-1831-1906.yml](measure/allen-county-officers-1831-1906.yml) | measure | Allen County's officers, 1831–1906 | 10 | 17v / 5i / 2o | 9v / 0i / 0o | 155 |
+| [allen-county-oil-and-gas-wells-2026.yml](measure/allen-county-oil-and-gas-wells-2026.yml) | measure | Oil and gas wells in Allen County | 5 | 7v / 2i / 0o | 3v / 1i / 0o | 102 |
+| [allen-county-original-vegetation.yml](measure/allen-county-original-vegetation.yml) | measure | What grew in Allen County before the surveys, mapped | 6 | 9v / 4i / 1o | 4v / 1i / 0o | 111 |
+| [allen-county-outside-lima-1890-2020.yml](measure/allen-county-outside-lima-1890-2020.yml) | measure | Allen County outside Lima, 1890–2020 | 2 | 6v / 13i / 0o | 0v / 1i / 0o | 132 |
+| [allen-county-personal-income-1969-2024.yml](measure/allen-county-personal-income-1969-2024.yml) | measure | Personal income in Allen County, 1969–2024 | 7 | 13v / 4i / 0o | 3v / 3i / 0o | 124 |
+| [allen-county-petitioned-ditches-2026.yml](measure/allen-county-petitioned-ditches-2026.yml) | measure | Allen County's petitioned ditches, 2026 | 5 | 15v / 5i / 1o | 2v / 2i / 0o | 150 |
+| [allen-county-polling-places-2004-2024.yml](measure/allen-county-polling-places-2004-2024.yml) | measure | Allen County polling places and poll workers, 2004–2024 | 5 | 8v / 1i / 0o | 4v / 0i / 0o | 92 |
+| [allen-county-population-1830-1900.yml](measure/allen-county-population-1830-1900.yml) | measure | Allen County population, 1830–1900 | 2 | 4v / 1i / 1o | 1v / 0i / 0o | 51 |
+| [allen-county-population-1940-1990.yml](measure/allen-county-population-1940-1990.yml) | measure | Allen County population, 1940–1990 | 3 | 7v / 2i / 0o | 1v / 1i / 0o | 84 |
+| [allen-county-population-1970.yml](measure/allen-county-population-1970.yml) | measure | Allen County population, 1970 census | 2 | 2v / 1i / 0o | 1v / 0i / 0o | 29 |
+| [allen-county-population-2000.yml](measure/allen-county-population-2000.yml) | measure | Allen County population, 2000 estimates base | 3 | 3v / 0i / 0o | 1v / 1i / 0o | 37 |
+| [allen-county-population-2010.yml](measure/allen-county-population-2010.yml) | measure | Allen County population, 2010 census | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 36 |
+| [allen-county-population-2020-census.yml](measure/allen-county-population-2020-census.yml) | measure | Allen County population, 2020 census | 3 | 4v / 1i / 0o | 1v / 1i / 0o | 51 |
+| [allen-county-population-2020.yml](measure/allen-county-population-2020.yml) | measure | Allen County population, 2020 estimates base | 4 | 3v / 0i / 0o | 1v / 2i / 0o | 46 |
+| [allen-county-population-2024.yml](measure/allen-county-population-2024.yml) | measure | Allen County population, July 2024 estimate | 5 | 3v / 1i / 0o | 3v / 1i / 0o | 54 |
+| [allen-county-population-by-race-1920.yml](measure/allen-county-population-by-race-1920.yml) | measure | Allen County population by race and nativity, 1920 | 3 | 8v / 5i / 1o | 2v / 0i / 0o | 97 |
+| [allen-county-population-by-race-1930-1960.yml](measure/allen-county-population-by-race-1930-1960.yml) | measure | Allen County population by race, 1930–1960 | 5 | 15v / 6i / 0o | 4v / 0i / 0o | 138 |
+| [allen-county-population-by-race-1970-2020.yml](measure/allen-county-population-by-race-1970-2020.yml) | measure | Allen County population by race, 1970–2020 | 5 | 11v / 5i / 1o | 4v / 0i / 0o | 141 |
+| [allen-county-poverty-1989-2024.yml](measure/allen-county-poverty-1989-2024.yml) | measure | Poverty in Allen County, 1989–2024 | 5 | 11v / 0i / 1o | 3v / 1i / 0o | 116 |
+| [allen-county-precipitation-1895-2025.yml](measure/allen-county-precipitation-1895-2025.yml) | measure | Allen County precipitation, 1895–2025 | 2 | 10v / 3i / 1o | 1v / 0i / 0o | 79 |
+| [allen-county-premature-death-1997-2022.yml](measure/allen-county-premature-death-1997-2022.yml) | measure | Premature death in Allen County, 1997–2022 | 2 | 7v / 5i / 1o | 1v / 0i / 0o | 98 |
+| [allen-county-presidential-vote-1856-1884.yml](measure/allen-county-presidential-vote-1856-1884.yml) | measure | Allen County presidential vote, 1856–1884 | 2 | 9v / 4i / 2o | 1v / 0i / 0o | 97 |
+| [allen-county-presidential-vote-1884-by-township.yml](measure/allen-county-presidential-vote-1884-by-township.yml) | measure | Allen County presidential vote by township and ward, 1884 | 3 | 7v / 4i / 1o | 2v / 0i / 0o | 81 |
+| [allen-county-presidential-vote-1888-1908.yml](measure/allen-county-presidential-vote-1888-1908.yml) | measure | Allen County presidential vote, 1888–1908 | 3 | 9v / 4i / 1o | 1v / 1i / 0o | 105 |
+| [allen-county-presidential-vote-1920.yml](measure/allen-county-presidential-vote-1920.yml) | measure | Allen County presidential vote, 1920 | 4 | 8v / 2i / 2o | 1v / 1i / 0o | 103 |
+| [allen-county-presidential-vote-1944-1956.yml](measure/allen-county-presidential-vote-1944-1956.yml) | measure | Allen County presidential vote, 1944–1956 | 6 | 9v / 1i / 1o | 5v / 0i / 0o | 95 |
+| [allen-county-presidential-vote-1960-1964.yml](measure/allen-county-presidential-vote-1960-1964.yml) | measure | Allen County presidential vote, 1960 and 1964 | 6 | 6v / 5i / 0o | 1v / 1i / 0o | 110 |
+| [allen-county-presidential-vote-1980-1996.yml](measure/allen-county-presidential-vote-1980-1996.yml) | measure | Allen County presidential vote, 1980–1996 | 7 | 5v / 5i / 0o | 1v / 1i / 0o | 95 |
+| [allen-county-presidential-vote-2000-2016.yml](measure/allen-county-presidential-vote-2000-2016.yml) | measure | Allen County presidential vote, 2000–2016 | 9 | 10v / 9i / 2o | 2v / 1i / 0o | 179 |
+| [allen-county-presidential-vote-2016.yml](measure/allen-county-presidential-vote-2016.yml) | measure | Allen County presidential vote, 2016 | 2 | 4v / 0i / 0o | 1v / 0i / 0o | 31 |
+| [allen-county-presidential-vote-2020.yml](measure/allen-county-presidential-vote-2020.yml) | measure | Allen County presidential vote, 2020 | 3 | 8v / 0i / 0o | 2v / 0i / 0o | 65 |
+| [allen-county-private-employers-1986-2023.yml](measure/allen-county-private-employers-1986-2023.yml) | measure | Allen County's private employers, 1986–2023 | 9 | 13v / 4i / 0o | 5v / 3i / 0o | 139 |
+| [allen-county-private-schools-2013-2021.yml](measure/allen-county-private-schools-2013-2021.yml) | measure | Allen County's private and community schools, 2013–2021 | 4 | 10v / 5i / 1o | 2v / 0i / 0o | 103 |
+| [allen-county-proficiency-by-school-2018-2020.yml](measure/allen-county-proficiency-by-school-2018-2020.yml) | measure | Reading and mathematics proficiency by school in Allen County, 2018 and 2020 | 5 | 11v / 0i / 1o | 4v / 0i / 0o | 108 |
+| [allen-county-proficiency-by-subgroup-2013-2020.yml](measure/allen-county-proficiency-by-subgroup-2013-2020.yml) | measure | Reading and mathematics proficiency by race and by kind of child, Allen County, 2013–2020 | 7 | 13v / 4i / 1o | 5v / 1i / 0o | 108 |
+| [allen-county-property-tax-rates-2012-2025.yml](measure/allen-county-property-tax-rates-2012-2025.yml) | measure | Property tax rates in Allen County by taxing district, 2012–2025 | 5 | 12v / 2i / 1o | 2v / 1i / 0o | 156 |
+| [allen-county-proprietors-1969-2022.yml](measure/allen-county-proprietors-1969-2022.yml) | measure | Allen County proprietors and payroll employment, 1969–2022 | 5 | 7v / 6i / 2o | 2v / 2i / 0o | 155 |
+| [allen-county-quarries-2000-2025.yml](measure/allen-county-quarries-2000-2025.yml) | measure | Allen County's quarries, 2000–2025 | 4 | 7v / 3i / 1o | 2v / 1i / 0o | 80 |
+| [allen-county-race-2023.yml](measure/allen-county-race-2023.yml) | measure | Allen County population by race, 2023 | 3 | 10v / 3i / 0o | 2v / 0i / 0o | 91 |
+| [allen-county-rail-crossing-deaths-1980-2005.yml](measure/allen-county-rail-crossing-deaths-1980-2005.yml) | measure | Deaths at Allen County railway crossings, 1980–2005 | 5 | 7v / 3i / 0o | 4v / 0i / 0o | 89 |
+| [allen-county-railroads-1883-1921.yml](measure/allen-county-railroads-1883-1921.yml) | measure | Allen County's railroads, 1872–1921 | 2 | 13v / 3i / 1o | 1v / 0i / 0o | 114 |
+| [allen-county-railroads-2026.yml](measure/allen-county-railroads-2026.yml) | measure | Allen County's railroads, 2026 | 2 | 7v / 1i / 1o | 1v / 0i / 0o | 66 |
+| [allen-county-road-deaths-1975-2024.yml](measure/allen-county-road-deaths-1975-2024.yml) | measure | Deaths on Allen County roads, 1975–2024 | 5 | 10v / 4i / 0o | 2v / 2i / 0o | 108 |
+| [allen-county-roads-2010-2024.yml](measure/allen-county-roads-2010-2024.yml) | measure | Roads in Allen County, 2010–2024 | 5 | 13v / 2i / 1o | 3v / 1i / 0o | 155 |
+| [allen-county-school-boards-2026.yml](measure/allen-county-school-boards-2026.yml) | measure | The school boards of Allen County's twelve districts, 2026 | 2 | 6v / 2i / 2o | 1v / 0i / 0o | 82 |
+| [allen-county-school-buildings-1986-2024.yml](measure/allen-county-school-buildings-1986-2024.yml) | measure | School buildings in Allen County's twelve districts, 1986–2024 | 6 | 15v / 2i / 1o | 5v / 0i / 0o | 167 |
+| [allen-county-school-discipline-2011-2021.yml](measure/allen-county-school-discipline-2011-2021.yml) | measure | School discipline in Allen County, 2011–2021 | 4 | 11v / 4i / 1o | 3v / 0i / 0o | 107 |
+| [allen-county-school-district-poverty-2023.yml](measure/allen-county-school-district-poverty-2023.yml) | measure | Children in poverty in Allen County's school districts, 2023 | 2 | 6v / 2i / 0o | 1v / 0i / 0o | 64 |
+| [allen-county-school-enrolment-1988-2024.yml](measure/allen-county-school-enrolment-1988-2024.yml) | measure | Enrolment in Allen County's twelve school districts, 1988–2024 | 9 | 9v / 3i / 1o | 7v / 1i / 0o | 151 |
+| [allen-county-school-enrolment-2010-2023.yml](measure/allen-county-school-enrolment-2010-2023.yml) | measure | Enrolment in Allen County's twelve school districts, 2009-2022 | 4 | 8v / 1i / 1o | 2v / 1i / 0o | 82 |
+| [allen-county-school-enrolment-by-race-1988-2024.yml](measure/allen-county-school-enrolment-by-race-1988-2024.yml) | measure | Who the children in Allen County's schools are, 1988–2024 | 7 | 11v / 4i / 1o | 4v / 2i / 0o | 122 |
+| [allen-county-school-finance-2023.yml](measure/allen-county-school-finance-2023.yml) | measure | What Allen County's school districts spend and where it comes from, 2023 | 4 | 6v / 4i / 0o | 3v / 0i / 0o | 79 |
+| [allen-county-school-staffing-1992-2024.yml](measure/allen-county-school-staffing-1992-2024.yml) | measure | What Allen County's twelve school districts employ, 1992–2024 | 5 | 14v / 1i / 1o | 3v / 1i / 0o | 177 |
+| [allen-county-sheriff-offenses-2015-2024.yml](measure/allen-county-sheriff-offenses-2015-2024.yml) | measure | Offenses reported by the Allen County Sheriff, 2015–2024 | 2 | 5v / 2i / 1o | 1v / 0i / 0o | 56 |
+| [allen-county-shortage-designations-1985-2026.yml](measure/allen-county-shortage-designations-1985-2026.yml) | measure | Allen County's health professional shortage designations, 1985–2026 | 6 | 13v / 3i / 1o | 4v / 1i / 0o | 116 |
+| [allen-county-soils-2026.yml](measure/allen-county-soils-2026.yml) | measure | The soils of Allen County | 6 | 8v / 3i / 0o | 1v / 4i / 0o | 102 |
+| [allen-county-standing-water-2026.yml](measure/allen-county-standing-water-2026.yml) | measure | Allen County's standing water, 2026 | 4 | 11v / 5i / 1o | 2v / 1i / 0o | 95 |
+| [allen-county-storm-events-1950-2026.yml](measure/allen-county-storm-events-1950-2026.yml) | measure | Allen County's severe weather record, 1950–2026 | 2 | 13v / 3i / 1o | 1v / 0i / 0o | 106 |
+| [allen-county-stream-network-2026.yml](measure/allen-county-stream-network-2026.yml) | measure | Allen County's stream network, 2026 | 5 | 12v / 3i / 0o | 2v / 2i / 0o | 104 |
+| [allen-county-subdivisions-1960-1970.yml](measure/allen-county-subdivisions-1960-1970.yml) | measure | Allen County subdivisions, 1960 and 1970 | 5 | 7v / 2i / 1o | 4v / 0i / 0o | 115 |
+| [allen-county-subsidized-housing-2005-2025.yml](measure/allen-county-subsidized-housing-2005-2025.yml) | measure | Federally subsidized housing in Allen County, 2005–2025 | 8 | 12v / 7i / 2o | 3v / 4i / 0o | 192 |
+| [allen-county-survey-sections.yml](measure/allen-county-survey-sections.yml) | measure | Allen County survey sections, 2026 | 2 | 9v / 2i / 3o | 1v / 0i / 0o | 82 |
+| [allen-county-temperature-1895-2025.yml](measure/allen-county-temperature-1895-2025.yml) | measure | Allen County temperature, 1895–2025 | 2 | 14v / 5i / 1o | 1v / 0i / 0o | 106 |
+| [allen-county-temperature-extremes-1901-2026.yml](measure/allen-county-temperature-extremes-1901-2026.yml) | measure | Allen County temperature extremes, 1901–2026 | 3 | 9v / 5i / 1o | 1v / 1i / 0o | 84 |
+| [allen-county-tenure-2010-2020.yml](measure/allen-county-tenure-2010-2020.yml) | measure | Who owns Allen County's houses, 2010 and 2020 | 9 | 18v / 6i / 1o | 6v / 2i / 0o | 179 |
+| [allen-county-test-proficiency-2009-2020.yml](measure/allen-county-test-proficiency-2009-2020.yml) | measure | Reading and mathematics proficiency in Allen County's schools, 2009–2020 | 8 | 11v / 5i / 1o | 5v / 2i / 0o | 129 |
+| [allen-county-tornadoes-1950-2026.yml](measure/allen-county-tornadoes-1950-2026.yml) | measure | Allen County's tornadoes, 1950–2026 | 2 | 6v / 3i / 0o | 1v / 0i / 0o | 104 |
+| [allen-county-total-employment-1969-2022.yml](measure/allen-county-total-employment-1969-2022.yml) | measure | Allen County total employment, 1969–2022 | 2 | 4v / 3i / 1o | 1v / 0i / 0o | 52 |
+| [allen-county-townships-1890-1910.yml](measure/allen-county-townships-1890-1910.yml) | measure | Allen County townships, 1890–1910 | 2 | 6v / 3i / 1o | 1v / 0i / 0o | 73 |
+| [allen-county-townships-1930-1950.yml](measure/allen-county-townships-1930-1950.yml) | measure | Allen County townships, 1930–1950 | 3 | 8v / 4i / 1o | 2v / 0i / 0o | 121 |
+| [allen-county-townships-2022.yml](measure/allen-county-townships-2022.yml) | measure | What Allen County's twelve townships spend it on, 2022 | 15 | 12v / 3i / 1o | 14v / 0i / 0o | 154 |
+| [allen-county-toxic-releases-1987-2024.yml](measure/allen-county-toxic-releases-1987-2024.yml) | measure | Toxic releases reported in Allen County, 1987–2024 | 8 | 12v / 3i / 2o | 2v / 2i / 0o | 166 |
+| [allen-county-transfer-receipts-1969-2024.yml](measure/allen-county-transfer-receipts-1969-2024.yml) | measure | Government transfers to Allen County, 1969–2024 | 6 | 11v / 1i / 1o | 4v / 1i / 0o | 113 |
+| [allen-county-tree-canopy-2011-2021.yml](measure/allen-county-tree-canopy-2011-2021.yml) | measure | Allen County tree canopy, 2011–2021 | 4 | 9v / 0i / 1o | 3v / 0i / 0o | 83 |
+| [allen-county-tri-reporters-1987-2024.yml](measure/allen-county-tri-reporters-1987-2024.yml) | measure | Allen County facilities reporting to the Toxics Release Inventory, 1987–2024 | 2 | 7v / 0i / 0o | 1v / 0i / 0o | 60 |
+| [allen-county-turnout-2004-2024.yml](measure/allen-county-turnout-2004-2024.yml) | measure | Allen County turnout, 2004–2024 | 7 | 8v / 4i / 0o | 5v / 1i / 0o | 116 |
+| [allen-county-turnout-2020.yml](measure/allen-county-turnout-2020.yml) | measure | Allen County turnout, 2020 general election | 4 | 8v / 2i / 0o | 3v / 0i / 0o | 78 |
+| [allen-county-unemployment-1990-2026.yml](measure/allen-county-unemployment-1990-2026.yml) | measure | Allen County unemployment, 1990–2026 | 4 | 7v / 7i / 2o | 1v / 0i / 0o | 130 |
+| [allen-county-unions-in-layoff-notices-1996-2017.yml](measure/allen-county-unions-in-layoff-notices-1996-2017.yml) | measure | Unions named in Allen County layoff notices, 1996–2017 | 3 | 5v / 3i / 0o | 1v / 0i / 0o | 66 |
+| [allen-county-vacancy-status-2010-2020.yml](measure/allen-county-vacancy-status-2010-2020.yml) | measure | Why Allen County's housing was empty, 2010 and 2020 | 8 | 19v / 8i / 1o | 6v / 1i / 0o | 209 |
+| [allen-county-vacancy-status-2023.yml](measure/allen-county-vacancy-status-2023.yml) | measure | Why Allen County's housing was empty, 2019–2023 | 4 | 9v / 3i / 0o | 3v / 0i / 0o | 83 |
+| [allen-county-voter-roll-removals-2006-2022.yml](measure/allen-county-voter-roll-removals-2006-2022.yml) | measure | Removals from the Allen County voter roll, 2006–2022 | 4 | 7v / 2i / 1o | 2v / 1i / 0o | 80 |
+| [allen-county-voting-districts-2020.yml](measure/allen-county-voting-districts-2020.yml) | measure | Allen County voting districts, 2020 | 3 | 5v / 0i / 0o | 2v / 0i / 0o | 53 |
+| [allen-county-wages-2024.yml](measure/allen-county-wages-2024.yml) | measure | What work pays in Allen County, 2024 | 2 | 6v / 3i / 1o | 1v / 0i / 0o | 72 |
+| [allen-county-water-gauges-2026.yml](measure/allen-county-water-gauges-2026.yml) | measure | Allen County's water monitoring sites, 2026 | 3 | 11v / 5i / 0o | 2v / 0i / 0o | 102 |
+| [allen-county-water-systems-2026.yml](measure/allen-county-water-systems-2026.yml) | measure | Allen County's public water systems, 2026 | 3 | 8v / 4i / 1o | 2v / 0i / 0o | 85 |
+| [allen-county-water-violations-1984-2026.yml](measure/allen-county-water-violations-1984-2026.yml) | measure | Drinking water violations in Allen County, 1984–2026 | 2 | 7v / 1i / 1o | 1v / 0i / 0o | 59 |
+| [allen-county-watershed-boundaries-2026.yml](measure/allen-county-watershed-boundaries-2026.yml) | measure | Allen County's watershed boundaries, 2026 | 5 | 9v / 4i / 0o | 3v / 1i / 0o | 161 |
+| [allen-county-wetlands-2026.yml](measure/allen-county-wetlands-2026.yml) | measure | What the wetland map draws in Allen County | 5 | 12v / 2i / 1o | 4v / 0i / 0o | 109 |
+| [allen-county-workplace-injuries-2016-2024.yml](measure/allen-county-workplace-injuries-2016-2024.yml) | measure | Allen County workplace injuries and illnesses, 2016–2024 | 7 | 10v / 1i / 1o | 6v / 0i / 0o | 104 |
+| [allen-county-world-war-dead.yml](measure/allen-county-world-war-dead.yml) | measure | Allen County's World War dead | 2 | 3v / 5i / 1o | 1v / 0i / 0o | 73 |
+| [allen-county-world-war-ii-dead-1941-1946.yml](measure/allen-county-world-war-ii-dead-1941-1946.yml) | measure | Allen County's Army dead and missing, 1941–1946 | 2 | 9v / 5i / 1o | 1v / 0i / 0o | 87 |
+| [allen-county-world-war-service.yml](measure/allen-county-world-war-service.yml) | measure | Allen County in the World War — how many served | 2 | 5v / 5i / 1o | 1v / 0i / 0o | 77 |
+| [allen-county-zip-codes-2020.yml](measure/allen-county-zip-codes-2020.yml) | measure | Allen County's ZIP codes, 2020 | 6 | 12v / 0i / 1o | 3v / 2i / 0o | 119 |
+| [bluffton-and-beaverdam-elections-1939-1959.yml](measure/bluffton-and-beaverdam-elections-1939-1959.yml) | measure | Municipal elections in Bluffton and Beaverdam as their paper reported them, 1939–1959 | 3 | 13v / 4i / 2o | 2v / 0i / 0o | 110 |
+| [bluffton-annexations-1994-2024.yml](measure/bluffton-annexations-1994-2024.yml) | measure | Bluffton annexations, 1994–2024 | 4 | 6v / 1i / 0o | 3v / 0i / 0o | 67 |
+| [city-of-lima-debt-2022.yml](measure/city-of-lima-debt-2022.yml) | measure | What the City of Lima owes, and what it built, 2022 | 5 | 11v / 2i / 1o | 4v / 0i / 0o | 122 |
+| [delphos-annexations-1990-2018.yml](measure/delphos-annexations-1990-2018.yml) | measure | Delphos annexations, 1990–2018 | 4 | 6v / 1i / 1o | 3v / 0i / 0o | 89 |
+| [elida-annexations-1990-2021.yml](measure/elida-annexations-1990-2021.yml) | measure | Elida annexations, 1990–2021 | 4 | 5v / 1i / 1o | 3v / 0i / 0o | 62 |
+| [federal-contracts-in-allen-county-2008-2025.yml](measure/federal-contracts-in-allen-county-2008-2025.yml) | measure | Federal contracts performed in Allen County, 2008–2025 | 5 | 10v / 5i / 1o | 3v / 1i / 0o | 101 |
+| [federal-money-in-allen-county-2008-2025.yml](measure/federal-money-in-allen-county-2008-2025.yml) | measure | Federal money in Allen County, 2008–2025 | 6 | 11v / 5i / 1o | 3v / 2i / 0o | 127 |
+| [fort-amanda-graves-and-boats.yml](measure/fort-amanda-graves-and-boats.yml) | measure | Fort Amanda's two seventy-fives | 2 | 7v / 2i / 1o | 1v / 0i / 0o | 69 |
+| [how-this-county-floods.yml](measure/how-this-county-floods.yml) | measure | How this county floods — twenty floods by mechanism | 5 | 5v / 0i / 1o | 4v / 0i / 0o | 110 |
+| [lima-annexations-1990-2017.yml](measure/lima-annexations-1990-2017.yml) | measure | Lima annexations, 1990–2017 | 4 | 5v / 2i / 0o | 3v / 0i / 0o | 88 |
+| [lima-city-government-2026.yml](measure/lima-city-government-2026.yml) | measure | The elective government of Lima, 2026 | 2 | 8v / 1i / 1o | 1v / 0i / 0o | 68 |
+| [lima-crime-2015-2024.yml](measure/lima-crime-2015-2024.yml) | measure | Crime reported in Lima, 2015–2024 | 2 | 6v / 4i / 1o | 1v / 0i / 0o | 55 |
+| [lima-land-area-2020.yml](measure/lima-land-area-2020.yml) | measure | Lima land area, 2020 | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 44 |
+| [lima-manufactures-1899-1909.yml](measure/lima-manufactures-1899-1909.yml) | measure | Lima manufactures, 1899–1909 | 3 | 12v / 4i / 2o | 2v / 0i / 0o | 98 |
+| [lima-manufactures-1914-1929.yml](measure/lima-manufactures-1914-1929.yml) | measure | Lima manufactures, 1914–1929 | 3 | 11v / 4i / 0o | 2v / 0i / 0o | 98 |
+| [lima-manufactures-1939-1967.yml](measure/lima-manufactures-1939-1967.yml) | measure | Lima manufactures, 1939–1967 | 3 | 9v / 3i / 1o | 2v / 0i / 0o | 79 |
+| [lima-mayors-1842-1886.yml](measure/lima-mayors-1842-1886.yml) | measure | The mayors of Lima, 1842-1886 | 2 | 8v / 9i / 2o | 1v / 0i / 0o | 136 |
+| [lima-mayors-1886-1922.yml](measure/lima-mayors-1886-1922.yml) | measure | The mayors of Lima, 1886–1922 | 2 | 7v / 3i / 2o | 1v / 0i / 0o | 84 |
+| [lima-mayors-1939-1956.yml](measure/lima-mayors-1939-1956.yml) | measure | Mayors of Lima named inside the gap, 1939–1956 | 2 | 8v / 2i / 1o | 1v / 0i / 0o | 91 |
+| [lima-population-1850-1960.yml](measure/lima-population-1850-1960.yml) | measure | Lima population, 1850–1960 | 3 | 6v / 2i / 1o | 2v / 0i / 0o | 93 |
+| [lima-population-1880-1920.yml](measure/lima-population-1880-1920.yml) | measure | Lima population, 1880–1920 | 3 | 7v / 3i / 0o | 2v / 0i / 0o | 77 |
+| [lima-population-1970-1990.yml](measure/lima-population-1970-1990.yml) | measure | Lima population, 1970–1990 | 5 | 7v / 6i / 1o | 4v / 0i / 0o | 128 |
+| [lima-population-2000.yml](measure/lima-population-2000.yml) | measure | Lima population, 2000 estimates base | 3 | 5v / 3i / 0o | 2v / 0i / 0o | 53 |
+| [lima-population-2010.yml](measure/lima-population-2010.yml) | measure | Lima population, 2010 census | 4 | 3v / 1i / 0o | 3v / 0i / 0o | 46 |
+| [lima-population-2020-census.yml](measure/lima-population-2020-census.yml) | measure | Lima population, 2020 census | 4 | 2v / 1i / 0o | 2v / 1i / 0o | 45 |
+| [lima-population-2020.yml](measure/lima-population-2020.yml) | measure | Lima population, 2020 estimates base | 5 | 4v / 2i / 0o | 2v / 2i / 0o | 63 |
+| [lima-population-2024.yml](measure/lima-population-2024.yml) | measure | Lima population, July 2024 estimate | 5 | 2v / 3i / 0o | 3v / 1i / 0o | 55 |
+| [lima-railroad-traffic-1905.yml](measure/lima-railroad-traffic-1905.yml) | measure | Lima's railroad traffic, 1905 | 2 | 8v / 6i / 0o | 1v / 0i / 0o | 66 |
+| [lima-refinery-capacity-1994-2026.yml](measure/lima-refinery-capacity-1994-2026.yml) | measure | Lima refinery operator and crude capacity, 1994–2026 | 3 | 6v / 0i / 0o | 2v / 0i / 0o | 60 |
+| [lima-snowfall-1901-2025.yml](measure/lima-snowfall-1901-2025.yml) | measure | Lima snowfall, 1901–2025 | 2 | 10v / 4i / 1o | 1v / 0i / 0o | 78 |
+| [lima-state-hospital-in-the-reports-1920-2021.yml](measure/lima-state-hospital-in-the-reports-1920-2021.yml) | measure | Lima State Hospital in the published reports, 1920–2021 | 4 | 6v / 4i / 1o | 1v / 2i / 0o | 86 |
+| [lima-street-railway-1878-1921.yml](measure/lima-street-railway-1878-1921.yml) | measure | Lima's street railway under four names, 1878–1921 | 2 | 9v / 4i / 1o | 1v / 0i / 0o | 76 |
+| [miami-and-erie-canal-deep-cut-2026.yml](measure/miami-and-erie-canal-deep-cut-2026.yml) | measure | The Deep Cut, measured, 2026 | 5 | 12v / 4i / 1o | 4v / 0i / 0o | 111 |
+| [miami-and-erie-canal-in-allen-county-2026.yml](measure/miami-and-erie-canal-in-allen-county-2026.yml) | measure | The Miami and Erie Canal in Allen County, 2026 | 5 | 16v / 3i / 1o | 3v / 1i / 0o | 113 |
+| [ohio-counties-of-1820-and-their-names.yml](measure/ohio-counties-of-1820-and-their-names.yml) | measure | The Ohio counties of 1820 and the names Howe gives them | 2 | 9v / 4i / 1o | 1v / 0i / 0o | 83 |
+| [ohio-house-district-4-land-area-2020.yml](measure/ohio-house-district-4-land-area-2020.yml) | measure | Ohio House District 4 land area, 2020 geography | 2 | 2v / 0i / 0o | 1v / 0i / 0o | 31 |
+| [ohio-tornadoes-of-11-april-1965.yml](measure/ohio-tornadoes-of-11-april-1965.yml) | measure | The Ohio tornadoes of 11 April 1965 | 3 | 6v / 3i / 0o | 2v / 0i / 0o | 101 |
+| [ottawa-river-peak-flows-1924-2025.yml](measure/ottawa-river-peak-flows-1924-2025.yml) | measure | Peak flows on the Ottawa River, 1924–2025 | 2 | 15v / 7i / 1o | 1v / 0i / 0o | 135 |
+| [spencerville-annexations-1997-2023.yml](measure/spencerville-annexations-1997-2023.yml) | measure | Spencerville annexations, 1997–2023 | 4 | 3v / 2i / 0o | 3v / 0i / 0o | 54 |
+| [the-flood-studys-flood-history.yml](measure/the-flood-studys-flood-history.yml) | measure | The flood study's flood history, read against the instruments | 5 | 7v / 3i / 0o | 4v / 0i / 0o | 119 |
+| [the-four-files-that-can-see-a-flood.yml](measure/the-four-files-that-can-see-a-flood.yml) | measure | The four files that can see a flood here, and what each alone would report | 9 | 8v / 0i / 3o | 8v / 0i / 0o | 144 |
+| [the-gauges-that-drain-this-county.yml](measure/the-gauges-that-drain-this-county.yml) | measure | Every stream gauge whose basin holds Allen County ground, and how much of the county each sees | 4 | 6v / 0i / 0o | 3v / 0i / 0o | 98 |
+| [the-largest-river-days-in-a-hundred-years.yml](measure/the-largest-river-days-in-a-hundred-years.yml) | measure | The forty largest river days in a hundred and eleven years, and which the corpus had written | 5 | 5v / 0i / 2o | 4v / 0i / 0o | 130 |
+| [the-twenty-wettest-days-against-the-river.yml](measure/the-twenty-wettest-days-against-the-river.yml) | measure | The twenty wettest days, read against the county's own rivers | 5 | 8v / 1i / 0o | 4v / 0i / 0o | 111 |
+| [who-stood-for-the-village-seats-2023-2025.yml](measure/who-stood-for-the-village-seats-2023-2025.yml) | measure | Who stood for the county's village and township seats, 2023 and 2025 | 4 | 7v / 0i / 0o | 3v / 0i / 0o | 154 |
+| [who-won-and-who-sits.yml](measure/who-won-and-who-sits.yml) | measure | Every village and township seat in the county, and how the person in it arrived | 5 | 9v / 0i / 2o | 4v / 0i / 0o | 206 |
+| [auglaize-river.yml](natural-feature/auglaize-river.yml) | natural-feature | Auglaize River | 3 | 13v / 7i / 0o | 2v / 0i / 0o | 97 |
+| [blanchard-river.yml](natural-feature/blanchard-river.yml) | natural-feature | Blanchard River | 3 | 5v / 2i / 0o | 2v / 0i / 0o | 49 |
+| [great-black-swamp.yml](natural-feature/great-black-swamp.yml) | natural-feature | Great Black Swamp | 5 | 9v / 6i / 1o | 3v / 1i / 0o | 117 |
+| [hog-creek.yml](natural-feature/hog-creek.yml) | natural-feature | Hog Creek | 3 | 8v / 1i / 1o | 2v / 0i / 0o | 75 |
+| [little-hog-creek.yml](natural-feature/little-hog-creek.yml) | natural-feature | Little Hog Creek | 3 | 5v / 0i / 0o | 2v / 0i / 0o | 51 |
+| [little-ottawa-river.yml](natural-feature/little-ottawa-river.yml) | natural-feature | Little Ottawa River | 3 | 7v / 3i / 0o | 2v / 0i / 0o | 66 |
+| [maumee-river-basin.yml](natural-feature/maumee-river-basin.yml) | natural-feature | Maumee River Basin | 2 | 6v / 0i / 0o | 1v / 0i / 0o | 66 |
+| [maumee-river.yml](natural-feature/maumee-river.yml) | natural-feature | Maumee River | 2 | 4v / 1i / 0o | 0v / 1i / 0o | 47 |
+| [ottawa-river.yml](natural-feature/ottawa-river.yml) | natural-feature | Ottawa River | 3 | 17v / 5i / 0o | 1v / 1i / 0o | 115 |
+| [riley-creek.yml](natural-feature/riley-creek.yml) | natural-feature | Riley Creek | 4 | 7v / 1i / 0o | 3v / 0i / 0o | 53 |
+| [scioto-river-basin.yml](natural-feature/scioto-river-basin.yml) | natural-feature | Scioto River Basin | 3 | 9v / 1i / 0o | 2v / 0i / 0o | 78 |
+| [sugar-creek.yml](natural-feature/sugar-creek.yml) | natural-feature | Sugar Creek | 3 | 4v / 2i / 1o | 2v / 0i / 0o | 50 |
+| [allen-county-auditor.yml](office/allen-county-auditor.yml) | office | Auditor of Allen County | 2 | 4v / 1i / 1o | 1v / 0i / 0o | 40 |
+| [allen-county-board-of-commissioners.yml](office/allen-county-board-of-commissioners.yml) | office | Board of Allen County Commissioners | 2 | 9v / 0i / 2o | 1v / 0i / 0o | 67 |
+| [allen-county-clerk-of-courts.yml](office/allen-county-clerk-of-courts.yml) | office | Clerk of Courts of Allen County | 2 | 7v / 2i / 1o | 0v / 1i / 0o | 51 |
+| [allen-county-coroner.yml](office/allen-county-coroner.yml) | office | Coroner of Allen County | 2 | 5v / 1i / 2o | 1v / 0i / 0o | 43 |
+| [allen-county-engineer.yml](office/allen-county-engineer.yml) | office | Engineer of Allen County | 2 | 10v / 5i / 1o | 1v / 0i / 0o | 72 |
+| [allen-county-prosecuting-attorney.yml](office/allen-county-prosecuting-attorney.yml) | office | Prosecuting Attorney of Allen County | 2 | 4v / 1i / 1o | 0v / 1i / 0o | 43 |
+| [allen-county-recorder.yml](office/allen-county-recorder.yml) | office | Recorder of Allen County | 2 | 4v / 1i / 1o | 0v / 1i / 0o | 39 |
+| [allen-county-sheriff.yml](office/allen-county-sheriff.yml) | office | Sheriff of Allen County | 2 | 8v / 4i / 1o | 0v / 1i / 0o | 79 |
+| [allen-county-treasurer.yml](office/allen-county-treasurer.yml) | office | Treasurer of Allen County | 2 | 6v / 2i / 2o | 0v / 1i / 0o | 48 |
+| [clerk-of-the-lima-municipal-court.yml](office/clerk-of-the-lima-municipal-court.yml) | office | Clerk of the Lima Municipal Court | 2 | 2v / 0i / 1o | 1v / 0i / 0o | 28 |
+| [judge-of-the-common-pleas-domestic-relations-division.yml](office/judge-of-the-common-pleas-domestic-relations-division.yml) | office | Judge of the Court of Common Pleas, Domestic Relations Division | 2 | 2v / 2i / 1o | 1v / 0i / 0o | 30 |
+| [judge-of-the-common-pleas-general-division.yml](office/judge-of-the-common-pleas-general-division.yml) | office | Judge of the Court of Common Pleas, General Division | 2 | 4v / 3i / 1o | 1v / 0i / 0o | 46 |
+| [judge-of-the-common-pleas-probate-division.yml](office/judge-of-the-common-pleas-probate-division.yml) | office | Judge of the Court of Common Pleas, Probate Division | 2 | 3v / 2i / 0o | 1v / 0i / 0o | 31 |
+| [judge-of-the-lima-municipal-court.yml](office/judge-of-the-lima-municipal-court.yml) | office | Judge of the Lima Municipal Court | 2 | 2v / 2i / 1o | 1v / 0i / 0o | 38 |
+| [judge-of-the-third-district-court-of-appeals.yml](office/judge-of-the-third-district-court-of-appeals.yml) | office | Judge of the Third District Court of Appeals | 2 | 3v / 3i / 1o | 1v / 0i / 0o | 42 |
+| [lima-city-auditor.yml](office/lima-city-auditor.yml) | office | Auditor of the City of Lima | 2 | 2v / 1i / 0o | 1v / 0i / 0o | 23 |
+| [lima-director-of-law.yml](office/lima-director-of-law.yml) | office | Director of Law of the City of Lima | 2 | 2v / 1i / 1o | 1v / 0i / 0o | 27 |
+| [mayor-of-lima.yml](office/mayor-of-lima.yml) | office | Mayor of Lima | 2 | 14v / 3i / 2o | 1v / 0i / 0o | 123 |
+| [member-of-lima-city-council.yml](office/member-of-lima-city-council.yml) | office | Member of Lima City Council | 2 | 3v / 0i / 1o | 1v / 0i / 0o | 33 |
+| [member-of-the-ohio-house-for-district-78.yml](office/member-of-the-ohio-house-for-district-78.yml) | office | Member of the Ohio House of Representatives, 78th District | 2 | 3v / 2i / 1o | 1v / 0i / 0o | 38 |
+| [member-of-the-ohio-senate-for-district-12.yml](office/member-of-the-ohio-senate-for-district-12.yml) | office | Member of the Ohio Senate, 12th District | 2 | 3v / 3i / 1o | 1v / 0i / 0o | 38 |
+| [president-of-lima-city-council.yml](office/president-of-lima-city-council.yml) | office | President of Lima City Council | 2 | 2v / 0i / 1o | 1v / 0i / 0o | 27 |
+| [representative-in-congress-for-ohios-4th-district.yml](office/representative-in-congress-for-ohios-4th-district.yml) | office | Representative in Congress, Ohio's 4th District | 2 | 5v / 1i / 2o | 0v / 1i / 0o | 49 |
+| [allen-metropolitan-housing-authority.yml](organization/allen-metropolitan-housing-authority.yml) | organization | Allen Metropolitan Housing Authority | 2 | 6v / 3i / 1o | 1v / 0i / 0o | 64 |
+| [apollo-career-center.yml](organization/apollo-career-center.yml) | organization | Apollo Career Center | 2 | 4v / 3i / 1o | 1v / 0i / 0o | 44 |
+| [bluffton-hospital.yml](organization/bluffton-hospital.yml) | organization | Bluffton Hospital | 2 | 6v / 0i / 2o | 1v / 0i / 0o | 56 |
+| [bluffton-public-library.yml](organization/bluffton-public-library.yml) | organization | Bluffton Public Library | 2 | 5v / 2i / 1o | 1v / 0i / 0o | 42 |
+| [bluffton-university.yml](organization/bluffton-university.yml) | organization | Bluffton University | 2 | 6v / 3i / 1o | 1v / 0i / 0o | 64 |
+| [delphos-public-library.yml](organization/delphos-public-library.yml) | organization | Delphos Public Library | 2 | 5v / 1i / 1o | 1v / 0i / 0o | 42 |
+| [der-lima-courier.yml](organization/der-lima-courier.yml) | organization | Der Lima Courier | 2 | 4v / 1i / 1o | 1v / 0i / 0o | 35 |
+| [first-national-bank-of-lima.yml](organization/first-national-bank-of-lima.yml) | organization | First National Bank of Lima | 2 | 7v / 1i / 1o | 1v / 0i / 0o | 53 |
+| [ford-motor-company.yml](organization/ford-motor-company.yml) | organization | Ford Motor Company | 1 | 1v / 2i / 1o | — | 29 |
+| [fort-wayne-van-wert-and-lima-traction-company.yml](organization/fort-wayne-van-wert-and-lima-traction-company.yml) | organization | The Fort Wayne, Van Wert & Lima Traction Company | 3 | 4v / 1i / 1o | 1v / 1i / 0o | 60 |
+| [gramm-bernstein-motor-truck-company.yml](organization/gramm-bernstein-motor-truck-company.yml) | organization | Gramm-Bernstein Motor Truck Company | 2 | 7v / 0i / 2o | 1v / 0i / 0o | 50 |
+| [institute-for-orthopaedic-surgery.yml](organization/institute-for-orthopaedic-surgery.yml) | organization | Institute for Orthopaedic Surgery | 2 | 6v / 1i / 0o | 1v / 0i / 0o | 55 |
+| [james-a-rhodes-state-college.yml](organization/james-a-rhodes-state-college.yml) | organization | James A. Rhodes State College | 2 | 6v / 1i / 2o | 1v / 0i / 0o | 50 |
+| [kindred-hospital-lima.yml](organization/kindred-hospital-lima.yml) | organization | Kindred Hospital Lima | 2 | 6v / 1i / 1o | 1v / 0i / 0o | 52 |
+| [lima-locomotive-works.yml](organization/lima-locomotive-works.yml) | organization | Lima Locomotive Works | 2 | 3v / 3i / 1o | 0v / 1i / 0o | 48 |
+| [lima-memorial-health-system.yml](organization/lima-memorial-health-system.yml) | organization | Lima Memorial Health System | 2 | 8v / 2i / 1o | 1v / 0i / 0o | 68 |
+| [lima-public-library.yml](organization/lima-public-library.yml) | organization | Lima Public Library | 2 | 7v / 1i / 1o | 1v / 0i / 0o | 50 |
+| [lima-refining-company.yml](organization/lima-refining-company.yml) | organization | Lima Refining Company | 2 | 6v / 0i / 1o | 1v / 0i / 0o | 39 |
+| [market-street-presbyterian-church.yml](organization/market-street-presbyterian-church.yml) | organization | Market Street Presbyterian Church | 2 | 6v / 0i / 1o | 1v / 0i / 0o | 47 |
+| [mercy-health-st-ritas-medical-center.yml](organization/mercy-health-st-ritas-medical-center.yml) | organization | Mercy Health–St. Rita's Medical Center | 2 | 7v / 0i / 1o | 1v / 0i / 0o | 53 |
+| [ohio-electric-railway.yml](organization/ohio-electric-railway.yml) | organization | The Ohio Electric Railway Company | 1 | 5v / 3i / 1o | — | 61 |
+| [ohio-state-beauty-academy.yml](organization/ohio-state-beauty-academy.yml) | organization | Ohio State Beauty Academy | 2 | 3v / 3i / 1o | 1v / 0i / 0o | 42 |
+| [ohio-state-university-at-lima.yml](organization/ohio-state-university-at-lima.yml) | organization | Ohio State University-Lima Campus | 2 | 6v / 1i / 1o | 1v / 0i / 0o | 45 |
+| [solar-refining-company.yml](organization/solar-refining-company.yml) | organization | Solar Refining Company | 2 | 7v / 0i / 1o | 0v / 1i / 0o | 55 |
+| [standard-oil.yml](organization/standard-oil.yml) | organization | Standard Oil | 2 | 6v / 3i / 1o | 0v / 1i / 0o | 58 |
+| [superior-credit-union.yml](organization/superior-credit-union.yml) | organization | Superior Credit Union, Inc. | 2 | 7v / 1i / 3o | 1v / 0i / 0o | 61 |
+| [temple-beth-israel.yml](organization/temple-beth-israel.yml) | organization | Temple Beth Israel | 2 | 4v / 1i / 2o | 1v / 0i / 0o | 44 |
+| [the-bluffton-news.yml](organization/the-bluffton-news.yml) | organization | The Bluffton News | 2 | 4v / 1i / 1o | 1v / 0i / 0o | 44 |
+| [the-lima-argus.yml](organization/the-lima-argus.yml) | organization | The Lima Argus | 2 | 2v / 1i / 1o | 1v / 0i / 0o | 40 |
+| [the-lima-citizen.yml](organization/the-lima-citizen.yml) | organization | The Lima Citizen | 2 | 5v / 1i / 1o | 1v / 0i / 0o | 40 |
+| [the-lima-news.yml](organization/the-lima-news.yml) | organization | The Lima News | 2 | 6v / 1i / 1o | 1v / 0i / 0o | 56 |
+| [the-porcupine.yml](organization/the-porcupine.yml) | organization | The Porcupine | 2 | 3v / 1i / 1o | 1v / 0i / 0o | 36 |
+| [trinity-methodist-episcopal-church.yml](organization/trinity-methodist-episcopal-church.yml) | organization | Trinity Methodist Episcopal Church | 2 | 4v / 2i / 1o | 1v / 0i / 0o | 48 |
+| [university-of-northwestern-ohio.yml](organization/university-of-northwestern-ohio.yml) | organization | University of Northwestern Ohio | 2 | 8v / 1i / 1o | 1v / 0i / 0o | 64 |
+| [western-ohio-railway.yml](organization/western-ohio-railway.yml) | organization | The Western Ohio Railway Company | 2 | 5v / 3i / 1o | 0v / 1i / 0o | 59 |
+| [canal-era.yml](period/canal-era.yml) | period | The canal era | 2 | 6v / 5i / 2o | 0v / 1i / 0o | 61 |
+| [deindustrialization.yml](period/deindustrialization.yml) | period | Deindustrialization in Allen County | 8 | 13v / 12i / 2o | 5v / 2i / 0o | 144 |
+| [depopulation.yml](period/depopulation.yml) | period | The depopulation of Lima and Allen County | 15 | 21v / 16i / 2o | 3v / 11i / 0o | 262 |
+| [lima-oil-boom.yml](period/lima-oil-boom.yml) | period | The Lima oil boom | 5 | 9v / 9i / 2o | 1v / 3i / 0o | 103 |
+| [the-civil-war-in-allen-county.yml](period/the-civil-war-in-allen-county.yml) | period | The Civil War in Allen County | 4 | 3v / 5i / 3o | 1v / 2i / 0o | 82 |
+| [the-second-world-war-in-allen-county.yml](period/the-second-world-war-in-allen-county.yml) | period | The Second World War in Allen County | 2 | 9v / 4i / 3o | 1v / 0i / 0o | 78 |
+| [the-world-war-in-allen-county.yml](period/the-world-war-in-allen-county.yml) | period | The World War in Allen County | 4 | 8v / 2i / 2o | 1v / 2i / 0o | 71 |
+| [aaron-fisher.yml](person/aaron-fisher.yml) | person | Aaron Fisher | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [alexander-beatty.yml](person/alexander-beatty.yml) | person | Alexander Beatty | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [alexander-shenk.yml](person/alexander-shenk.yml) | person | Alexander Shenk | 3 | 6v / 3i / 1o | 1v / 1i / 0o | 61 |
+| [allen-l-metheany.yml](person/allen-l-metheany.yml) | person | Allen L. Metheany | 2 | 3v / 1i / 2o | 0v / 1i / 0o | 34 |
+| [anthony-c-wilkerson.yml](person/anthony-c-wilkerson.yml) | person | Anthony C. Wilkerson | 2 | 2v / 1i / 1o | 0v / 1i / 0o | 21 |
+| [anthony-layton-geiger.yml](person/anthony-layton-geiger.yml) | person | Anthony Layton Geiger | 2 | 2v / 2i / 1o | 0v / 1i / 0o | 27 |
+| [benjamin-f-welty.yml](person/benjamin-f-welty.yml) | person | Benjamin F. Welty | 2 | 7v / 1i / 1o | 0v / 1i / 0o | 58 |
+| [benjamin-faurot.yml](person/benjamin-faurot.yml) | person | Benjamin C. Faurot | 2 | 14v / 6i / 2o | 0v / 1i / 0o | 120 |
+| [benjamin-s-miller.yml](person/benjamin-s-miller.yml) | person | Benjamin S. Miller | 2 | 2v / 1i / 0o | 0v / 1i / 0o | 29 |
+| [beth-a-seibert.yml](person/beth-a-seibert.yml) | person | Beth A. Seibert | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 21 |
+| [brian-winegardner.yml](person/brian-winegardner.yml) | person | Brian Winegardner | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [brion-e-rhodes.yml](person/brion-e-rhodes.yml) | person | Brion E. Rhodes | 2 | 3v / 1i / 0o | 0v / 1i / 0o | 23 |
+| [calvin-s-brice.yml](person/calvin-s-brice.yml) | person | Calvin S. Brice | 3 | 12v / 1i / 1o | 2v / 0i / 0o | 85 |
+| [charles-h-williams.yml](person/charles-h-williams.yml) | person | Charles H. Williams | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [charles-n-lamison.yml](person/charles-n-lamison.yml) | person | Charles N. Lamison | 2 | 13v / 3i / 1o | 0v / 1i / 0o | 79 |
+| [charles-w-baxter.yml](person/charles-w-baxter.yml) | person | Charles W. Baxter | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [charles-w-harrod.yml](person/charles-w-harrod.yml) | person | Charles W. Harrod | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [christopher-wood.yml](person/christopher-wood.yml) | person | Christopher Wood | 2 | 8v / 0i / 1o | 1v / 0i / 0o | 64 |
+| [clay-t-cotterman.yml](person/clay-t-cotterman.yml) | person | Clay T. Cotterman | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [cory-alan-noonan.yml](person/cory-alan-noonan.yml) | person | Cory Alan Noonan | 2 | 2v / 1i / 0o | 0v / 1i / 0o | 21 |
+| [daniel-w-beck.yml](person/daniel-w-beck.yml) | person | Daniel W. Beck | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [derry-l-glenn.yml](person/derry-l-glenn.yml) | person | Derry L. Glenn | 2 | 2v / 1i / 1o | 0v / 1i / 0o | 21 |
+| [destiny-rae-caldwell.yml](person/destiny-rae-caldwell.yml) | person | Destiny Rae Caldwell | 2 | 2v / 2i / 0o | 0v / 1i / 0o | 28 |
+| [donald-f-sarber.yml](person/donald-f-sarber.yml) | person | Donald F. Sarber | 2 | 2v / 1i / 1o | 0v / 1i / 0o | 26 |
+| [dr-samuel-a-baxter.yml](person/dr-samuel-a-baxter.yml) | person | Dr. Samuel A. Baxter | 4 | 6v / 4i / 2o | 3v / 0i / 0o | 72 |
+| [edward-l-fair.yml](person/edward-l-fair.yml) | person | Edward L. Fair | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [elias-a-bogart.yml](person/elias-a-bogart.yml) | person | Elias A. Bogart | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [ephraim-shay.yml](person/ephraim-shay.yml) | person | Ephraim Shay | 2 | 0v / 2i / 1o | 0v / 1i / 0o | 22 |
+| [eugene-barr.yml](person/eugene-barr.yml) | person | Eugene Barr | 2 | 6v / 2i / 0o | 0v / 1i / 0o | 41 |
+| [f-m-watt.yml](person/f-m-watt.yml) | person | F. M. Watt | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [frank-a-burkhardt.yml](person/frank-a-burkhardt.yml) | person | Frank A. Burkhardt | 2 | 2v / 1i / 1o | 0v / 1i / 0o | 35 |
+| [frank-e-mcclain.yml](person/frank-e-mcclain.yml) | person | Frank E. McClain | 2 | 6v / 0i / 2o | 0v / 1i / 0o | 42 |
+| [george-w-overmyer.yml](person/george-w-overmyer.yml) | person | George W. Overmyer | 2 | 5v / 1i / 1o | 1v / 0i / 0o | 40 |
+| [h-s-prophet.yml](person/h-s-prophet.yml) | person | H. S. Prophet | 2 | 10v / 2i / 1o | 0v / 1i / 0o | 75 |
+| [harvey-b-crosson.yml](person/harvey-b-crosson.yml) | person | Harvey B. Crosson | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [henry-d-v-williams.yml](person/henry-d-v-williams.yml) | person | Henry D. V. Williams | 2 | 8v / 2i / 1o | 0v / 1i / 0o | 60 |
+| [henry-lippencott.yml](person/henry-lippencott.yml) | person | Henry Lippencott | 2 | 2v / 2i / 0o | 0v / 1i / 0o | 20 |
+| [henry-van-gunter.yml](person/henry-van-gunter.yml) | person | Henry Van Gunter | 4 | 9v / 0i / 0o | 3v / 0i / 0o | 68 |
+| [hiram-stotts.yml](person/hiram-stotts.yml) | person | Hiram Stotts | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [isaac-bailey.yml](person/isaac-bailey.yml) | person | Isaac Bailey | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [isaiah-pillars.yml](person/isaiah-pillars.yml) | person | Isaiah S. Pillars | 2 | 11v / 3i / 2o | 1v / 0i / 0o | 82 |
+| [james-a-colbath.yml](person/james-a-colbath.yml) | person | James A. Colbath | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [james-a-hover.yml](person/james-a-hover.yml) | person | James A. Hover | 3 | 5v / 2i / 1o | 2v / 0i / 0o | 69 |
+| [james-b-townsend.yml](person/james-b-townsend.yml) | person | James B. Townsend | 2 | 9v / 2i / 1o | 1v / 0i / 0o | 73 |
+| [james-d-jordan.yml](person/james-d-jordan.yml) | person | James D. Jordan | 2 | 5v / 2i / 1o | 0v / 1i / 0o | 46 |
+| [james-g-link.yml](person/james-g-link.yml) | person | James G. Link | 2 | 2v / 1i / 1o | 0v / 1i / 0o | 22 |
+| [james-k-everett.yml](person/james-k-everett.yml) | person | James K. Everett | 2 | 2v / 1i / 1o | 0v / 1i / 0o | 20 |
+| [jamie-lamar-dixon-jr.yml](person/jamie-lamar-dixon-jr.yml) | person | Jamie Lamar Dixon Jr. | 2 | 2v / 1i / 1o | 0v / 1i / 0o | 21 |
+| [jeannine-m-jordan.yml](person/jeannine-m-jordan.yml) | person | Jeannine M. Jordan | 2 | 2v / 1i / 2o | 0v / 1i / 0o | 21 |
+| [jeffrey-l-reed.yml](person/jeffrey-l-reed.yml) | person | Jeffrey L. Reed | 2 | 3v / 2i / 0o | 0v / 1i / 0o | 31 |
+| [jennifer-moree-mcbride.yml](person/jennifer-moree-mcbride.yml) | person | Jennifer Moree McBride | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 21 |
+| [jess-l-sarber.yml](person/jess-l-sarber.yml) | person | Jess L. Sarber | 2 | 4v / 2i / 1o | 0v / 1i / 0o | 43 |
+| [jesse-james-lowe-ii.yml](person/jesse-james-lowe-ii.yml) | person | Jesse James Lowe II | 2 | 2v / 1i / 1o | 0v / 1i / 0o | 21 |
+| [john-allen.yml](person/john-allen.yml) | person | John Allen | 2 | 2v / 3i / 1o | — | 40 |
+| [john-franks.yml](person/john-franks.yml) | person | John Franks | 2 | 2v / 1i / 0o | 0v / 1i / 0o | 26 |
+| [john-keller.yml](person/john-keller.yml) | person | John Keller | 2 | 2v / 1i / 0o | 0v / 1i / 0o | 20 |
+| [john-r-willamowski.yml](person/john-r-willamowski.yml) | person | John R. Willamowski | 1 | 4v / 3i / 1o | — | 40 |
+| [john-richard-payne.yml](person/john-richard-payne.yml) | person | John Richard Payne | 2 | 3v / 2i / 0o | 0v / 1i / 0o | 31 |
+| [john-thomas-meyer.yml](person/john-thomas-meyer.yml) | person | John Thomas Meyer | 2 | 3v / 1i / 0o | 0v / 1i / 0o | 23 |
+| [john-w-cook.yml](person/john-w-cook.yml) | person | John W. Cook | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [jonathan-m-neeper.yml](person/jonathan-m-neeper.yml) | person | Jonathan M. Neeper | 2 | 2v / 1i / 1o | 0v / 1i / 0o | 21 |
+| [juergen-a-waldick.yml](person/juergen-a-waldick.yml) | person | Juergen A. Waldick | 1 | 4v / 3i / 1o | — | 40 |
+| [krista-n-bohn.yml](person/krista-n-bohn.yml) | person | Krista N. Bohn | 2 | 2v / 1i / 0o | 0v / 1i / 0o | 21 |
+| [lawrence-oneill.yml](person/lawrence-oneill.yml) | person | Lawrence O’Neill | 2 | 2v / 2i / 0o | 0v / 1i / 0o | 33 |
+| [mark-c-miller.yml](person/mark-c-miller.yml) | person | Mark C. Miller | 1 | 4v / 3i / 1o | — | 40 |
+| [mathias-h-nichols.yml](person/mathias-h-nichols.yml) | person | Mathias H. Nichols | 2 | 9v / 1i / 1o | 0v / 1i / 0o | 57 |
+| [mathias-ridenour.yml](person/mathias-ridenour.yml) | person | Mathias Ridenour | 2 | 2v / 1i / 0o | 0v / 1i / 0o | 28 |
+| [matt-c-staley.yml](person/matt-c-staley.yml) | person | Matt C. Staley | 2 | 3v / 2i / 0o | 0v / 1i / 0o | 31 |
+| [matthew-b-treglia.yml](person/matthew-b-treglia.yml) | person | Matthew B. Treglia | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [matthew-c-huffman.yml](person/matthew-c-huffman.yml) | person | Matthew C. Huffman | 2 | 5v / 3i / 1o | 0v / 1i / 0o | 44 |
+| [mona-s-losh.yml](person/mona-s-losh.yml) | person | Mona S. Losh | 2 | 3v / 2i / 1o | 0v / 1i / 0o | 36 |
+| [mp-hoagland.yml](person/mp-hoagland.yml) | person | M.P. Hoagland | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [peter-mccown.yml](person/peter-mccown.yml) | person | Peter McCown | 2 | 4v / 1i / 3o | 1v / 0i / 0o | 35 |
+| [rachael-s-gilroy.yml](person/rachael-s-gilroy.yml) | person | Rachael S. Gilroy | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [ralph-s-marshall.yml](person/ralph-s-marshall.yml) | person | Ralph S. Marshall | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [randall-s-bartels.yml](person/randall-s-bartels.yml) | person | Randall S. Bartels | 2 | 2v / 1i / 1o | 0v / 1i / 0o | 21 |
+| [richard-metheany.yml](person/richard-metheany.yml) | person | Richard Metheany | 2 | 7v / 4i / 1o | 1v / 0i / 0o | 68 |
+| [samuel-a-baxter.yml](person/samuel-a-baxter.yml) | person | Samuel A. Baxter | 3 | 10v / 4i / 1o | 2v / 0i / 0o | 84 |
+| [samuel-a-crish.yml](person/samuel-a-crish.yml) | person | Samuel A. Crish | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [samuel-buckmaster.yml](person/samuel-buckmaster.yml) | person | Samuel Buckmaster | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [samuel-collins.yml](person/samuel-collins.yml) | person | Samuel Collins | 2 | 5v / 1i / 0o | 0v / 1i / 0o | 41 |
+| [samuel-forrer.yml](person/samuel-forrer.yml) | person | Samuel Forrer | 3 | 4v / 0i / 1o | 2v / 0i / 0o | 40 |
+| [samuel-s-yoder.yml](person/samuel-s-yoder.yml) | person | Samuel S. Yoder | 2 | 11v / 2i / 1o | 1v / 0i / 0o | 78 |
+| [sharetta-t-smith.yml](person/sharetta-t-smith.yml) | person | Sharetta T. Smith | 2 | 2v / 1i / 1o | 0v / 1i / 0o | 22 |
+| [sherman-e-eley.yml](person/sherman-e-eley.yml) | person | Sherman E. Eley | 2 | 2v / 1i / 0o | 0v / 1i / 0o | 26 |
+| [susan-manchester.yml](person/susan-manchester.yml) | person | Susan Manchester | 1 | 4v / 1i / 1o | — | 34 |
+| [tammie-k-hursh.yml](person/tammie-k-hursh.yml) | person | Tammie K. Hursh | 2 | 3v / 2i / 0o | 0v / 1i / 0o | 31 |
+| [terri-lynn-kohlrieser.yml](person/terri-lynn-kohlrieser.yml) | person | Terri Lynn Kohlrieser | 2 | 3v / 2i / 0o | 0v / 1i / 0o | 31 |
+| [thomas-michael-wa-jones.yml](person/thomas-michael-wa-jones.yml) | person | Thomas Michael Wa Jones | 2 | 1v / 2i / 1o | 0v / 1i / 0o | 22 |
+| [todd-e-kohlrieser.yml](person/todd-e-kohlrieser.yml) | person | Todd E. Kohlrieser | 2 | 3v / 2i / 0o | 0v / 1i / 0o | 31 |
+| [todd-gordon.yml](person/todd-gordon.yml) | person | Todd Gordon | 2 | 2v / 1i / 1o | 0v / 1i / 0o | 21 |
+| [william-akerman.yml](person/william-akerman.yml) | person | William Akerman | 2 | 7v / 4i / 1o | 0v / 1i / 0o | 68 |
+| [william-h-harter.yml](person/william-h-harter.yml) | person | William H. Harter | 2 | 5v / 2i / 0o | 0v / 1i / 0o | 36 |
+| [william-l-ferguson.yml](person/william-l-ferguson.yml) | person | William L. Ferguson | 2 | 4v / 0i / 3o | 0v / 1i / 0o | 39 |
+| [william-miller.yml](person/william-miller.yml) | person | William Miller | 2 | 4v / 2i / 0o | 0v / 1i / 0o | 37 |
+| [william-r-dailey.yml](person/william-r-dailey.yml) | person | William R. Dailey | 2 | 1v / 1i / 1o | 0v / 1i / 0o | 20 |
+| [william-r-zimmerman.yml](person/william-r-zimmerman.yml) | person | William R. Zimmerman | 1 | 4v / 3i / 1o | — | 40 |
+| [william-tingle.yml](person/william-tingle.yml) | person | William Tingle | 2 | 1v / 1i / 0o | 0v / 1i / 0o | 18 |
+| [william-v-daley.yml](person/william-v-daley.yml) | person | William V. Daley | 2 | 4v / 1i / 1o | 0v / 1i / 0o | 39 |
+| [allen-county.yml](place/allen-county.yml) | place | Allen County | 4 | 17v / 7i / 2o | 2v / 1i / 0o | 170 |
+| [amanda-township.yml](place/amanda-township.yml) | place | Amanda Township | 4 | 10v / 3i / 1o | 3v / 0i / 0o | 82 |
+| [american-township.yml](place/american-township.yml) | place | American Township | 3 | 13v / 4i / 0o | 2v / 0i / 0o | 107 |
+| [auglaize-township.yml](place/auglaize-township.yml) | place | Auglaize Township | 3 | 11v / 2i / 1o | 2v / 0i / 0o | 85 |
+| [bath-township.yml](place/bath-township.yml) | place | Bath Township | 3 | 10v / 3i / 1o | 2v / 0i / 0o | 82 |
+| [beaverdam.yml](place/beaverdam.yml) | place | Beaverdam | 4 | 12v / 1i / 2o | 3v / 0i / 0o | 93 |
+| [bluffton.yml](place/bluffton.yml) | place | Bluffton | 4 | 17v / 4i / 3o | 3v / 0i / 0o | 122 |
+| [cairo.yml](place/cairo.yml) | place | Cairo | 4 | 11v / 1i / 1o | 3v / 0i / 0o | 77 |
+| [delphos.yml](place/delphos.yml) | place | Delphos | 4 | 11v / 5i / 1o | 3v / 0i / 0o | 104 |
+| [elida.yml](place/elida.yml) | place | Elida | 4 | 12v / 3i / 2o | 3v / 0i / 0o | 93 |
+| [fort-shawnee.yml](place/fort-shawnee.yml) | place | Fort Shawnee | 2 | 11v / 2i / 0o | 1v / 0i / 0o | 75 |
+| [gomer.yml](place/gomer.yml) | place | Gomer | 3 | 8v / 1i / 1o | 2v / 0i / 0o | 81 |
+| [harrod.yml](place/harrod.yml) | place | Harrod | 4 | 7v / 0i / 1o | 3v / 0i / 0o | 57 |
+| [jackson-township.yml](place/jackson-township.yml) | place | Jackson Township | 3 | 9v / 0i / 2o | 2v / 0i / 0o | 64 |
+| [lafayette.yml](place/lafayette.yml) | place | Lafayette | 4 | 8v / 1i / 1o | 3v / 0i / 0o | 66 |
+| [lima.yml](place/lima.yml) | place | Lima | 3 | 46v / 11i / 1o | 1v / 1i / 0o | 306 |
+| [marion-township.yml](place/marion-township.yml) | place | Marion Township | 3 | 9v / 1i / 1o | 2v / 0i / 0o | 65 |
+| [monroe-township.yml](place/monroe-township.yml) | place | Monroe Township | 3 | 8v / 2i / 1o | 2v / 0i / 0o | 59 |
+| [perry-township.yml](place/perry-township.yml) | place | Perry Township | 3 | 7v / 2i / 1o | 2v / 0i / 0o | 51 |
+| [richland-township.yml](place/richland-township.yml) | place | Richland Township | 3 | 8v / 2i / 1o | 2v / 0i / 0o | 58 |
+| [shawnee-township.yml](place/shawnee-township.yml) | place | Shawnee Township | 3 | 10v / 2i / 0o | 2v / 0i / 0o | 77 |
+| [spencer-township.yml](place/spencer-township.yml) | place | Spencer Township | 3 | 8v / 2i / 1o | 2v / 0i / 0o | 61 |
+| [spencerville.yml](place/spencerville.yml) | place | Spencerville | 4 | 9v / 0i / 1o | 3v / 0i / 0o | 67 |
+| [sugar-creek-township.yml](place/sugar-creek-township.yml) | place | Sugar Creek Township | 3 | 8v / 2i / 0o | 2v / 0i / 0o | 65 |
+| [westminster.yml](place/westminster.yml) | place | Westminster | 3 | 3v / 0i / 0o | 2v / 0i / 0o | 46 |
+| [allen-county-current-congressional-district.yml](question/allen-county-current-congressional-district.yml) | question | Which congressional district is Allen County in now? | 5 | 7v / 1i / 0o | 1v / 0i / 0o | 98 |
+| [namesake-of-allen-county.yml](question/namesake-of-allen-county.yml) | question | Who is Allen County named for? | 3 | 7v / 5i / 1o | — | 80 |
+| [pre-1970-population-series.yml](question/pre-1970-population-series.yml) | question | What was Allen County's population before 1970, and when did Lima peak? | 5 | 8v / 5i / 1o | — | 140 |
+| [the-wettest-days-with-no-event.yml](question/the-wettest-days-with-no-event.yml) | question | ? Fifteen of the twenty wettest days in the county's record have no event | 6 | 9v / 0i / 1o | — | 111 |
+| [two-irregular-sheriff-transitions.yml](question/two-irregular-sheriff-transitions.yml) | question | What happened at the two irregular sheriff transitions? | 4 | 3v / 0i / 1o | — | 56 |
+| [what-became-of-german-and-ottawa-townships.yml](question/what-became-of-german-and-ottawa-townships.yml) | question | What became of German and Ottawa townships? | 5 | 11v / 6i / 1o | — | 118 |
+| [what-happened-to-the-village-of-fort-shawnee.yml](question/what-happened-to-the-village-of-fort-shawnee.yml) | question | What happened to the Village of Fort Shawnee? | 5 | 8v / 7i / 2o | — | 163 |
+| [when-allen-county-was-organized.yml](question/when-allen-county-was-organized.yml) | question | When was Allen County's government organized? | 3 | 7v / 1i / 0o | — | 71 |
+| [when-limas-first-congregation-was-organized.yml](question/when-limas-first-congregation-was-organized.yml) | question | When Lima's first congregation was organized | 4 | 3v / 1i / 0o | — | 49 |
+| [when-the-farmland-went.yml](question/when-the-farmland-went.yml) | question | When did Allen County stop being nine-tenths farmland? | 7 | 8v / 6i / 2o | — | 136 |
+| [where-the-advanced-placement-went.yml](question/where-the-advanced-placement-went.yml) | question | Why did Allen County's high schools stop offering Advanced Placement? | 5 | 5v / 2i / 2o | 1v / 0i / 0o | 85 |
+| [where-the-auglaize-rises.yml](question/where-the-auglaize-rises.yml) | question | Does the Auglaize River rise in Allen County? | 3 | 2v / 1i / 0o | — | 38 |
+| [who-lives-in-the-county-without-housing.yml](question/who-lives-in-the-county-without-housing.yml) | question | Who are the 1,360 people in a Lima block with no housing units? | 8 | 9v / 3i / 1o | — | 118 |
+| [why-allen-countys-lending-outcomes-differ.yml](question/why-allen-countys-lending-outcomes-differ.yml) | question | Why do Allen County's mortgage outcomes differ by race and by purpose? | 4 | 4v / 1i / 2o | — | 54 |
+| [why-allen-countys-villages-are-staffed-by-appointment.yml](question/why-allen-countys-villages-are-staffed-by-appointment.yml) | question | Why are Allen County's village seats filled by appointment where its township seats are not? | 7 | 12v / 2i / 3o | — | 150 |
+| [why-hud-and-the-survey-count-different-assisted-renters.yml](question/why-hud-and-the-survey-count-different-assisted-renters.yml) | question | Why do HUD's programme file and HUD's survey tables disagree about the county's assisted renters? | 4 | 1v / 3i / 1o | — | 77 |
+| [why-one-child-in-five-is-not-in-these-districts.yml](question/why-one-child-in-five-is-not-in-these-districts.yml) | question | Where are the children who live in these districts and are not enrolled in them? | 4 | 2v / 4i / 3o | — | 83 |
+| [allen-correctional-institution.yml](site/allen-correctional-institution.yml) | site | Allen Correctional Institution | 2 | 8v / 5i / 1o | 1v / 0i / 0o | 75 |
+| [allen-county-courthouse.yml](site/allen-county-courthouse.yml) | site | Allen County Courthouse | 3 | 12v / 4i / 1o | 1v / 1i / 0o | 111 |
+| [allen-county-justice-center.yml](site/allen-county-justice-center.yml) | site | Allen County Justice Center | 3 | 4v / 5i / 2o | 1v / 1i / 0o | 67 |
+| [camp-lima.yml](site/camp-lima.yml) | site | Camp Lima | 2 | 7v / 3i / 3o | 1v / 0i / 0o | 65 |
+| [ford-lima-engine-plant.yml](site/ford-lima-engine-plant.yml) | site | Ford Lima Engine Plant | 5 | 16v / 8i / 1o | 4v / 0i / 0o | 144 |
+| [fort-amanda.yml](site/fort-amanda.yml) | site | Fort Amanda | 2 | 15v / 2i / 0o | 1v / 0i / 0o | 98 |
+| [hay-road-bridge.yml](site/hay-road-bridge.yml) | site | The Hay Road bridge over the Auglaize River | 2 | 7v / 5i / 1o | 1v / 0i / 0o | 65 |
+| [lima-army-tank-plant.yml](site/lima-army-tank-plant.yml) | site | Joint Systems Manufacturing Center (Lima Army Tank Plant) | 3 | 26v / 12i / 1o | 2v / 0i / 0o | 231 |
+| [lima-locomotive-works-plant.yml](site/lima-locomotive-works-plant.yml) | site | Lima Locomotive Works (plant) | 3 | 3v / 4i / 2o | 0v / 2i / 0o | 53 |
+| [lima-memorial-hall.yml](site/lima-memorial-hall.yml) | site | Allen County Memorial Hall | 2 | 6v / 4i / 0o | 1v / 0i / 0o | 57 |
+| [lima-pennsylvania-railroad-depot.yml](site/lima-pennsylvania-railroad-depot.yml) | site | Lima Pennsylvania Railroad Passenger Depot | 2 | 6v / 1i / 1o | 1v / 0i / 0o | 42 |
+| [lima-refinery.yml](site/lima-refinery.yml) | site | Lima Refinery | 7 | 11v / 5i / 2o | 5v / 1i / 0o | 130 |
+| [lima-state-hospital.yml](site/lima-state-hospital.yml) | site | Lima State Hospital | 3 | 14v / 7i / 2o | 0v / 2i / 0o | 108 |
+| [miami-and-erie-canal.yml](site/miami-and-erie-canal.yml) | site | Miami and Erie Canal | 3 | 16v / 4i / 1o | 2v / 0i / 0o | 121 |
+| [national-lime-and-stone-lima-quarry.yml](site/national-lime-and-stone-lima-quarry.yml) | site | National Lime & Stone, Lima Plant | 4 | 6v / 2i / 1o | 3v / 0i / 0o | 60 |
+| [oakwood-correctional-facility.yml](site/oakwood-correctional-facility.yml) | site | Oakwood Correctional Facility | 2 | 4v / 3i / 1o | 1v / 0i / 0o | 48 |
+| [auditor-2023-rachael-s-gilroy.yml](tenure/auditor-2023-rachael-s-gilroy.yml) | tenure | Rachael S. Gilroy, Auditor of Allen County, term of 2023–2027 | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 32 |
+| [clerk-of-courts-2025-jennifer-moree-mcbride.yml](tenure/clerk-of-courts-2025-jennifer-moree-mcbride.yml) | tenure | Jennifer Moree McBride, Clerk of Courts of Allen County, term of 2025–2028 | 3 | 1v / 2i / 0o | 2v / 0i / 0o | 28 |
+| [commissioner-1884-alexander-shenk.yml](tenure/commissioner-1884-alexander-shenk.yml) | tenure | Alexander Shenk, Allen County Commissioner, 1884–1886 | 3 | 1v / 2i / 0o | 2v / 0i / 0o | 33 |
+| [commissioner-2023-brian-winegardner.yml](tenure/commissioner-2023-brian-winegardner.yml) | tenure | Brian Winegardner, Commissioner of Allen County, term of 2023–2026 | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 31 |
+| [commissioner-2025-beth-a-seibert.yml](tenure/commissioner-2025-beth-a-seibert.yml) | tenure | Beth A. Seibert, Commissioner of Allen County, term of 2025–2029 | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 31 |
+| [commissioner-2025-cory-alan-noonan.yml](tenure/commissioner-2025-cory-alan-noonan.yml) | tenure | Cory Alan Noonan, Commissioner of Allen County, term of 2025–2029 | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 31 |
+| [congress-2025-james-d-jordan.yml](tenure/congress-2025-james-d-jordan.yml) | tenure | James D. Jordan, Representative in Congress, Ohio's 4th District, term of 2025–2027 | 3 | 2v / 2i / 1o | 2v / 0i / 0o | 32 |
+| [coroner-2025-john-thomas-meyer.yml](tenure/coroner-2025-john-thomas-meyer.yml) | tenure | John Thomas Meyer, Coroner of Allen County, term of 2025–2028 | 3 | 2v / 2i / 1o | 2v / 0i / 0o | 33 |
+| [domestic-2023-matt-c-staley.yml](tenure/domestic-2023-matt-c-staley.yml) | tenure | Matt C. Staley, Judge of the Court of Common Pleas, Domestic Relations Division, term of 2023–2028 | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 30 |
+| [engineer-2025-brion-e-rhodes.yml](tenure/engineer-2025-brion-e-rhodes.yml) | tenure | Brion E. Rhodes, Engineer of Allen County, term of 2025–2028 | 3 | 2v / 2i / 1o | 2v / 0i / 0o | 34 |
+| [general-2023-jeffrey-l-reed.yml](tenure/general-2023-jeffrey-l-reed.yml) | tenure | Jeffrey L. Reed, Judge of the Court of Common Pleas, General Division, term of 2023–2029 | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 30 |
+| [general-2025-terri-lynn-kohlrieser.yml](tenure/general-2025-terri-lynn-kohlrieser.yml) | tenure | Terri Lynn Kohlrieser, Judge of the Court of Common Pleas, General Division, term of 2025–2030 | 3 | 2v / 2i / 1o | 2v / 0i / 0o | 33 |
+| [lima-auditor-2026-randall-s-bartels.yml](tenure/lima-auditor-2026-randall-s-bartels.yml) | tenure | Randall S. Bartels, Auditor of the City of Lima, term of 2026–2029 | 3 | 2v / 1i / 1o | 2v / 0i / 0o | 29 |
+| [lima-council-1st-ward-2026-todd-gordon.yml](tenure/lima-council-1st-ward-2026-todd-gordon.yml) | tenure | Todd Gordon, Member of Lima City Council for the 1st Ward, term of 2026–2030 | 3 | 2v / 1i / 1o | 2v / 0i / 0o | 27 |
+| [lima-council-2nd-ward-2024-anthony-c-wilkerson.yml](tenure/lima-council-2nd-ward-2024-anthony-c-wilkerson.yml) | tenure | Anthony C. Wilkerson, Member of Lima City Council for the 2nd Ward, term of 2024–2028 | 3 | 2v / 1i / 1o | 2v / 0i / 0o | 27 |
+| [lima-council-3rd-ward-2026-jesse-james-lowe-ii.yml](tenure/lima-council-3rd-ward-2026-jesse-james-lowe-ii.yml) | tenure | Jesse James Lowe II, Member of Lima City Council for the 3rd Ward, term of 2026–2030 | 3 | 2v / 1i / 1o | 2v / 0i / 0o | 27 |
+| [lima-council-4th-ward-2024-jeannine-m-jordan.yml](tenure/lima-council-4th-ward-2024-jeannine-m-jordan.yml) | tenure | Jeannine M. Jordan, Member of Lima City Council for the 4th Ward, term of 2024–2028 | 3 | 2v / 1i / 2o | 2v / 0i / 0o | 31 |
+| [lima-council-5th-ward-2026-thomas-michael-wa-jones.yml](tenure/lima-council-5th-ward-2026-thomas-michael-wa-jones.yml) | tenure | Thomas Michael Wa Jones, Member of Lima City Council for the 5th Ward, term of 2026–2030 | 3 | 2v / 1i / 1o | 2v / 0i / 0o | 27 |
+| [lima-council-6th-ward-2024-derry-l-glenn.yml](tenure/lima-council-6th-ward-2024-derry-l-glenn.yml) | tenure | Derry L. Glenn, Member of Lima City Council for the 6th Ward, term of 2024–2028 | 3 | 2v / 1i / 1o | 2v / 0i / 0o | 26 |
+| [lima-council-7th-ward-2026-jonathan-m-neeper.yml](tenure/lima-council-7th-ward-2026-jonathan-m-neeper.yml) | tenure | Jonathan M. Neeper, Member of Lima City Council for the 7th Ward, term of 2026–2030 | 3 | 2v / 1i / 1o | 2v / 0i / 0o | 26 |
+| [lima-council-president-2024-jamie-lamar-dixon-jr.yml](tenure/lima-council-president-2024-jamie-lamar-dixon-jr.yml) | tenure | Jamie Lamar Dixon Jr., President of Lima City Council, term of 2024–2028 | 3 | 2v / 1i / 1o | 2v / 0i / 0o | 27 |
+| [lima-law-2026-anthony-layton-geiger.yml](tenure/lima-law-2026-anthony-layton-geiger.yml) | tenure | Anthony Layton Geiger, Director of Law of the City of Lima, term of 2026–2029 | 3 | 2v / 1i / 1o | 2v / 0i / 0o | 27 |
+| [lima-municipal-clerk-2022-james-g-link.yml](tenure/lima-municipal-clerk-2022-james-g-link.yml) | tenure | James G. Link, Clerk of the Lima Municipal Court, term of 2022–2027 | 3 | 2v / 1i / 1o | 2v / 0i / 0o | 27 |
+| [mayor-1842-henry-d-v-williams.yml](tenure/mayor-1842-henry-d-v-williams.yml) | tenure | Henry D. V. Williams, Mayor of Lima, from 1842 | 3 | 4v / 1i / 0o | 2v / 0i / 0o | 35 |
+| [mayor-1851-samuel-a-baxter.yml](tenure/mayor-1851-samuel-a-baxter.yml) | tenure | Samuel A. Baxter, Mayor of Lima, 1851-1853 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 32 |
+| [mayor-1854-samuel-a-baxter.yml](tenure/mayor-1854-samuel-a-baxter.yml) | tenure | Samuel A. Baxter, Mayor of Lima, 1854-1856 | 3 | 2v / 1i / 0o | 2v / 0i / 0o | 30 |
+| [mayor-1869-george-w-overmyer.yml](tenure/mayor-1869-george-w-overmyer.yml) | tenure | George W. Overmyer, Mayor of Lima, 1869-1870 | 3 | 2v / 1i / 0o | 2v / 0i / 0o | 30 |
+| [mayor-1870-richard-metheany.yml](tenure/mayor-1870-richard-metheany.yml) | tenure | Richard Metheany, Mayor of Lima, 1870-1874 | 3 | 2v / 1i / 0o | 2v / 0i / 0o | 30 |
+| [mayor-1882-h-s-prophet.yml](tenure/mayor-1882-h-s-prophet.yml) | tenure | H. S. Prophet, Mayor of Lima, 1882-1884 | 3 | 4v / 0i / 0o | 2v / 0i / 0o | 36 |
+| [mayor-2025-sharetta-t-smith.yml](tenure/mayor-2025-sharetta-t-smith.yml) | tenure | Sharetta T. Smith, Mayor of Lima, term of 2025–2029 | 3 | 5v / 3i / 0o | 2v / 0i / 0o | 50 |
+| [municipal-2022-tammie-k-hursh.yml](tenure/municipal-2022-tammie-k-hursh.yml) | tenure | Tammie K. Hursh, Judge of the Lima Municipal Court, term of 2022–2027 | 3 | 1v / 2i / 0o | 2v / 0i / 0o | 27 |
+| [municipal-2024-john-richard-payne.yml](tenure/municipal-2024-john-richard-payne.yml) | tenure | John Richard Payne, Judge of the Lima Municipal Court, term of 2024–2029 | 3 | 1v / 2i / 0o | 2v / 0i / 0o | 27 |
+| [ohio-house-2025-matthew-c-huffman.yml](tenure/ohio-house-2025-matthew-c-huffman.yml) | tenure | Matthew C. Huffman, Member of the Ohio House of Representatives, 78th District, term of 2025–2026 | 3 | 1v / 2i / 1o | 2v / 0i / 0o | 29 |
+| [ohio-senate-2025-susan-manchester.yml](tenure/ohio-senate-2025-susan-manchester.yml) | tenure | Susan Manchester, Member of the Ohio Senate, 12th District, term of 2025–2028 | 3 | 1v / 2i / 0o | 2v / 0i / 0o | 26 |
+| [probate-2021-todd-e-kohlrieser.yml](tenure/probate-2021-todd-e-kohlrieser.yml) | tenure | Todd E. Kohlrieser, Judge of the Court of Common Pleas, Probate Division, term of 2021–2027 | 3 | 1v / 2i / 1o | 2v / 0i / 0o | 31 |
+| [prosecutor-1851-mathias-h-nichols.yml](tenure/prosecutor-1851-mathias-h-nichols.yml) | tenure | Mathias H. Nichols, Prosecuting Attorney of Allen County, 1851–1852 | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 33 |
+| [prosecutor-1852-charles-n-lamison.yml](tenure/prosecutor-1852-charles-n-lamison.yml) | tenure | Charles N. Lamison, Prosecuting Attorney of Allen County, 1852–1855 | 3 | 2v / 1i / 0o | 2v / 0i / 0o | 38 |
+| [prosecutor-2025-destiny-rae-caldwell.yml](tenure/prosecutor-2025-destiny-rae-caldwell.yml) | tenure | Destiny Rae Caldwell, Prosecuting Attorney of Allen County, term of 2025–2028 | 3 | 1v / 2i / 0o | 2v / 0i / 0o | 28 |
+| [recorder-2025-mona-s-losh.yml](tenure/recorder-2025-mona-s-losh.yml) | tenure | Mona S. Losh, Recorder of Allen County, term of 2025–2028 | 3 | 2v / 3i / 0o | 2v / 0i / 0o | 33 |
+| [sheriff-1831-henry-lippencott.yml](tenure/sheriff-1831-henry-lippencott.yml) | tenure | Henry Lippencott, Sheriff of Allen County, 1831–1835 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1835-john-keller.yml](tenure/sheriff-1835-john-keller.yml) | tenure | John Keller, Sheriff of Allen County, 1835–1839 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [sheriff-1839-alexander-beatty.yml](tenure/sheriff-1839-alexander-beatty.yml) | tenure | Alexander Beatty, Sheriff of Allen County, 1839–1843 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1843-john-keller.yml](tenure/sheriff-1843-john-keller.yml) | tenure | John Keller, Sheriff of Allen County, 1843–1845 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 23 |
+| [sheriff-1845-charles-h-williams.yml](tenure/sheriff-1845-charles-h-williams.yml) | tenure | Charles H. Williams, Sheriff of Allen County, 1845–1849 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1849-hiram-stotts.yml](tenure/sheriff-1849-hiram-stotts.yml) | tenure | Hiram Stotts, Sheriff of Allen County, 1849–1853 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1853-mathias-ridenour.yml](tenure/sheriff-1853-mathias-ridenour.yml) | tenure | Mathias Ridenour, Sheriff of Allen County, 1853–1855 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1855-william-tingle.yml](tenure/sheriff-1855-william-tingle.yml) | tenure | William Tingle, Sheriff of Allen County, 1855–1857 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1857-samuel-buckmaster.yml](tenure/sheriff-1857-samuel-buckmaster.yml) | tenure | Samuel Buckmaster, Sheriff of Allen County, 1857–1861 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1861-samuel-collins.yml](tenure/sheriff-1861-samuel-collins.yml) | tenure | Samuel Collins, Sheriff of Allen County, 1861–1865 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1865-isaac-bailey.yml](tenure/sheriff-1865-isaac-bailey.yml) | tenure | Isaac Bailey, Sheriff of Allen County, 1865–1869 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1869-james-a-colbath.yml](tenure/sheriff-1869-james-a-colbath.yml) | tenure | James A. Colbath, Sheriff of Allen County, 1869–1873 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1873-william-miller.yml](tenure/sheriff-1873-william-miller.yml) | tenure | William Miller, Sheriff of Allen County, 1873–1877 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1877-john-franks.yml](tenure/sheriff-1877-john-franks.yml) | tenure | John Franks, Sheriff of Allen County, 1877–1881 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1881-william-h-harter.yml](tenure/sheriff-1881-william-h-harter.yml) | tenure | William H. Harter, Sheriff of Allen County, 1881–1885 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1885-mp-hoagland.yml](tenure/sheriff-1885-mp-hoagland.yml) | tenure | M.P. Hoagland, Sheriff of Allen County, 1885–1889 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1889-lawrence-oneill.yml](tenure/sheriff-1889-lawrence-oneill.yml) | tenure | Lawrence O’Neill, Sheriff of Allen County, 1889–1893 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1893-aaron-fisher.yml](tenure/sheriff-1893-aaron-fisher.yml) | tenure | Aaron Fisher, Sheriff of Allen County, 1893–1898 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1898-elias-a-bogart.yml](tenure/sheriff-1898-elias-a-bogart.yml) | tenure | Elias A. Bogart, Sheriff of Allen County, 1898–1902 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1902-eugene-barr.yml](tenure/sheriff-1902-eugene-barr.yml) | tenure | Eugene Barr, Sheriff of Allen County, 1902–1906 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1906-henry-van-gunter.yml](tenure/sheriff-1906-henry-van-gunter.yml) | tenure | Henry Van Gunter, Sheriff of Allen County, 1906–1910 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1910-f-m-watt.yml](tenure/sheriff-1910-f-m-watt.yml) | tenure | F. M. Watt, Sheriff of Allen County, 1910–1914 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1914-sherman-e-eley.yml](tenure/sheriff-1914-sherman-e-eley.yml) | tenure | Sherman E. Eley, Sheriff of Allen County, 1914–1918 | 3 | 2v / 0i / 0o | 2v / 0i / 0o | 30 |
+| [sheriff-1918-charles-w-baxter.yml](tenure/sheriff-1918-charles-w-baxter.yml) | tenure | Charles W. Baxter, Sheriff of Allen County, 1918–1923 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1923-harvey-b-crosson.yml](tenure/sheriff-1923-harvey-b-crosson.yml) | tenure | Harvey B. Crosson, Sheriff of Allen County, 1923–1927 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1927-john-w-cook.yml](tenure/sheriff-1927-john-w-cook.yml) | tenure | John W. Cook, Sheriff of Allen County, 1927–1929 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1929-benjamin-s-miller.yml](tenure/sheriff-1929-benjamin-s-miller.yml) | tenure | Benjamin S. Miller, Sheriff of Allen County, 1929–1931 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1931-jess-l-sarber.yml](tenure/sheriff-1931-jess-l-sarber.yml) | tenure | Jess L. Sarber, Sheriff of Allen County, 1931–1933 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 27 |
+| [sheriff-1933-donald-f-sarber.yml](tenure/sheriff-1933-donald-f-sarber.yml) | tenure | Donald F. Sarber, Sheriff of Allen County, 1933–1935 | 3 | 1v / 1i / 0o | 2v / 0i / 0o | 28 |
+| [sheriff-1935-ralph-s-marshall.yml](tenure/sheriff-1935-ralph-s-marshall.yml) | tenure | Ralph S. Marshall, Sheriff of Allen County, 1935–1937 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1937-william-v-daley.yml](tenure/sheriff-1937-william-v-daley.yml) | tenure | William V. Daley, Sheriff of Allen County, 1937–1945 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1945-william-r-dailey.yml](tenure/sheriff-1945-william-r-dailey.yml) | tenure | William R. Dailey, Sheriff of Allen County, 1945–1953 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1953-clay-t-cotterman.yml](tenure/sheriff-1953-clay-t-cotterman.yml) | tenure | Clay T. Cotterman, Sheriff of Allen County, 1953–1965 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1965-edward-l-fair.yml](tenure/sheriff-1965-edward-l-fair.yml) | tenure | Edward L. Fair, Sheriff of Allen County, 1965–1977 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1977-charles-w-harrod.yml](tenure/sheriff-1977-charles-w-harrod.yml) | tenure | Charles W. Harrod, Sheriff of Allen County, 1977–1992 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-1992-daniel-w-beck.yml](tenure/sheriff-1992-daniel-w-beck.yml) | tenure | Daniel W. Beck, Sheriff of Allen County, 1992–2009 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-2009-samuel-a-crish.yml](tenure/sheriff-2009-samuel-a-crish.yml) | tenure | Samuel A. Crish, Sheriff of Allen County, 2009–2017 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-2017-james-k-everett.yml](tenure/sheriff-2017-james-k-everett.yml) | tenure | James K. Everett, Sheriff of Allen County, 2017–2017 | 3 | 1v / 0i / 0o | 2v / 0i / 0o | 22 |
+| [sheriff-2017-matthew-b-treglia.yml](tenure/sheriff-2017-matthew-b-treglia.yml) | tenure | Matthew B. Treglia, Sheriff of Allen County, 2017–present | 3 | 3v / 1i / 0o | 2v / 0i / 0o | 33 |
+| [third-district-2021-mark-c-miller.yml](tenure/third-district-2021-mark-c-miller.yml) | tenure | Mark C. Miller, Judge of the Third District Court of Appeals, term of 2021–2027 | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 29 |
+| [third-district-2023-juergen-a-waldick.yml](tenure/third-district-2023-juergen-a-waldick.yml) | tenure | Juergen A. Waldick, Judge of the Third District Court of Appeals, term of 2023–2029 | 3 | 2v / 2i / 1o | 2v / 0i / 0o | 31 |
+| [third-district-2023-william-r-zimmerman.yml](tenure/third-district-2023-william-r-zimmerman.yml) | tenure | William R. Zimmerman, Judge of the Third District Court of Appeals, term of 2023–2029 | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 29 |
+| [third-district-2025-john-r-willamowski.yml](tenure/third-district-2025-john-r-willamowski.yml) | tenure | John R. Willamowski, Judge of the Third District Court of Appeals, term of 2025–2031 | 3 | 2v / 2i / 0o | 2v / 0i / 0o | 30 |
+| [treasurer-2025-krista-n-bohn.yml](tenure/treasurer-2025-krista-n-bohn.yml) | tenure | Krista N. Bohn, Treasurer of Allen County, term of 2025–2029 | 3 | 1v / 1i / 1o | 2v / 0i / 0o | 29 |
 <!-- /REGEN -->
 
 ## Semantic index status
@@ -756,5 +756,5 @@ Regenerated by: `yidam index-status`
 Fields: total nodes indexed, embedding model, index freshness (last indexed commit vs HEAD),
         stale node count.
 -->
-_Index not initialized. Run `yidam index-build` to build._
+_The vector index is a build artifact and is in no commit — whether one exists, and how stale it is, is a fact about a working tree rather than about this revision. Run `yidam index-status` for this machine's answer, or `yidam doctor` for it alongside the rest._
 <!-- /REGEN -->

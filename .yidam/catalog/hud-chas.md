@@ -44,9 +44,6 @@ location:
     description: >-
       The same tables by census place, 84 MB, 32,186 rows of which 1,265 are Ohio. This is where
       Lima separates from the county. Summary level 140 (tract) is published too; 150 is not.
-used-by:
-  - ../corpus/measure/allen-county-housing-cost-burden-2006-2022.yml
-  - ../corpus/question/why-hud-and-the-survey-count-different-assisted-renters.yml
 ---
 
 **The columns are named `T8_est69` and the dictionary is not in the box.** Every table is 152 to 300

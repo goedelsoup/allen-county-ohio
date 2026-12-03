@@ -38,9 +38,6 @@ location:
       KML. It says in its own text that it is a synthesis of NCDC storm reports with Fujita 1970 and
       Grazulis 1993, so it is not an independent count, and its KML for this tornado reproduces the
       SPC row field for field.
-used-by:
-  - ../corpus/event/the-tornado-of-11-april-1965.yml
-  - ../corpus/measure/ohio-tornadoes-of-11-april-1965.yml
 ---
 
 **Fujita named this county's tornado L-4 and gave it a family.** It is the fourth of six tornadoes

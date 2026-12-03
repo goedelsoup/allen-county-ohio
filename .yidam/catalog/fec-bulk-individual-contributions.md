@@ -27,8 +27,6 @@ location:
     description: >-
       The candidate master: party, office, state and district. A committee's party is often blank
       and its candidate's is not, so the two files are read together.
-used-by:
-  - ../corpus/measure/allen-county-federal-contributions-1980-2024.yml
 ---
 
 **Every record is in the archive twice, from 2012 on.** The zip holds `itcont.txt` and a `by_date/`

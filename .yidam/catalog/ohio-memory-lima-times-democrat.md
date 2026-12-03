@@ -25,9 +25,6 @@ location:
     description: >-
       An issue's pages. Then `dmGetItemInfo/p16007coll71/<pageptr>/json` returns that page's OCR
       in the `full` field — the only route to the words.
-used-by:
-  - ../corpus/event/the-ottawa-river-flood-of-1959.yml
-  - ../corpus/measure/allen-county-newspapers-1843-2026.yml
 ---
 
 ## What it holds, exactly

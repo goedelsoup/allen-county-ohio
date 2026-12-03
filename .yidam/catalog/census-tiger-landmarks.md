@@ -19,22 +19,6 @@ location:
     description: >-
       Point landmarks for Ohio, 1.0 MB, 36,985 features — mostly cemeteries, hospitals, airports
       and shopping centres. Fields STATEFP, ANSICODE, POINTID, FULLNAME, MTFCC.
-used-by:
-  - ../corpus/measure/allen-county-group-quarters-2020.yml
-  - ../corpus/measure/allen-county-health-2023.yml
-  - ../corpus/measure/allen-county-higher-education-2023.yml
-  - ../corpus/organization/james-a-rhodes-state-college.yml
-  - ../corpus/organization/ohio-state-beauty-academy.yml
-  - ../corpus/organization/ohio-state-university-at-lima.yml
-  - ../corpus/organization/university-of-northwestern-ohio.yml
-  - ../corpus/place/bath-township.yml
-  - ../corpus/question/who-lives-in-the-county-without-housing.yml
-  - ../corpus/site/allen-correctional-institution.yml
-  - ../corpus/site/allen-county-courthouse.yml
-  - ../corpus/site/allen-county-justice-center.yml
-  - ../corpus/site/hay-road-bridge.yml
-  - ../corpus/site/lima-state-hospital.yml
-  - ../corpus/site/oakwood-correctional-facility.yml
 ---
 
 **What it is for here.** Every other geographic file this corpus holds answers *where is this

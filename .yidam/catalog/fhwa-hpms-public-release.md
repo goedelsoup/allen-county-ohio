@@ -24,9 +24,6 @@ location:
       "highways that are part of the HPMS-defined Federal-Aid System", functional classes 1 through
       6 plus anything on the National Highway System — which is the reason the file is a sixth of a
       county and not a county.
-used-by:
-  - ../corpus/measure/allen-county-federal-aid-highways-2018.yml
-  - ../corpus/measure/allen-county-roads-2010-2024.yml
 ---
 
 **One year, and the publisher offers no other.** Services exist under this naming for no year but

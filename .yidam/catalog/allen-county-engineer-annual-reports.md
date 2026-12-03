@@ -20,9 +20,6 @@ location:
   - kind: url
     value: https://allencountyohengineer.com/wp-content/uploads/2016/09/2015-Annual-Report-Issue-17a.pdf
     description: 2014/2015, Issue 17 — the earliest issue carrying a maintained-mileage figure.
-used-by:
-  - ../corpus/measure/allen-county-dams-2026.yml
-  - ../corpus/measure/allen-county-petitioned-ditches-2026.yml
 ---
 
 **The domain is `allencountyohengineer.com`, not `allencountyengineer.com`.** The second does not

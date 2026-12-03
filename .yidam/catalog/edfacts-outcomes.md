@@ -47,11 +47,6 @@ location:
     description: >-
       The endpoint index, which is where the year coverage of each collection is stated. Graduation
       rates stop at 2019 and assessments skip 2019 entirely.
-used-by:
-  - ../corpus/measure/allen-county-graduation-rates-2010-2019.yml
-  - ../corpus/measure/allen-county-test-proficiency-2009-2020.yml
-  - ../corpus/measure/allen-county-proficiency-by-school-2018-2020.yml
-  - ../corpus/measure/allen-county-proficiency-by-subgroup-2013-2020.yml
 ---
 
 **Almost every graduation rate in it is a range, and the range is a disclosure rule rather than an

@@ -27,10 +27,6 @@ location:
       71 pages, by Barbara D. Stafford and others for Woodward-Clyde Consultants of Walnut Creek,
       California, under contract CX-5000-2-077. It is the companion volume to the buildings report
       and it reports an absence.
-used-by:
-  - ../corpus/site/lima-army-tank-plant.yml
-  - ../corpus/event/the-army-builds-at-lima-1942.yml
-  - ../corpus/event/the-united-states-buys-the-tank-plant-ground-1951.yml
 ---
 
 **The installation was begun in May 1942, nine years before the deed this corpus had read.** The

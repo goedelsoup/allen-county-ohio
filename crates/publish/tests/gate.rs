@@ -101,7 +101,7 @@ fn both_gates_format_check_the_whole_workspace() {
     // This used to compare two hand-written `-p` lists against the workspace members, because
     // `--all` also formats local path dependencies and the vendored geodesics crate was not
     // rustfmt-clean at the pin — finding 6, goedelsoup/yidam#590. Upstream now formats
-    // prelude/domains/ in its own gate, so what arrives under .vendor/ is clean by construction
+    // its domain crates in its own gate, so what arrives under .vendor/ is clean by construction
     // and both gates say `--all`.
     //
     // That deletes the drift this test was written for rather than checking it: `--all` cannot

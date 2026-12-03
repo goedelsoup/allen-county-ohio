@@ -18,9 +18,6 @@ location:
       `BCD_HPSA_FCT_DET_MH.csv` at 24.7 MB, same layout. One row per designation crossed with each
       piece of geography it covers, so a designation over three census tracts is three rows with one
       identifier.
-used-by:
-  - ../corpus/measure/allen-county-shortage-designations-1985-2026.yml
-  - ../corpus/measure/allen-county-coverage-types-2023.yml
 ---
 
 **A designation is not a place, and the file's own columns are what say so.** Each row carries a

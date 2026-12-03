@@ -23,9 +23,6 @@ location:
       The same year at place grain, one file per census region. Allen County's permit-issuing places
       are its two cities, seven villages and twelve townships, plus an "Allen County Part" row for
       unincorporated ground not inside a reporting township.
-used-by:
-  - ../corpus/measure/allen-county-building-permits-1990-2025.yml
-  - ../corpus/measure/allen-county-new-houses-by-place-1990-2025.yml
 ---
 
 **The column layout is not stable across years and the place files are the worse of the two.** The

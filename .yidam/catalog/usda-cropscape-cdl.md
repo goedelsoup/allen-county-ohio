@@ -21,8 +21,6 @@ location:
     description: >-
       The CSV the call above names. Four columns — class value, class name, pixel count, acreage.
       Seventeen years were taken, 2008 through 2024, between 927 and 1,421 bytes each.
-used-by:
-  - ../corpus/measure/allen-county-land-cover-2008-2024.yml
 ---
 
 **The pixel grid is fixed and the total is a control.** Every year from 2010 the classified acreage

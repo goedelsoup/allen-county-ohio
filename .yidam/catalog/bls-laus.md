@@ -37,9 +37,6 @@ location:
     description: >-
       Nine footnote codes. Three of them are the agency saying a month is missing and why, and two
       of those three are used on Allen County's rows.
-used-by:
-  - ../corpus/measure/allen-county-unemployment-1990-2026.yml
-  - ../corpus/measure/allen-county-commuting-2022.yml
 ---
 
 **It reaches this county monthly, and nothing else here does.** Every other measure of work in this

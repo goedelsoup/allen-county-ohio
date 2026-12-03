@@ -16,8 +16,6 @@ location:
       USGS Techniques and Methods 11-A3, fourth edition. 10.3 MB, text layer present. §6.3.7.4 is
       HUMod on the 12-digit polygon, §6.4.2.3 is HUMod on the boundary line, §6.4.2.4 is
       LineSource.
-used-by:
-  - ../corpus/measure/allen-county-watershed-boundaries-2026.yml
 ---
 
 ## Two fields called HUMod, two domains, and they are about different things

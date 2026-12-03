@@ -30,8 +30,6 @@ location:
   - kind: url
     value: https://www.huduser.gov/portal/datasets/fmr.html
     description: The download page, which carries every fiscal year back to 1983 on varying paths.
-used-by:
-  - ../corpus/measure/allen-county-housing-cost-burden-2006-2022.yml
 ---
 
 **The Lima area's two-bedroom rent rose 6.5 per cent in one fiscal year**, $1,040 to $1,108.

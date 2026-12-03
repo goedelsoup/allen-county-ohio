@@ -26,9 +26,6 @@ location:
     description: >-
       197 rows for the county, 1984 to 2026, with the measured value, the standard it exceeded, the
       compliance period, and the date the system returned to compliance.
-used-by:
-  - ../corpus/measure/allen-county-water-systems-2026.yml
-  - ../corpus/measure/allen-county-water-violations-1984-2026.yml
 ---
 
 **Its three system types are not three sizes.** `CWS` is a community water system — year-round

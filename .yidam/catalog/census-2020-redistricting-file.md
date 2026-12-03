@@ -21,19 +21,6 @@ location:
     description: >-
       The national technical documentation, 1.2 MB. Chapter 6 is the data dictionary that gives
       each table its file segment; Appendix B defines every group-quarters type by code.
-used-by:
-  - ../corpus/measure/allen-county-group-quarters-2020.yml
-  - ../corpus/measure/allen-county-housing-units-2020.yml
-  - ../corpus/measure/allen-county-occupancy-2020.yml
-  - ../corpus/measure/allen-county-population-by-race-1970-2020.yml
-  - ../corpus/place/allen-county.yml
-  - ../corpus/place/lima.yml
-  - ../corpus/question/who-lives-in-the-county-without-housing.yml
-  - ../corpus/site/allen-correctional-institution.yml
-  - ../corpus/site/allen-county-courthouse.yml
-  - ../corpus/site/allen-county-justice-center.yml
-  - ../corpus/site/lima-state-hospital.yml
-  - ../corpus/site/oakwood-correctional-facility.yml
 ---
 
 **What it is.** The tabulation the Census Bureau is required by 13 U.S.C. 141(c) to deliver to

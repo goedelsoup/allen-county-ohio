@@ -39,13 +39,6 @@ location:
       Common Core of Data from 1986 and **does not serve the Private School Universe Survey at
       all**, which is why that one was taken from
       [NCES directly](nces-private-school-universe.md).
-used-by:
-  - ../corpus/measure/allen-county-school-staffing-1992-2024.yml
-  - ../corpus/measure/allen-county-school-buildings-1986-2024.yml
-  - ../corpus/measure/allen-county-private-schools-2013-2021.yml
-  - ../corpus/measure/allen-county-school-enrolment-1988-2024.yml
-  - ../corpus/measure/allen-county-school-enrolment-by-race-1988-2024.yml
-  - ../corpus/question/why-one-child-in-five-is-not-in-these-districts.yml
 ---
 
 **Why an intermediary rather than the agency.** The Urban Institute republishes NCES's files under

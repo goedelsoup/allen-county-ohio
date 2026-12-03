@@ -34,9 +34,6 @@ location:
       The index of everything above. The file paths moved at some point before this retrieval —
       `hpi/download/annually/hpi_at_bdl_county.csv`, the address most widely cited for this
       dataset, is a 404 — so the listing page is the thing to read rather than any remembered URL.
-used-by:
-  - ../corpus/measure/allen-county-house-prices-1975-2025.yml
-  - ../corpus/measure/allen-county-house-prices-by-tract-1986-2025.yml
 ---
 
 **It is an index and it is not a price.** Every value is a ratio to the county's own first

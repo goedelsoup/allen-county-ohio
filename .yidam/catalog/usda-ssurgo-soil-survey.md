@@ -29,11 +29,6 @@ location:
       TIGERweb layer 20, county subdivisions, which supplies the thirteen boundary polygons the
       spatial queries are clipped to. Rings come back in ArcGIS orientation, so a hole is a
       counter-clockwise ring and has to be told from a second exterior part by its signed area.
-used-by:
-  - ../corpus/measure/allen-county-soils-2026.yml
-  - ../corpus/natural-feature/great-black-swamp.yml
-  - ../corpus/measure/allen-county-original-vegetation.yml
-  - ../corpus/place/allen-county.yml
 ---
 
 **A query without a county filter times out and a query with one does not.** The unfiltered

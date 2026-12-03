@@ -52,10 +52,6 @@ location:
       *General statistics for selected counties by industry group: 1967 and 1963*, has Allen County
       first, on leaf 234. This is the only one of the five that prints employment in thousands to
       one decimal rather than as a count.
-used-by:
-  - ../corpus/measure/allen-county-manufactures-1939-1967.yml
-  - ../corpus/measure/lima-manufactures-1939-1967.yml
-  - ../corpus/measure/allen-county-manufacturing-outside-lima-1929-1967.yml
 ---
 
 **Every figure taken from these five volumes was read off a page image.** All five have an OCR

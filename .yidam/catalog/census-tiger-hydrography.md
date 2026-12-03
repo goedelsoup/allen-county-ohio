@@ -41,11 +41,6 @@ location:
       County subdivisions for the whole of Ohio, 6.45 MB. Taken statewide rather than by county
       because the question asked of it was which side of a county line a point falls on, and a file
       clipped to one county cannot answer that.
-used-by:
-  - ../corpus/natural-feature/ottawa-river.yml
-  - ../corpus/measure/miami-and-erie-canal-in-allen-county-2026.yml
-  - ../corpus/measure/miami-and-erie-canal-deep-cut-2026.yml
-  - ../corpus/site/miami-and-erie-canal.yml
 ---
 
 **One canal, three features, two spellings.** `Miami & Erie Cnl` appears on two of them and
