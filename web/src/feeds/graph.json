@@ -661,7 +661,7 @@
           "tier": "verified"
         },
         {
-          "text": "**The famous well failed.** The pioneer well met \"a series of misfortunes that left it useless\". The Citizens' Gas Company, formed to establish whether there was really oil about Lima, put down a **second** well that autumn, and it is that one \"to be credited with yielding the first regular and persistent supply of petroleum from the Trenton limestone in Ohio\" — 40 to 45 barrels a day at first, **1,450 barrels in December 1885**, and an average of 26 a day through the first quarter of 1886. Its oil was the first sent to refineries to be tested at scale, and the tests established that Lima crude could be deodorized. [verified] — same source. So the event this corpus named for a single strike is two wells: one that made the discovery and broke, and one that proved the field. [inference]",
+          "text": "**The famous well failed.** The pioneer well met \"a series of misfortunes that left it useless\". The Citizens' Gas Company, formed to establish whether there was really oil about Lima, put down a **second** well that autumn, and it is that one \"to be credited with yielding the first regular and persistent supply of petroleum from the Trenton limestone in Ohio\" — 40 to 45 barrels a day at first, **1,450 barrels in December 1885**, and an average of 26 a day through the first quarter of 1886. Its oil was the first sent to refineries to be tested at scale, and the tests established that Lima crude could be deodorized. [verified] — same source. So the event this corpus named for a single strike is two wells: one that made the discovery and broke, and one that proved the field. [inference] See [the well that failed](../../decisions/the-well-that-failed.yml).",
           "tier": "inference"
         },
         {
@@ -1479,7 +1479,7 @@
       "tier": "verified",
       "properties": {
         "event_type": "flood",
-        "location_description": "The Ottawa River through Lima, gauged at 04187100, and the Auglaize River below the county at Fort Jennings, gauged at 04186500; and three insured buildings in the postal areas of Elida and east Lima. The crest and the claims are on different rivers. [verified] — [USGS](../../catalog/usgs-nwis.md) and [the claims file](../../catalog/openfema-nfip.md).",
+        "location_description": "The Ottawa River through Lima, gauged at site 04187100, and the Auglaize River below the county at Fort Jennings, gauged at site 04186500; and three insured buildings in the postal areas of Elida and east Lima. The crest and the claims are on different rivers. [verified] — [USGS](../../catalog/usgs-nwis.md) and [the claims file](../../catalog/openfema-nfip.md).",
         "occurred": "1992-07-13",
         "occurred_through": "1992-07-15"
       },
@@ -8842,7 +8842,7 @@
           "tier": "verified"
         },
         {
-          "text": "**Two of the six share an address.** Rhodes State and [Ohio State's Lima campus](../organization/ohio-state-university-at-lima.yml) are both at 4240 Campus Drive, in [Bath Township](../place/bath-township.yml) outside the city whose name they carry, and the Census Bureau puts both in the same block. [verified] — same source and [the Census geocoder](../../catalog/census-tiger-landmarks.md). A third pair share a block too: the Ohio State Beauty Academy is at 1760 North Eastown Road, in the block that holds [the University of Northwestern Ohio](../organization/university-of-northwestern-ohio.yml)'s own address, and IPEDS records it as a member of that university's system. [verified] — same source.",
+          "text": "**Two of the six share an address.** Rhodes State and [Ohio State's Lima campus](../organization/ohio-state-university-at-lima.yml) are both at 4240 Campus Drive, in [Bath Township](../place/bath-township.yml) outside the city whose name they carry, and the Census Bureau puts both in the same block. [verified] — same source and [the Census geocoder](../../catalog/census-geocoder.md). A third pair share a block too: the Ohio State Beauty Academy is at 1760 North Eastown Road, in the block that holds [the University of Northwestern Ohio](../organization/university-of-northwestern-ohio.yml)'s own address, and IPEDS records it as a member of that university's system. [verified] — same source.",
           "tier": "verified"
         },
         {
@@ -12138,7 +12138,7 @@
           "tier": "verified"
         },
         {
-          "text": "**There are twelve and CMS's county column finds eleven.** It puts The Meadows of Delphos in Van Wert; the Census Bureau's address ranges return an exact match for 800 Ambrose Drive in **Allen County**, and CMS's own cost report reads ALLEN in each of that certification's six Delphos years. [verified] — [the Census geocoder](../../catalog/tigerweb-census2020.md) and [the cost reports](../../catalog/cms-snf-cost-reports.md); a fourth instance of [a postal address is not a municipality](../../decisions/a-postal-address-is-not-a-municipality.yml).",
+          "text": "**There are twelve and CMS's county column finds eleven.** It puts The Meadows of Delphos in Van Wert; the Census Bureau's address ranges return an exact match for 800 Ambrose Drive in **Allen County**, and CMS's own cost report reads ALLEN in each of that certification's six Delphos years. [verified] — [the Census geocoder](../../catalog/census-geocoder.md) and [the cost reports](../../catalog/cms-snf-cost-reports.md); a fourth instance of [a postal address is not a municipality](../../decisions/a-postal-address-is-not-a-municipality.yml).",
           "tier": "verified"
         },
         {
@@ -18928,7 +18928,7 @@
       "tier": "verified",
       "properties": {
         "as_of": "2026-09-09",
-        "method": "Four sources, each filtered to Allen County and each asked the question it can answer. **Claims**: `countyCode` 39003, grouped by `dateOfLoss`, days of three or more taken. **Storm database**: every detail file 1993–2022, `STATE` OHIO and `CZ_NAME` ALLEN, rows whose `EVENT_TYPE` contains Flood. **Stream gauges**: daily means at 04187500, 04187100, 04185935 and 04189174, rises above each gauge's own 99th percentile, consecutive days within five grouped into one rise. **Rain**: GHCN-Daily USC00334551. `gauge_cfs` is the daily mean on the date itself, not the crest of a window around it, so that a row reports what its own day carried; `gauge_pct` is that figure's percentile among every day the gauge has recorded. `NA` means no county gauge was in service — which for 1986, 2003, 2004, 2008 and 2009 is the Lima gauge's hole of 23 November 1999 to 30 June 2009 or the six years between Allentown closing and Lima opening. A day is counted as covered if any event node in this corpus carries a date within three of it. `records` counts how many of the four register that day, and it is the count that decides whether a node may be written at all, per [a flood needs two records](../../decisions/a-flood-needs-two-records.yml). **`down_gauge` is the correction this node needed.** `county_cfs` and `county_pct` remain the daily mean at a gauge standing inside the county, and are `NA` where none was in service. `down_cfs` and `down_pct` are the largest daily mean from the day before to three days after at whichever of Fort Jennings or Defiance ranks higher, both of which drain this county from outside it. A river counts toward `records` when either column reaches the 99th percentile of its own gauge's whole record. The two gauges are one river measured twice and never count as two.",
+        "method": "Four sources, each filtered to Allen County and each asked the question it can answer. **Claims**: `countyCode` 39003, grouped by `dateOfLoss`, days of three or more taken. **Storm database**: every detail file 1993–2022, `STATE` OHIO and `CZ_NAME` ALLEN, rows whose `EVENT_TYPE` contains Flood. **Stream gauges**: daily means at sites 04187500, 04187100, 04185935 and 04189174, rises above each gauge's own 99th percentile, consecutive days within five grouped into one rise. **Rain**: GHCN-Daily USC00334551. `gauge_cfs` is the daily mean on the date itself, not the crest of a window around it, so that a row reports what its own day carried; `gauge_pct` is that figure's percentile among every day the gauge has recorded. `NA` means no county gauge was in service — which for 1986, 2003, 2004, 2008 and 2009 is the Lima gauge's hole of 23 November 1999 to 30 June 2009 or the six years between Allentown closing and Lima opening. A day is counted as covered if any event node in this corpus carries a date within three of it. `records` counts how many of the four register that day, and it is the count that decides whether a node may be written at all, per [a flood needs two records](../../decisions/a-flood-needs-two-records.yml). **`down_gauge` is the correction this node needed.** `county_cfs` and `county_pct` remain the daily mean at a gauge standing inside the county, and are `NA` where none was in service. `down_cfs` and `down_pct` are the largest daily mean from the day before to three days after at whichever of Fort Jennings or Defiance ranks higher, both of which drain this county from outside it. A river counts toward `records` when either column reaches the 99th percentile of its own gauge's whole record. The two gauges are one river measured twice and never count as two.",
         "parameter": "Every day on which one of this county's four flood-registering federal records reports a flood, against the days the corpus holds an event for",
         "table": "date claims paid_usd county_cfs county_pct down_gauge down_cfs down_pct storm_row records node 1979-04-14 5 2498 3200 99.9 ftjennings 4270 99.36 no 2 new 1986-07-01 3 16384 NA NA ftjennings 1400 94.77 no 1 no 1996-07-18 0 0 NA NA ftjennings 3550 98.96 yes 1 no 1997-02-27 7 43151 3470 99.9 defiance 33300 99.86 yes 3 new 1997-03-01 0 0 934 97.1 defiance 33300 99.86 yes 2 no 1997-05-25 0 0 NA NA defiance 24700 99.46 yes 2 no 2003-08-02 0 0 NA NA ftjennings 4390 99.43 yes 2 no 2004-09-03 0 0 NA NA ftjennings 3000 98.40 yes 1 no 2008-02-06 8 345988 NA NA ftjennings 11400 99.99 no 2 new 2009-03-08 4 11229 NA NA defiance 41000 99.97 no 2 new 2011-05-11 0 0 NA NA ftjennings 711 89.62 yes 1 no 2011-05-14 0 0 NA NA defiance 13100 97.18 yes 1 no 2013-07-08 3 92672 602 94.5 ftjennings 2070 96.90 no 1 no 2019-05-17 11 185317 5000 100.0 ftjennings 9800 99.99 no 2 new 2020-07-09 0 0 NA NA ftjennings 146 65.56 yes 1 no",
         "unit": "flood days",
@@ -19012,7 +19012,7 @@
       "tier": "verified",
       "properties": {
         "as_of": "2026-09-09",
-        "method": "The twenty-five largest daily means at each of 04186500 (36,624 days from 1 September 1921) and 04191500 (40,518 days from 1 October 1915), taking only one day per rise by discarding any day within five of a larger one, then merging the two lists on a six-day window. The four days this corpus had already named as having a single record are added whether or not they rank. Ranks are over every day the gauge has recorded and are tie-aware: 1 is the largest. `lima_cfs` and its rank are the highest daily mean at 04187100 in the window from two days before to four days after, which is where that gauge's own crest falls relative to the downstream ones — the Ottawa at Lima crests first and Defiance last, by two to three days. `claims` and `paid_usd` count every Allen County flood insurance claim whose date of loss falls within four days either side, net of building and contents payments; `rain_in` is the total at the Lima station over the four days ending the day after the crest. `node` is the date of this corpus's event node for the rise, or `none`. **A gauge downstream of another is not a second witness.** Fort Jennings, Defiance and Waterville measure the same water at three distances, so the three columns are one record read three times. What makes a day in this table a candidate for an event node is a claim, a storm row or a rain total beside them, per [a flood needs two records](../../decisions/a-flood-needs-two-records.yml).",
+        "method": "The twenty-five largest daily means at each of 04186500 (36,624 days from 1 September 1921) and 04191500 (40,518 days from 1 October 1915), taking only one day per rise by discarding any day within five of a larger one, then merging the two lists on a six-day window. The four days this corpus had already named as having a single record are added whether or not they rank. Ranks are over every day the gauge has recorded and are tie-aware: 1 is the largest. `lima_cfs` and its rank are the highest daily mean at site 04187100 in the window from two days before to four days after, which is where that gauge's own crest falls relative to the downstream ones — the Ottawa at Lima crests first and Defiance last, by two to three days. `claims` and `paid_usd` count every Allen County flood insurance claim whose date of loss falls within four days either side, net of building and contents payments; `rain_in` is the total at the Lima station over the four days ending the day after the crest. `node` is the date of this corpus's event node for the rise, or `none`. **A gauge downstream of another is not a second witness.** Fort Jennings, Defiance and Waterville measure the same water at three distances, so the three columns are one record read three times. What makes a day in this table a candidate for an event node is a claim, a storm row or a rain total beside them, per [a flood needs two records](../../decisions/a-flood-needs-two-records.yml).",
         "parameter": "The largest daily mean discharges on the Auglaize near Fort Jennings and near Defiance, with the insurance claims, rainfall and event node of each",
         "table": "crest lima_cfs lima_rank ftj_cfs ftj_rank def_cfs def_rank claims paid_usd rain_in node 1919-03-18 NA NA NA NA 36100 35 0 0 3.27 none 1927-03-21 NA NA 7400 23 32400 65 0 0 2.93 none 1930-01-15 NA NA 7860 20 38700 22 0 0 2.45 none 1937-01-16 NA NA NA NA 34800 44 0 0 2.8 none 1943-05-19 NA NA 6710 38 46000 5 0 0 3.91 1943-05-16 1944-04-13 NA NA 6190 53 36400 33 0 0 2.69 none 1950-02-15 NA NA 9130 9 50000 2 0 0 3.22 1950-02-13 1950-12-04 NA NA 6870 32 29100 114 0 0 0.57 none 1959-01-23 NA NA 11000 3 27800 141 0 0 3.38 1959-01-21 1959-02-12 NA NA 5500 94 49500 3 0 0 2.49 1959-02-09 1963-03-06 NA NA 7100 28 21200 339 0 0 2.26 none 1966-12-11 NA NA 4740 151 36500 31 0 0 3.53 none 1975-02-25 NA NA 6220 52 38000 26 0 0 1.91 none 1978-03-17 NA NA 7940 18 31800 77 2 381 0.84 1978-03-14 1980-06-04 NA NA 8780 12 28100 134 2 5067 4.05 none 1981-06-14 NA NA 7040 31 35000 43 26 121705 4.55 1981-06-13 1982-03-14 NA NA 5540 91 52300 1 1 4114 0.94 none 1985-02-24 NA NA 7930 19 44000 7 0 0 0.69 none 1986-07-01 NA NA 1400 1889 8180 2511 3 15850 5.29 none 1990-12-31 3860 4 9720 6 43500 9 0 0 2.4 none 1992-07-15 2150 54 12000 1 22600 281 3 15549 5.81 none 1993-07-04 2050 63 6770 35 20700 366 0 0 2.89 none 1996-01-19 2710 24 8100 17 28300 131 0 0 0.85 none 1997-06-03 3650 5 6770 35 35200 40 0 0 3.04 none 1999-01-24 2500 35 6110 57 35300 38 0 0 0.71 none 2003-07-09 NA NA 6700 39 29300 108 0 0 3.74 none 2005-01-13 NA NA 8120 15 45600 6 1 415 3.0 none 2007-08-23 NA NA 3220 485 37900 28 25 872323 7.57 2007-08-21 2008-02-06 NA NA 11400 2 47100 4 10 390087 3.75 none 2009-02-13 NA NA 4400 205 35300 38 0 0 1.51 none 2009-03-08 NA NA 5220 117 41000 12 6 39908 2.27 none 2011-03-01 4340 2 9700 7 38000 26 31 512924 2.87 2011-02-28 2011-12-01 2900 19 5050 126 36500 31 0 0 2.99 none 2013-07-08 1290 165 2070 1130 8180 2511 4 125491 4.41 none 2013-12-23 3930 3 7310 25 34800 44 1 3049 2.98 none 2015-06-17 4960 1 10800 4 40300 15 43 1243724 10.15 2015-06-16 2015-06-29 1250 178 5670 81 40600 14 1 0 3.51 none 2017-07-12 2210 50 6690 40 26900 157 3 10343 5.37 none 2019-04-27 3570 6 7060 30 28700 125 12 318149 4.01 2019-04-26 2019-05-18 1730 93 9800 5 31900 73 11 185318 2.43 2019-05-17",
         "unit": "cubic feet per second",
@@ -20965,7 +20965,7 @@
           "tier": "verified"
         },
         {
-          "text": "**It shares an address with a second institution.** 4240 Campus Drive is also [Ohio State's Lima campus](ohio-state-university-at-lima.yml), and the Census Bureau puts both in block `390030113012040`, in [Bath Township](../place/bath-township.yml) rather than in the city both give as their post town. [verified] — same source and [the Census geocoder](../../catalog/census-tiger-landmarks.md).",
+          "text": "**It shares an address with a second institution.** 4240 Campus Drive is also [Ohio State's Lima campus](ohio-state-university-at-lima.yml), and the Census Bureau puts both in block `390030113012040`, in [Bath Township](../place/bath-township.yml) rather than in the city both give as their post town. [verified] — same source and [the Census geocoder](../../catalog/census-geocoder.md).",
           "tier": "verified"
         },
         {
@@ -21296,7 +21296,7 @@
           "tier": "verified"
         },
         {
-          "text": "**It belongs to the University of Northwestern Ohio.** IPEDS names that university as its parent system, and the Census Bureau puts its address at 1760 North Eastown Road in the same block as the university's own. [verified] — same source and [the Census geocoder](../../catalog/census-tiger-landmarks.md); see [the university](university-of-northwestern-ohio.yml). A for-profit academy inside a not-for- profit university's system is an arrangement worth noticing and not one this corpus can explain from a directory row. [inference]",
+          "text": "**It belongs to the University of Northwestern Ohio.** IPEDS names that university as its parent system, and the Census Bureau puts its address at 1760 North Eastown Road in the same block as the university's own. [verified] — same source and [the Census geocoder](../../catalog/census-geocoder.md); see [the university](university-of-northwestern-ohio.yml). A for-profit academy inside a not-for- profit university's system is an arrangement worth noticing and not one this corpus can explain from a directory row. [inference]",
           "tier": "inference"
         },
         {
@@ -21346,7 +21346,7 @@
           "tier": "inference"
         },
         {
-          "text": "It provides no housing, and its campus is in [Bath Township](../place/bath-township.yml) outside the city it is named for. [verified] — same source and [the Census geocoder](../../catalog/census-tiger-landmarks.md).",
+          "text": "It provides no housing, and its campus is in [Bath Township](../place/bath-township.yml) outside the city it is named for. [verified] — same source and [the Census geocoder](../../catalog/census-geocoder.md).",
           "tier": "verified"
         }
       ],
@@ -21740,7 +21740,7 @@
           "tier": "verified"
         },
         {
-          "text": "**The Ohio State Beauty Academy is in its system.** IPEDS records the academy's parent as this university, and the Census Bureau puts the academy's address in the same block as this university's. [verified] — same source and [the Census geocoder](../../catalog/census-tiger-landmarks.md); see [the academy](ohio-state-beauty-academy.yml).",
+          "text": "**The Ohio State Beauty Academy is in its system.** IPEDS records the academy's parent as this university, and the Census Bureau puts the academy's address in the same block as this university's. [verified] — same source and [the Census geocoder](../../catalog/census-geocoder.md); see [the academy](ohio-state-beauty-academy.yml).",
           "tier": "verified"
         },
         {
@@ -21748,7 +21748,7 @@
           "tier": "verified"
         },
         {
-          "text": "**Its address is a Lima one and its ground is not in Lima.** The Census Bureau puts 1441 North Cable Road in unincorporated American Township, inside no municipality at all, while two of the blocks holding its student housing are in Lima city — so the campus crosses the line. [verified] — [the Census geocoder](../../catalog/census-tiger-landmarks.md) and [the group quarters](../measure/allen-county-group-quarters-2020.yml); see [a postal address is not a municipality](../../decisions/a-postal-address-is-not-a-municipality.yml).",
+          "text": "**Its address is a Lima one and its ground is not in Lima.** The Census Bureau puts 1441 North Cable Road in unincorporated American Township, inside no municipality at all, while two of the blocks holding its student housing are in Lima city — so the campus crosses the line. [verified] — [the Census geocoder](../../catalog/census-geocoder.md) and [the group quarters](../measure/allen-county-group-quarters-2020.yml); see [a postal address is not a municipality](../../decisions/a-postal-address-is-not-a-municipality.yml).",
           "tier": "verified"
         }
       ],
@@ -25442,7 +25442,7 @@
           "tier": "inference"
         },
         {
-          "text": "**Two of the county's six colleges stand in it, and both give Lima as their post town.** [Rhodes State College](../organization/james-a-rhodes-state-college.yml) and [Ohio State's Lima campus](../organization/ohio-state-university-at-lima.yml) share 4240 Campus Drive, which the Census Bureau places in this township and in no incorporated place. [verified] — [IPEDS](../../catalog/ipeds.md) and [the Census geocoder](../../catalog/census-tiger-landmarks.md). Between them they enrol 4,708 students, more than half the county's total. [inference] — computed here against [higher education](../measure/allen-county-higher-education-2023.yml).",
+          "text": "**Two of the county's six colleges stand in it, and both give Lima as their post town.** [Rhodes State College](../organization/james-a-rhodes-state-college.yml) and [Ohio State's Lima campus](../organization/ohio-state-university-at-lima.yml) share 4240 Campus Drive, which the Census Bureau places in this township and in no incorporated place. [verified] — [IPEDS](../../catalog/ipeds.md) and [the Census geocoder](../../catalog/census-geocoder.md). Between them they enrol 4,708 students, more than half the county's total. [inference] — computed here against [higher education](../measure/allen-county-higher-education-2023.yml).",
           "tier": "inference"
         }
       ],
@@ -27700,7 +27700,7 @@
           "tier": "verified"
         },
         {
-          "text": "**It stands in [Auglaize Township](../place/auglaize-township.yml)**, at 40.674411, -83.918481. [verified] — the inventory for the coordinates and [the Census geocoder](../../catalog/census-tiger-landmarks.md) for the township, which returns Allen County, Auglaize township and Census Tract 115 for that point. The corpus places it rather than assuming it, because the point is four miles from a county line. [inference]",
+          "text": "**It stands in [Auglaize Township](../place/auglaize-township.yml)**, at 40.674411, -83.918481. [verified] — the inventory for the coordinates and [the Census geocoder](../../catalog/census-geocoder.md) for the township, which returns Allen County, Auglaize township and Census Tract 115 for that point. The corpus places it rather than assuming it, because the point is four miles from a county line. [inference]",
           "tier": "inference"
         },
         {
@@ -38911,7 +38911,7 @@
       "to": "place/american-township.yml",
       "relationship": "seated-in",
       "tier": "verified",
-      "source": "catalog/census-tiger-landmarks.md"
+      "source": "catalog/census-geocoder.md"
     },
     {
       "from": "organization/ohio-state-university-at-lima.yml",
@@ -40458,7 +40458,7 @@
       "to": "place/auglaize-township.yml",
       "relationship": "located-in",
       "tier": "verified",
-      "source": "catalog/census-tiger-landmarks.md"
+      "source": "catalog/census-geocoder.md"
     },
     {
       "from": "site/lima-army-tank-plant.yml",
