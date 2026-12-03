@@ -1,0 +1,177 @@
+id: what-the-upgrades-offered
+summary: >-
+  Twelve things five re-vendors left behind — features offered and not taken, findings raised
+  and not answered — put to the elector one at a time on 2026-12-03 at template v0.18.0. Three
+  are adopted, two are corpus repairs to be done, one is deferred on a stated condition, two
+  are to be evaluated before anything is declared, two stay as they are by decision, and two
+  were asked and not answered. Nothing else in the repository changes in this commit; each
+  adoption is work of its own.
+context: |
+  A re-vendor carries the prelude and the binary forward. What it cannot carry is a decision.
+  Between template v0.3.0 on 2026-09-04 and v0.18.0 on 2026-12-03 this repository re-vendored
+  five times, and each `vendor:` commit or its pull request said what arrived unadopted. Four
+  of those were taken up later, each by a commit of its own: the `inquiry` kuten
+  ([kuten](kuten.yml)), the `prose: true` declarations
+  ([what-a-class-says-is-prose](what-a-class-says-is-prose.yml)), and the two migrations run
+  at v0.17.0, `used-by` in `87a6f0c` and `routes` in `5a3e62f`.
+
+  The rest were passed over without anyone being asked. A `vendor:` commit that says "arrives
+  unadopted" records that a thing was not taken; it does not record that somebody chose not to
+  take it, and after five of them the two had become hard to tell apart. `yidam migrate
+  scaffold` was the plainest case: offered since cli/v0.17.0, left out of the v0.17.0
+  re-vendor for a reason that stopped holding the same evening, and still reported by
+  `yidam doctor` at every run.
+
+  So on 2026-12-03 the whole list was read against the pin — commit 1f5c3b7, cli/v0.28.0 — and
+  put to the elector as twelve questions. This record is their answers. The figures below are
+  from that binary on that day: `yidam doctor`, `yidam lint --format json`, `yidam due` and
+  `yidam migrate --dry-run scaffold`.
+
+  What the pin reported, where a question turned on it:
+
+  - `doctor` warns on three things: no index, no scaffold region in `ci.yml` or `CLAUDE.md`
+    with no `yidam hook` in `.claude/settings.json`, and one catalog entry of 148 under a TTL
+    expired.
+  - `lint` passes its gate with 1,692 findings and no errors. 1,372 are `missing-property`,
+    165 `orphan-in` and 102 `node-too-long`; none of the three is new, and the last is argued
+    in [node-length-limits](node-length-limits.yml). The other 53 sit in eleven
+    checks, nine of which the v0.17.0 pull request listed as new since the pin this
+    repository held in September.
+  - `due` reads eight clocks. One runs, the catalog TTL. Seven have no interval declared and
+    can never come due.
+decision: |
+  Twelve questions, the answered ten first. "Adopt" means the elector chose it and the work is
+  filed as an issue; no file other than this one moves here.
+
+  **1. The scaffold's CI region — adopt.** `yidam migrate scaffold` wraps the `privacy` and
+  `corpus` jobs of `.github/workflows/ci.yml` in a `YIDAM:CI` region that every later
+  re-vendor rewrites from upstream's scaffold. Taken. It replaces this repository's v0.5.0
+  staleness step with the one that measures against the newest `cli/v*` release, and the
+  privacy job with the one that runs `yidam policy gate`. The local comments in those two
+  jobs go with it.
+
+  **2. The scaffold's CLAUDE.md region — adopt, after moving three notes out.** The region
+  takes in `## The short version` and `## Before committing` and replaces them with an import
+  of `AGENTS.md`. Three things in those sections are this repository's own and are in
+  `AGENTS.md` either not at all or less exactly: that a `verified` edge carries `source:`
+  on the link, that `design/upstream/` is read-only and `design-push` halts for the elector,
+  and that the Rust version is pinned in two files `gate.rs` holds together. They move
+  outside the region first — into `AGENTS.md` or above the marker — and the region is adopted
+  second.
+
+  **3. The session hooks — deferred, with a condition.** The same migration adds
+  `SessionStart` and `Stop` entries to `.claude/settings.json` that run `yidam hook`. Not
+  taken yet. A fresh worktree on the elector's machine has no `.yidam/bin/`, and the mise
+  shim fails to install 0.28.0 at the attestation check, so the hooks would run nothing and
+  say nothing. They are adopted once `yidam` resolves in a new worktree without a manual
+  build. Until then the migration's change to `settings.json` is withheld when the other two
+  regions land.
+
+  **4. The lint findings outside the three large checks — two pieces of work.** One fixes
+  what has a single right answer: 14 `catalog-type-unknown`, 9 `skill-status-unstated`, 2
+  `catalog-location-malformed`. One triages what is a question about the corpus: 7
+  `only-instance-of`, 6 `decision-uncited`, 4 `edge-standing-unheld`, 4
+  `prose-commit-unpinned`, 3 `source-unregistered`. Nothing is baselined;
+  `.yidam/lint-baseline.yml` stays empty.
+
+  **5. The twelve citer names the `used-by` migration kept — investigate each.** They are
+  listed under `claimed_not_citing:` in
+  `.yidam/migrations/used-by-stored-citer-lists-out-of-the-catalog.yml`: twelve files across
+  eleven catalog entries that a stored list named and that do not cite the source. Each gets
+  read. Where the node rests on the source the citation is added; where it does not, the name
+  is recorded as stale.
+
+  **6. The `due` clocks — declare every one that applies.** The elector chose the wider
+  option over the recommended two. Intervals are to be argued for `questions`, `template`,
+  `phases`, `superseded`, `asks` and `index`, and a coverage universe considered. A clock
+  with nothing to measure today is still declared if it would measure something the day its
+  subject appears.
+
+  **7. The vector index — build once locally and evaluate.** No index workflow and no vault
+  yet. One build on one machine, retrieval compared with and without it on real questions,
+  and the shared channel decided from that.
+
+  **8. A disclosure policy of this repository's own — no.** No `.yidam/private-paths` and no
+  `.yidam/policy/`. The three inherited decisions stand, and `crates/publish` remains what
+  decides what is published. Revisited the day private material appears.
+
+  **9. Declared calculators and `yidam run` — evaluate on one pipeline.** One existing
+  computation is declared in `.yidam/capabilities.toml` and run through `yidam run`, and
+  whether the rest follow is decided from that run.
+
+  **10. `edge-untagged` — the decision of 2026-12-02 stands.** `crates/provenance` is the gate
+  for edge tags and `edge_claims: required` is not declared, as
+  [upstream-findings](upstream-findings.yml) finding 3 records. Asked again a day later so
+  that this list is complete, and answered the same way.
+
+  **11. `watch.yml` and `release.yml` — asked, not answered.** The elector selected neither
+  and did not say neither. Neither is installed and nothing is filed. `index.yml` is settled
+  by question 7.
+
+  **12. `mise.overrides.toml`, `PRACTICE.md`, tonpa and `kit/` — asked, not answered.** The
+  question said that selecting none would record them as not needed; none was selected, and
+  the answer came back as skipped rather than as an empty choice. They stay unused and nothing
+  is filed. This record does not claim the elector called them unnecessary.
+rationale: |
+  **Why ask at all, when leaving a feature alone costs nothing.** It cost something in two
+  places. `doctor` has warned about the scaffold on every run since the v0.17.0 re-vendor, and
+  a warning nobody has decided about teaches the reader to skip the block it sits in. And the
+  reasons given for leaving things out were kept where nothing re-reads them. Pull request
+  #203 left the scaffold out partly because it would drop a CI step that `gate.rs` then
+  asserted; `082df7e` removed that step and its assertion twenty-six minutes after the
+  re-vendor commit. A reason in a pull request description is not revisited when it expires.
+  A record here is, because the next re-vendor can be read against it.
+
+  **Why the CI region is taken now.** The objection was that upstream's job would overwrite
+  local repairs. There are none left to overwrite: the branch-fetch workaround is gone, and
+  the staleness step this repository carries is the v0.5.0 form that
+  [upstream-findings](upstream-findings.yml) finding 8 already calls stale. What the region
+  costs is the comments explaining that history, which the decision records hold anyway.
+  `crates/publish/tests/gate.rs` asserts on the `crates` and `web` jobs and reads nothing in
+  the two the region takes in.
+
+  **Why CLAUDE.md is two steps and not one.** The migration would be correct and lossy.
+  `AGENTS.md` covers the edge check but not that `source:` rides on the link when the tag is
+  `verified`, and an agent that learns the rule from `mise run ci` failing has learned it late.
+  Moving the three notes first makes the adoption a deletion of duplicates rather than of
+  content.
+
+  **Why the hooks wait.** Both hook commands end in `2>/dev/null; exit 0`. That is the right
+  design for a hook and the wrong one to adopt blind: on a machine where `yidam` does not
+  resolve, the session starts normally and the loop silently does not run. Adopting them
+  before the binary resolves would add configuration whose absence of effect cannot be seen.
+
+  **Why the lint findings are split by kind and not by check.** Twenty-five of them are a
+  spelling: a catalog `type:` outside the nine the pin accepts, a skill with no `status:`, a
+  URL fragment `catalog-fetch` never sends. The other twenty-four each ask whether the corpus
+  is right — whether a person node with only its class edge is thin or finished, whether a
+  `relates-to` tagged `[verified]` into an open question claims too much. Filing them
+  together would let the first kind's speed set the second kind's pace. Baselining was not
+  offered: a baseline here has never been blessed, and the findings are few enough to answer.
+
+  **Why every clock, against the recommendation.** The recommendation was the two clocks
+  with a live subject, 476 open questions and a pin that went three months between moves.
+  The elector's choice is the stricter reading of what `due` is for: a clock declared before
+  its subject exists comes due the first time it matters, and one left for later is the
+  scaffold warning again. The cost is that several intervals will be argued with nothing to
+  measure them against, and the work should say so where that is the case rather than pick a
+  number to fill the field.
+
+  **Why the index and the calculators are evaluations.** Both are features whose worth here
+  is an empirical question nobody has measured. Retrieval over 724 nodes may or may not be
+  better with vectors; a `yidam run` receipt may or may not say more than the `compute:`
+  commit already does. One build and one pipeline answer that cheaply, and committing to the
+  shared store or to every calculator first would be deciding before looking.
+
+  **Why no policy.** There is nothing private to gate. A policy file written to restate what
+  `crates/publish` enforces would be a second copy of a rule with no second thing to protect,
+  and the CI region already brings upstream's `policy gate` step, which passes on inherited
+  defaults.
+
+  **Why the two unanswered questions are recorded as unanswered.** Both were multiple-choice
+  with nothing chosen. For the workflows that could mean neither or could mean not now, and
+  for the four unused parts the question itself offered silence as an answer — which is a
+  poor way to ask, and the defect is the question's. Writing either down as a refusal would
+  put a decision in the record that the elector did not make. They cost nothing while they
+  wait, and the next re-vendor is a natural place to ask again in a form that can be
+  answered.
