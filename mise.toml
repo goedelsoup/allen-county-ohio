@@ -260,6 +260,22 @@ for n in pages:
 PY
 '''
 
+# ── the vector index (.yidam/index/) ──────────────────────────────────────
+# Built locally and never committed: .gitignore holds both directories out.
+# The model is `[index] model` in .yidam/config.toml, so this takes no flag.
+# Run it in the main checkout; a linked worktree reads that index, and needs
+# the model seeded with `yidam model fetch --from <main checkout>/.fastembed_cache`.
+# Not in `ci`: CI builds no index and its retrieval is keyword-only, which is
+# accepted in .yidam/decisions/eighteen-questions-keep-a-local-index.yml.
+
+[tasks.index]
+description = "Build the local vector index: embed the corpus, then index it. About a minute."
+run = """
+set -eu
+yidam embed
+yidam index-build
+"""
+
 # ── the site (web/) ───────────────────────────────────────────────────────
 # Each no-ops with a loud line when web/node_modules is absent rather than
 # failing a fresh clone. CI always installs, so CI is where these are binding.

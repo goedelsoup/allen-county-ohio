@@ -160,6 +160,17 @@ yidam schema --settings   # the editor mapping to paste into .vscode/settings.js
 Read by `yaml-language-server` (the Red Hat YAML extension in VS Code; available to Neovim
 and Helix over LSP). Editors using none of these still get the check from `yidam lint`.
 
+## The vector index
+
+A vector index is kept locally and never committed: `.yidam/index/` and `.yidam/embeddings/`
+are in `.gitignore`. Build it in the main checkout with `mise run index`, about a minute; the
+model is set in `.yidam/config.toml`. A linked worktree reads the main checkout's index but not
+its model cache, so seed it once with `yidam model fetch --from <main checkout>/.fastembed_cache`.
+Where nothing is built, CI included, `yidam retrieve` is keyword-only and says so. It does **not**
+say when the index is stale; `yidam due` and `yidam doctor` do. Why this model, and how much the
+index helps (modestly), is in
+[eighteen-questions-keep-a-local-index](.yidam/decisions/eighteen-questions-keep-a-local-index.yml).
+
 ## Domain gates
 
 `mise run ci` still runs all of them — it is the composite, and the two domain gates below sit

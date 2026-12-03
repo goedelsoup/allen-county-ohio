@@ -1,11 +1,12 @@
 id: upstream-findings
 summary: >-
-  Eleven findings against the pinned yidam. Of the first eight, six are fixed upstream and
+  Fifteen findings against the pinned yidam. Of the first eight, six are fixed upstream and
   confirmed here; the other two were re-checked at template v0.17.0 on 2026-12-02 and neither is
   simply closed. Three more were recorded on 2026-12-03 at template v0.18.0, from reading the lint
   warnings one at a time — a check that takes a stream-gauge number for a commit, and two misfits
   where a warning is right in general and cannot see what this corpus argued — filed the same day
-  as goedelsoup/yidam#2050 through #2052. Two defects in
+  as goedelsoup/yidam#2050 through #2052. Four more, all defects, were recorded later that day
+  while measuring a vector index for #213, and are not yet filed. Two defects in
   `yidam crates-index` found while writing the first crate — both closed by template v0.3.0 —
   two gaps in the corpus format found while tagging every edge in the graph,
   one in what genesis installs, found the first time CI ran on a remote, and one in what a
@@ -826,6 +827,90 @@ decision: |
   Held, the answer would be that a permanent warning is the intended state of an argued absence,
   which this repository can live with and would rather be told than assume.
 
+  **Findings 12 to 15 — four met while measuring a vector index.** Found on 2026-12-03 at
+  cli/v0.28.0 (commit 1f5c3b7), building an index once for #213 and comparing retrieval with and
+  without it, which [eighteen questions keep a local index](eighteen-questions-keep-a-local-index.yml)
+  records. All four are defects: each is a place where the tool contradicts itself or its own
+  conventions, so one repository is enough to show it. None of the files involved differs on
+  upstream `main` (commit cb49074, 51 commits past the pin; the newest release is still
+  cli/v0.28.0). [verified] — compared file by file. A search of the tracker found no existing
+  issue for any of the four. The nearest are goedelsoup/yidam#19 (closed), which proposed the
+  mtime design finding 13 is about; #1029 (closed), which introduced `--where`; #895 (closed), the
+  index ignore rule; and #364 (closed), on the `.gitignore` a derived repository inherits. That
+  is a search, not a reading of the tracker. **Not filed.** They go upstream after this record
+  merges, each shown to the elector first.
+
+  **Finding 12 — `yidam retrieve` serves a stale index silently.** A defect. Not filed.
+
+  After a node is edited, `retrieve` gives no sign that the index no longer matches it: nothing in
+  the text output, `degraded: false` in the JSON, and 0 bytes on stderr. `yidam status` says
+  nothing about the index either. The tool knows: `yidam doctor` warns ("built 2026-12-03, and N
+  corpus file(s) have changed since") and `yidam index-status` lists the stale nodes. [verified]
+  `yidam serve` warns on stderr when HEAD has passed the indexed commit. [inference] — read in
+  `cmd/serve/mod.rs`, not run. So the one-shot CLI and the JSON contract are the two readers that
+  carry nothing, and the JSON contract is what an agent reads.
+
+  It is a defect rather than a misfit because the omission is the tool's against itself: the
+  measurement exists, two commands report it, and the command that serves the results does not.
+  The harm is bounded. The keyword half of the fusion reads the live files, so a stale index
+  degrades toward keyword ranking rather than toward a wrong answer, but the passage text returned
+  with a hit is the old, indexed text.
+
+  **Worked around in prose only.** `AGENTS.md` says that `retrieve` does not report staleness and
+  that `yidam due` and `doctor` do, and `[due] index_after` is declared. What upstream would need:
+  the staleness `doctor` already computes, carried in `retrieve`'s JSON beside `degraded`, and a
+  line on stderr in the CLI.
+
+  **Finding 13 — a local index is called stale by mtime, so a restored file counts as
+  changed.** A defect. Not filed.
+
+  `doctor` and `index-status` judge a local index stale by comparing each corpus file's
+  modification time with the build time (`count_stale_corpus_files` in `cmd/status.rs`). A file
+  restored byte for byte with `git checkout --` still counts as changed, and setting its mtime
+  back cleared the warning. [verified] A branch switched away and back rewrites the files it
+  touches and should count the same way. [inference] — from the mechanism, not run. The same
+  function already judges a shared index — one a linked worktree
+  reads from its main checkout — by `git diff` against the `indexed_commit` in `meta.json`.
+  [verified] — read in the source. The `yidam due` index clock takes its count from the same
+  function, so a branch switch can bring that clock due with no corpus change. [verified] —
+  `clock_index` in `cmd/due.rs`.
+
+  A defect because it costs every derivation the same thing, and because the tool already holds
+  the better answer one branch away: the commit the index was built from is in `meta.json`, and
+  the shared path already reads it. **Not worked around.** What upstream would need: the
+  commit comparison the shared path uses, for the local index too, falling back to mtime only
+  where `meta.json` carries no commit or the corpus is not a git repository.
+
+  **Finding 14 — `retrieve --help` says `--where` needs an index, and it does not.** A defect.
+  Not filed.
+
+  The help text says of `--where` that it is "only answerable over an index built with typed
+  property columns". With no index, `--where` filters correctly, and `degraded: no_index` is
+  still reported, because the keyword half evaluates the predicate on the loaded nodes.
+  [verified] The behaviour is right and the documentation is wrong, for the degraded path. A
+  reader who believes the help will not try a filter in CI or on a fresh clone, where it works.
+  The `>?` operator, which admits a missing value, is documented and is not part of this finding.
+  **Nothing to work around.** What upstream would need: the help to say the predicate is applied
+  in both modes.
+
+  **Finding 15 — the scaffold's ignore file leaves `.yidam/embeddings/` out.** A defect. Not
+  filed.
+
+  Upstream's scaffold ignore file, `sadhana/root/gitignore`, ignores `.yidam/index/`,
+  `.fastembed_cache/`, `*.lance/` and `.yidam/vault/`, and not `.yidam/embeddings/`, which
+  `yidam embed` fills with one file per node and catalog source: 897 here. [verified] The
+  prelude treats the two together: "`.yidam/index/` and `.yidam/embeddings/` are a re-encoding
+  of the corpus", in [the directory conventions](../.vendor/prelude/guidelines/directories.md).
+  `index.yml` commits only `.yidam/index.lock`. No document says the embeddings belong in git, so
+  the omission reads as an oversight. [inference] A defect because the scaffold contradicts the
+  prelude it ships with. The scaffold's own `config.toml` says its protocols prescribe
+  `git add -A`, and the first one after anyone runs `yidam embed` stages 897 derived files here.
+
+  **Worked around here**, by adding `.yidam/embeddings/` to this repository's `.gitignore`.
+  Separately, and not upstream's defect: this repository's `.gitignore` never had `.yidam/index/`
+  either, because it was installed at genesis and a re-vendor does not carry `.gitignore`. That
+  is repaired in the same edit. What upstream would need: the one line in the scaffold file.
+
 rationale: |
   Why these are recorded rather than quietly fixed and forgotten.
 
@@ -926,3 +1011,6 @@ rationale: |
   three source files the reports quote had changed. [verified] — the compare view, and a byte
   comparison of each file. The reports name the facts and not the nodes, as the template's forms
   ask.
+
+  Findings 12 to 15 were recorded on 2026-12-03 and are not filed: the elector asked that they go
+  upstream after this record merges, each shown first, as findings 9 to 11 did.

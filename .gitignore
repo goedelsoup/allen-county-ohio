@@ -73,6 +73,16 @@ dist/
 # LanceDB — the vector index `yidam index-build` writes.
 *.lance/
 
+# The vector index and what it is built from. `yidam embed` fills .yidam/embeddings/ with one
+# JSON record per node and catalog source (897 files here), and `yidam index-build` writes
+# .yidam/index/ from them. Both are a re-encoding of the corpus, rebuilt whole on every build and
+# stale as soon as a node changes, so each machine builds its own (`mise run index`) and neither
+# is committed. Upstream's scaffold ignore file carries `.yidam/index/` but not the embeddings,
+# and a re-vendor does not carry `.gitignore` at all, so neither rule was here until the index
+# was kept. See .yidam/decisions/eighteen-questions-keep-a-local-index.yml.
+.yidam/index/
+.yidam/embeddings/
+
 # mise
 .mise.local.toml
 

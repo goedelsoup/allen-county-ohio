@@ -1,8 +1,8 @@
 # Repository configuration read by the yidam CLI.
 #
 # Every section defaults, and only what is written here departs from the default. This file
-# declares two things: which paths are the artifact rather than the corpus, and when each
-# `yidam due` clock is owed a look.
+# declares three things: which paths are the artifact rather than the corpus, which model the
+# vector index is built with, and when each `yidam due` clock is owed a look.
 
 # ── The artifact register ─────────────────────────────────────────────────────
 #
@@ -44,16 +44,36 @@
 [object]
 paths = ["web/**", "crates/**", "design/**"]
 
+# ── The vector index ──────────────────────────────────────────────────────────
+#
+# `yidam index-build` reads the model from here; `retrieve` reads it back from the index's own
+# embed.config.json, so the two cannot disagree once a build exists. Named here so that every
+# build uses the model that was measured, not whichever default the pinned binary carries.
+#
+# On 18 questions fixed before either ranker ran, the answer reached the top ten 13 times with
+# this model, 11 with the default (Xenova/all-MiniLM-L6-v2, quantized) and 11 with keyword
+# search alone. Modest, and one question got worse; the comparison and its limits are in
+# .yidam/decisions/eighteen-questions-keep-a-local-index.yml. The cost: a 133 MB full-precision
+# model against 23 MB, and a rebuild of about 60 s against 35 s. The index is the same 9 MB.
+#
+# The index and the embeddings are kept out of git (.gitignore); each machine builds its own with
+# `mise run index`. Where nothing has been built — CI, a fresh clone — retrieval is keyword-only.
+[index]
+model = "Xenova/bge-small-en-v1.5"
+
 # ── The due clocks ────────────────────────────────────────────────────────────
 #
 # `yidam due` reads eight clocks and calls one owed only once this file gives it an interval.
 # Until 2026-12-03 one ran — the catalog TTL, which each entry declares for itself — and seven
-# could never come due. Five are declared below and two declined. The argument for every number
-# is .yidam/decisions/five-clocks-declared-two-declined.yml; this comment is its summary.
+# could never come due. Five were declared that day and two declined; later the same day the
+# index decline was lifted and `index_after` declared, so six are declared and one declined. The
+# argument for every number is .yidam/decisions/five-clocks-declared-two-declined.yml, and for
+# `index_after` .yidam/decisions/eighteen-questions-keep-a-local-index.yml; this comment is their
+# summary.
 #
 # THE UNITS DIFFER, and nothing warns when one is misread. Three keys count days.
 # `questions_after` counts corpus-touching commits, `template_after` counts upstream releases,
-# and `index_after` (declined) would count corpus files changed since the index was built.
+# and `index_after` counts corpus files changed since the index was built.
 # Read a key's comment for its unit before changing its number.
 #
 # Three ways to get this table wrong, at cli/v0.28.0. A misspelled key is silently ignored and
@@ -84,13 +104,17 @@ superseded_after = 14
 # DAYS an open ask may stand after the pin it was asked at moves. UNTESTED: there is no
 # .yidam/tonpa.toml and no .yidam/asks/. 7 is upstream's documented example, not a measurement.
 asks_after = 7
+# CORPUS FILES changed since the index was built — not days, not commits. Files under
+# .yidam/corpus/ only; a catalog edit does not move it. A local index judges "changed" by mtime,
+# so a branch switched away and back counts files whose bytes are the same. 25 is about 3.5% of
+# 724 nodes. Of the 14 pull requests merged since 2026-09-10, three touched the corpus, changing
+# 13, 3 and 1 files, so no one of them trips it and two the size of the largest would. A rebuild
+# costs a minute. Until the main checkout builds an index this row reads due, owing the index.
+index_after = 25
 
 # Each decline names the decision record that argues it, by `id:` or file stem, and one naming
 # no record here is not honoured. Declined is not unset: the row still reports what it measures.
 [due.declined]
-# Until #213 builds an index once and decides whether one is kept. A clock on an index nobody
-# keeps would be permanently due.
-index = "five-clocks-declared-two-declined"
 # Until #223 decides whether there is a universe to declare. The clock reads held bytes, never a
 # URL, and the census gazetteer this corpus would cover against is catalogued by URL alone.
 coverage = "five-clocks-declared-two-declined"
