@@ -33,7 +33,7 @@ _.path = [".yidam/bin"]
 
 [tools]
 # <!-- YIDAM:TOOLS --> written by yidam-vendor-update from .yidam.toml — do not edit
-"github:goedelsoup/yidam" = { version = "0.28.0", version_prefix = "cli/v" }
+"github:goedelsoup/yidam" = { version = "0.37.0", version_prefix = "cli/v" }
 # <!-- /YIDAM:TOOLS -->
 # Rust — the domain computer in crates/.
 #
@@ -273,7 +273,7 @@ description = "Build the local vector index: embed the corpus, then index it. Ab
 run = """
 set -eu
 yidam embed
-yidam index-build
+yidam index build
 """
 
 # ── the site (web/) ───────────────────────────────────────────────────────
